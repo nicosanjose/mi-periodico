@@ -1,0 +1,259 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "España acude a las urnas el 29-N con una alta participación en juego",
+      "resumen": "Los colegios electorales registran una intensa movilización en unos comicios clave para la gobernabilidad nacional y el equilibrio ideológico en el continente europeo."
+    },
+    {
+      "titular": "Los bonos corporativos de las Big Tech ofrecen más rentabilidad que el Tesoro de EE. UU.",
+      "resumen": "La necesidad masiva de financiación para infraestructuras de inteligencia artificial eleva la prima de riesgo solicitada por los inversores en deuda corporativa."
+    },
+    {
+      "titular": "Taiwán equilibra su mapa político tras unos comicios locales bajo la mirada de Pekín",
+      "resumen": "La oposición retiene la alcaldía de Taipéi mientras el partido gobernante se consolida en sus feudos tradicionales en medio de continuas tensiones diplomáticas."
+    },
+    {
+      "titular": "Los ataques rusos a la industria pesada amenazan con desarticular regiones industriales en Ucrania",
+      "resumen": "La parálisis por primera vez en la era postsoviética de la producción siderúrgica pone en riesgo la sostenibilidad fiscal e industrial del país."
+    },
+    {
+      "titular": "OpenAI demanda a Apple en un nuevo frente por el control del ecosistema de la IA",
+      "resumen": "La firma creadora de ChatGPT acusa al gigante tecnológico de ejercer presiones ilegales sobre proveedores para limitar la competencia en el sector."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "Elecciones locales en Taiwán: medición de fuerzas ante el constante pulso de Pekín",
+          "que_ha_pasado": "Las elecciones municipales en Taiwán han dejado un mapa político repartido, donde la oposición ha logrado retener la alcaldía clave de Taipéi mientras el partido del gobierno ha cosechado notables resultados en sus feudos tradicionales. Los comicios han tenido lugar bajo una persistente presión militar y declaraciones de disuasión procedentes de Pekín.",
+          "por_que_importa": "La política local insular actúa como barómetro de la cohesión social frente al desafío soberanista chino. El reparto del poder territorial condiciona la fortaleza interna del ejecutivo para mantener una postura firme de defensa sin desgastar su respaldo popular antes de los próximos comicios presidenciales.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/internacional/2026/11/29/6b0bae5fe4d4d8126d8b456e.html"
+            }
+          ]
+        },
+        {
+          "titular": "Cierre de fronteras en el Báltico: se intensifica el aislamiento entre Rusia y Europa",
+          "que_ha_pasado": "Las comunicaciones terrestres para pasajeros entre el territorio ruso y la Unión Europea sufren un nuevo recorte tras la decisión de Estonia de suspender el paso de líneas de autobuses transfronterizas. La clausura supone la interrupción de una de las últimas vías directas de tránsito civil tras el endurecimiento de los controles fronterizos.",
+          "por_que_importa": "Este paso materializa la consolidación de una brecha física y política permanente en el flanco oriental europeo. La medida afecta de lleno a la movilidad de la población con lazos a ambos lados del límite territorial y evidencia el progresivo desacoplamiento de infraestructuras entre Moscú y el bloque comunitario.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-11-29/ultimo-viaje-a-bordo-del-autobus-que-unia-a-rusia-con-europa.html"
+            }
+          ]
+        },
+        {
+          "titular": "Contactos de urgencia en Israel para tratar de evitar un nuevo bloqueo institucional",
+          "que_ha_pasado": "El primer ministro en funciones de Israel, Benjamin Netanyahu, mantiene intensas reuniones con figuras de la oposición como Gadi Eisenkot con el objetivo de encauzar la formación de un ejecutivo estable. Las conversaciones buscan apurar los últimos días del plazo legal antes de abocar al país a una nueva convocatoria electoral.",
+          "por_que_importa": "La recurrente inestabilidad parlamentaria en Tel Aviv dificulta la adopción de decisiones estratégicas de largo alcance en materia de seguridad nacional y política exterior. La falta de una mayoría sólida limita además la capacidad de negociación del país ante la volátil situación en Oriente Próximo y en sus alianzas internacionales.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "El centro-derecha francés explora nuevos liderazgos para articular una alternativa frente al avance lepenista",
+          "que_ha_pasado": "Diversos sectores del conservadurismo francés tratan de consensuar una figura unificada capaz de medirse con la extrema derecha en los próximos horizontes electorales. En este proceso ha emergido con fuerza el alcalde de Cannes, David Lisnard, como referente de un discurso de corte marcadamente liberal y reformista.",
+          "por_que_importa": "La fragmentación prolongada de la derecha tradicional en Francia ha dejado el terreno político dominado por la polarización entre el oficialismo y el frente nacionalista. Encontrar una candidatura transversal resulta indispensable para reorganizar las coaliciones republicanas de cara a eventuales segundas vueltas electorales.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-11-29/el-centroderecha-frances-se-asoma-a-una-lucha-fratricida-para-buscar-un-candidato-unitario.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "La deuda corporativa de las Big Tech paga rendimientos superiores al Tesoro de EE. UU.",
+          "que_ha_pasado": "Los bonos de largo plazo emitidos por las grandes compañías tecnológicas han comenzado a cotizar con rentabilidades superiores a las de la deuda pública estadounidense. Esta ampliación de los diferenciales de crédito coincide con correcciones en las valoraciones bursátiles de las firmas del sector.",
+          "por_que_importa": "Las descomunales necesidades de capital para construir centros de datos y redes de supercomputación están saturando las emisiones corporativas. Los inversores exigen ahora una mayor prima de riesgo ante las dudas sobre el periodo de retorno y la rentabilidad de las inversiones masivas en inteligencia artificial.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-29/los-bonos-de-los-gigantes-tecnologicos-mas-rentabilidad-y-un-riesgo-que-cala-en-todo-el-mercado.html"
+            }
+          ]
+        },
+        {
+          "titular": "Los ataques a la siderurgia en Ucrania amenazan la viabilidad de sus arterias industriales",
+          "que_ha_pasado": "Una serie de bombardeos sobre las principales instalaciones siderúrgicas ucranianas ha provocado la detención total de su actividad por primera vez en la historia reciente. Dirigentes locales han mostrado su preocupación por la posible conversión de áreas fabriles clave en ciudades fantasma desprovistas de actividad económica.",
+          "por_que_importa": "El sector metalúrgico representa un pilar fundamental para las exportaciones y los ingresos fiscales del Estado ucraniano. La destrucción de su base manufacturera lastra la recuperación económica interna y dispara los compromisos de financiación externa requeridos para la reconstrucción del país.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a"
+            }
+          ]
+        },
+        {
+          "titular": "Eli Lilly lanza una ofensiva compradora de 34.000 millones tras el boom de los fármacos contra la obesidad",
+          "que_ha_pasado": "La multinacional farmacéutica Eli Lilly ha cerrado un paquete de adquisiciones valorado en 34.000 millones de dólares para sumar activos biotecnológicos en diversas especialidades médicas. El despliegue de capital se ha financiado con los elevados flujos de caja generados por sus tratamientos metabólicos.",
+          "por_que_importa": "Las grandes firmas del sector buscan reinvertir sus ganancias récord para mitigar el riesgo de concentración de ingresos ante la futura expiración de patentes clave. Esta estrategia pone de manifiesto cómo el éxito comercial en el segmento de la obesidad está reconfigurando la estructura del sector biotecnológico.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "El sector legal y el capital privado revisan sus modelos de negocio por la disrupción de la IA",
+          "que_ha_pasado": "Operaciones de adquisición de firmas legales en Estados Unidos sufren retrasos mientras los fondos de inversión exigen adaptar los contratos de asesoría al impacto de la automatización. Las partes analizan cómo sustituir la facturación basada en horas de trabajo por esquemas vinculados al valor aportado.",
+          "por_que_importa": "La integración de modelos de lenguaje avanzado no solo incrementa la eficiencia, sino que altera la métrica de ingresos de los servicios profesionales intensivos en conocimiento. Adaptar las estructuras de precios a este nuevo entorno es una prioridad crítica para la consultoría estratégica y el asesoramiento corporativo.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "OpenAI contraataca a Apple en los tribunales acusándola de prácticas monopólicas en IA",
+          "que_ha_pasado": "OpenAI ha interpuesto una demanda contra Apple alegando que el fabricante de dispositivos ejerce influencias indebidas sobre suministradores de la industria para entorpecer el avance de competidores. El movimiento responde a la acción judicial previa iniciada por Apple durante el verano.",
+          "por_que_importa": "El litigio expone el endurecimiento de la pugna por dominar la infraestructura de distribución y la integración de asistentes de inteligencia artificial en el hardware de gran consumo. El desenlace marcará las reglas de juego entre las plataformas de desarrollo de software generativo y los propietarios de los ecosistemas de dispositivos.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+            }
+          ]
+        },
+        {
+          "titular": "Detectado el empleo no autorizado de terminales satelitales en operaciones militares en Oriente Próximo",
+          "que_ha_pasado": "Informes del sector de defensa indican que fuerzas armadas iraníes habrían hecho uso de la red de conectividad por satélite Starlink en el transcurso de maniobras militares en la región. La noticia ha provocado una fuerte reacción en la dirección de SpaceX, contraria al empleo de sus servicios por regímenes sujetos a embargos.",
+          "por_que_importa": "La expansión de infraestructuras comerciales de doble uso complica los mecanismos de control sobre las exportaciones tecnológicas y la efectividad de los regímenes de sanciones. La regulación y gobernanza sobre la neutralidad estratégica de los operadores de satélites se confirman como un desafío geopolítico de primera magnitud.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+            }
+          ]
+        },
+        {
+          "titular": "Aragón creará un centro de pruebas para la integración de robótica avanzada en líneas de montaje",
+          "que_ha_pasado": "La comunidad de Aragón ha anunciado la puesta en marcha para 2027 de unas instalaciones destinadas al adiestramiento y validación de robots androides en entornos industriales reales. El objetivo es facilitar la transición de los prototipos tecnológicos a las exigencias operativas de las plantas de producción.",
+          "por_que_importa": "El despliegue efectivo de la robótica colaborativa exige superar la fase de desarrollo en laboratorio mediante la simulación de tareas complejas en la cadena de suministro. Iniciativas de esta envergadura posicionan a la industria regional como un polo relevante en la automatización industrial europea.",
+          "fuentes": [
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/robotica-e-ia/aragon-montara-gimnasio-para-robots-2027-donde-aprenderan-oficio-operarios-fabricas"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "Jornada electoral del 29-N en España con altos niveles de participación",
+          "que_ha_pasado": "Las urnas han abierto en todo el territorio nacional en unas elecciones generales caracterizadas por una elevada movilización del electorado y una pronunciada división de bloques. Los líderes de los principales partidos han emitido sus votos durante las primeras horas de la mañana subrayando la trascendencia del resultado para la estabilidad del país.",
+          "por_que_importa": "Los comicios no solo determinarán la composición del Congreso de los Diputados, sino que definirán el modelo de alianzas parlamentarias y las prioridades de política económica y fiscal para los próximos cuatro años. La jornada se perfila decisiva tras una legislatura marcada por equilibrios presupuestarios complejos.",
+          "fuentes": [
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html"
+            },
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/28/6b0b09c4e4d4d8da3d8b4574.html"
+            },
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html"
+            },
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1"
+            },
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "Politico Europe",
+              "url": "https://www.politico.eu/article/spanish-pm-candidate-alberto-nunez-feijoo-visits-ceuta-during-election-blackout-day/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            }
+          ]
+        },
+        {
+          "titular": "El impacto internacional del 29-N y la reorganización del mapa político nacional",
+          "que_ha_pasado": "Las elecciones españolas captan la atención de los observadores europeos como arranque del ciclo electoral en la Unión Europea, donde se evalúa el crecimiento de las fuerzas de centro-derecha y la irrupción de agrupaciones políticas de protesta de reciente creación que disputan el voto descontento.",
+          "por_que_importa": "Las fluctuaciones en el mapa político nacional repercuten de forma directa en las mayorías necesarias para sacar adelante iniciativas clave en las instituciones comunitarias. El peso de las nuevas opciones parlamentarias servirá de indicador sobre el nivel de fragmentación política en el contexto europeo.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-11-29/espana-marca-el-inicio-de-un-superciclo-electoral-en-europa.html"
+            },
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-11-29/alvise-perez-que-dedicaba-antes-fundar-acabo-fiesta_4461513/"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "El fin del modelo de los «museos-marca»: las grandes pinacotecas frenan su expansión exterior",
+          "que_ha_pasado": "Grandes iniciativas institucionales como el Guggenheim en Abu Dabi o las sedes internacionales del Pompidou muestran signos de agotamiento tras décadas de rápido crecimiento transnacional. Las principales entidades artísticas están desplazando su prioridad hacia alianzas temporales y plataformas digitales para extender su prestigio sin incurring en los costes de aperturas fijas.",
+          "por_que_importa": "El modelo de franquiciado cultural ha sido durante años un instrumento central en las estrategias de proyecciones urbanas y turismo global. Su estancamiento refleja las dificultades presupuestarias del sector y un cambio de rumbo hacia formas de cooperación internacional más flexibles y sostenibles.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-11-29/los-museos-marca-tocan-techo-tras-decadas-de-expansion-internacional.html"
+            },
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/cultura/2026-11-29/los-museos-marca-tocan-techo-tras-decadas-de-expansion-internacional.html"
+            }
+          ]
+        },
+        {
+          "titular": "Marcadores radiactivos de la Guerra Fría corrigen los cálculos sobre la longevidad marina",
+          "que_ha_pasado": "Un equipo de biólogos marinos ha utilizado la huella isotópica generada por las pruebas nucleares del siglo XX en las estructuras dentales de las orcas para recalibrar su estimación de edad. Las mediciones han desvelado que la esperanza de vida de estos mamíferos supera en más de 15 años las cifras estimadas mediante los recuentos tradicionales.",
+          "por_que_importa": "El estudio evidencia cómo los vestigios antropogénicos globales pueden servir como herramientas imprevistas para la datación biológica de precisión. Conocer la verdadera estructura de edad de las especies marinas resulta imprescindible para formular planes de conservación marina científicamente fundamentados.",
+          "fuentes": [
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/ecologia-y-naturaleza/orca-aparecio-escocia-sus-dientes-decian-que-tenia-50-anos-bombas-nucleares-guerra-fria-demostraron-que-nos-faltaban-15"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Spread de crédito (Diferencial de crédito)",
+    "explicacion": "El spread de crédito representa el margen diferencial de rentabilidad que un emisor corporativo debe abonar en comparación con el tipo de interés que paga la deuda pública soberana de similar plazo, considerada libre de riesgo de impago. Este indicador refleja la prima adicional exigida por el mercado para compensar el riesgo crediticio, de liquidez o de gestión de la entidad emisora. Cuando los mercados perciben mayor incertidumbre estratégica o un volumen elevado de endeudamiento en un sector concreto, los diferenciales tienden a ensancharse.",
+    "ejemplo": "Recientemente, la deuda emitida por las grandes empresas tecnológicas ha comenzado a pagar rendimientos superiores a los bonos del Tesoro de EE. UU., debido al fuerte aumento del volumen de deuda emitida para financiar infraestructuras masivas de inteligencia artificial."
+  },
+  "fecha": "2026-11-29"
+}
