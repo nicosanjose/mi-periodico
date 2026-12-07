@@ -1,0 +1,258 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "Wall Street da el salto a la cotización continua de 23 horas diarias",
+      "resumen": "Las principales Bolsas de EE. UU. abren la operativa nocturna para captar capital en Asia y transformar el trading institucional global."
+    },
+    {
+      "titular": "Eisenkot sella una coalición de emergencia para desbancar a Netanyahu",
+      "resumen": "El exjefe del Estado Mayor israelí busca reunir la mayoría parlamentaria necesaria para investir un Gobierno en minoría."
+    },
+    {
+      "titular": "Un ciberataque masivo paraliza la producción global de baterías de LG",
+      "resumen": "La caída de los sistemas informáticos del gigante surcoreano interrumpe el suministro estratégico a fabricantes como Tesla y Hyundai."
+    },
+    {
+      "titular": "La industria global de armas alcanza una facturación récord de 724.000 millones",
+      "resumen": "El repunte de los conflictos bélicos impulsa las ventas de las cien mayores empresas de defensa del mundo, según el SIPRI."
+    },
+    {
+      "titular": "PP y Vox acuerdan auditar el sistema electoral e impugnar el resultado en Melilla",
+      "resumen": "Las formaciones pactan una comisión de investigación en el Congreso para elevar la presión institucional sobre el proceso de votación."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "Eisenkot articula un Gobierno alternativo para forzar el relevo de Netanyahu",
+          "que_ha_pasado": "El exjefe del Estado Mayor del ejército israelí, Gadi Eisenkot, ha anunciado la formación de una coalición de emergencia destinada a desplazar del poder a Benjamín Netanyahu. El dirigente centrista intentará someter su propuesta a votación parlamentaria para constituir un Ejecutivo en minoría en los próximos días.",
+          "por_que_importa": "El movimiento refleja las profundas divisiones internas entre la cúpula militar e inteligencia y la dirección política israelí tras meses de guerra. Un eventual cambio en la coalición gubernamental alteraría de forma sustancial la estrategia bélica en Gaza, el encaje de los acuerdos de paz regionales y la interlocución diplomática con Washington.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/internacional/2026/12/06/6b15af0ce9cf4adc4d8b4572.html"
+            }
+          ]
+        },
+        {
+          "titular": "La carrera por la Secretaría General de la ONU se enturbia por el papel de EAU en Sudán",
+          "que_ha_pasado": "La candidata emiratí Lana Nusseibeh figura entre las favoritas para asumir la Secretaría General de la ONU junto a la costarricense Rebeca Grynspan. Sin embargo, las denuncias sobre el respaldo financiero y militar de Emiratos Árabes Unidos a las milicias paramilitares sudanesas están erosionando su apoyo diplomático.",
+          "por_que_importa": "La sucesión al frente de Naciones Unidas pone a prueba la legitimidad del multilateralismo en un periodo de fragmentación geopolítica. Otorgar el liderazgo de la ONU a una representante del estado señalado por alimentar una de las mayores crisis humanitarias actuales minaría la autoridad moral de la institución en mediación de conflictos.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-07/la-onu-se-asoma-al-vertigo-de-la-ingobernabilidad.html"
+            }
+          ]
+        },
+        {
+          "titular": "Las grandes potencias armamentísticas registran ingresos récord ante el rearme mundial",
+          "que_ha_pasado": "Las cien mayores empresas armamentísticas del planeta alcanzaron una facturación conjunta de 724.000 millones de euros en el último ejercicio, según datos del Instituto Internacional de Estudios para la Paz de Estocolmo (SIPRI). El incremento responde a la alta demanda de municiones, vehículos y sistemas de defensa aérea.",
+          "por_que_importa": "El dato ratifica la consolidación de un nuevo ciclo militar tras la invasión de Ucrania y el repunte de tensiones en Oriente Próximo. Para los presupuestos estatales, este gasto sostenido implica presiones sobre el déficit público y una reasignación de capital productivo hacia la industria pesada de defensa.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-07/los-gigantes-del-mercado-de-armas-disparan-sus-ingresos-en-plena-escalada-belica.html"
+            }
+          ]
+        },
+        {
+          "titular": "La inminente retirada de los cascos azules amenaza con desestabilizar el sur de Líbano",
+          "que_ha_pasado": "El mandato de la misión de paz de Naciones Unidas en Líbano (FINUL) expira el próximo 31 de diciembre sin un acuerdo claro para su renovación o sustitución. El mando militar desplegado en la zona advierte de que el vacío institucional dejará la frontera expuesta al choque directo entre las fuerzas israelíes y milicias locales.",
+          "por_que_importa": "Las misiones de mantenimiento de la paz actúan como cortafuegos preventivos al mantener canales directos de desescalada diplomática. Sin la presencia de observadores internacionales, cualquier incidente en el terreno corre el riesgo de escalar velozmente hacia un conflicto abierto de mayor escala sin mediadores sobre el terreno.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-07/miedo-e-incertidumbre-por-la-retirada-de-los-cascos-azules-del-sur-de-libano-abrira-la-puerta-al-caos.html"
+            },
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/internacional/2026-12-07/miedo-e-incertidumbre-por-la-retirada-de-los-cascos-azules-del-sur-de-libano-abrira-la-puerta-al-caos.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "Wall Street estrena la cotización de 23 horas diarias para captar capital global",
+          "que_ha_pasado": "Las bolsas estadounidenses han iniciado oficialmente su nuevo esquema de negociación extendida de 23 horas diarias, facilitando la operativa de inversores institucionales y minoristas en el horario matinal asiático. La medida sitúa a los gigantes tecnológicos como el principal motor de liquidez fuera de las horas de rueda habituales.",
+          "por_que_importa": "El cambio elimina la barrera temporal del cierre nocturno y transforma la gestión del riesgo de mercado. La asimilación en tiempo real de noticias corporativas o datos macroeconómicos acelerará la volatilidad global y obligará a las firmas de consultoría y gestión de activos a reestructurar sus mesas de operaciones 24/7.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1"
+            },
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/wall-street-opera-casi-sin-descanso-estrena-la-negociacion-de-23-horas-con-las-tecnologicas-como-protagonistas.html"
+            }
+          ]
+        },
+        {
+          "titular": "La rentabilidad de la deuda soberana apuntala un encarecimiento estructural del capital",
+          "que_ha_pasado": "Los analistas prevén nuevas subidas de tipos de interés por parte de la Reserva Federal debido a la persistencia de las tensiones inflacionistas. Al mismo tiempo, el rendimiento del bono estadounidense a 10 años se consolida en niveles elevados, marcando el coste de la deuda global a largo plazo.",
+          "por_que_importa": "El fin de la era del dinero barato implica que los costes de endeudamiento para gobiernos y corporaciones permanecerán elevados de forma prolongada. Este cambio endurece los criterios de viabilidad para proyectos de inversión a largo plazo y acusa la presión fiscal sobre economías con altos niveles de deuda pública acumulada.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Hernández de Cos afronta el examen de la Eurocámara para asumir la presidencia del BCE",
+          "que_ha_pasado": "El exgobernador del Banco de España comparece ante el Parlamento Europeo como candidato principal para liderar el Banco Central Europeo. El examen aborda la gestión de la inflación persistente en la eurozona y la contención de eventuales crisis de deuda en países miembros como Francia.",
+          "por_que_importa": "Su eventual llegada al frente de la autoridad monetaria europea marca un perfil eminentemente técnico frente a etapas de liderazgo más político. La capacidad del BCE para preservar la estabilidad de precios sin ahogar el crecimiento europeo será crucial en un contexto de fragmentación fiscal dentro del bloque.",
+          "fuentes": [
+            {
+              "nombre": "Politico Europe",
+              "url": "https://www.politico.eu/article/pablo-hernandez-de-cos-new-european-central-bank-president/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            },
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-afronta-su-primer-examen-para-convertirse-en-presidente-del-bce.html"
+            }
+          ]
+        },
+        {
+          "titular": "España aprueba la máxima capacidad operativa del gasoducto Medgaz desde Argelia",
+          "que_ha_pasado": "El Gobierno ha autorizado el uso a pleno rendimiento del gasoducto que une Argelia con la península ibérica, gestionado por Sonatrach, Naturgy y BlackRock. La instalación podrá transportar hasta 10.900 millones de metros cúbicos de gas natural al año.",
+          "por_que_importa": "La medida apuntala la seguridad de suministro energético de España en pleno proceso de desacople del combustible ruso en el continente. Asimismo, consolida la reactivación de las relaciones estratégicas y comerciales entre Madrid y Argel en un mercado gasista europeo sometido a alta volatilidad.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/companias/2026-12-07/el-gobierno-autoriza-al-gasoducto-argelino-de-medgaz-su-maxima-capacidad-de-transporte.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "Un ciberataque paraliza la red internacional de plantas de baterías de LG",
+          "que_ha_pasado": "Una desconexión forzada por ciberseguridad ha detenido la cadena de montaje en las fábricas globales de LG Energy Solution. La compañía es uno de los mayores proveedores mundiales de celdas de batería para grupos automovilísticos como Tesla, General Motors y Hyundai.",
+          "por_que_importa": "El incidente pone de manifiesto la extrema vulnerabilidad de la cadena de suministro industrial de los vehículos eléctricos. En el ámbito corporativo, evidencia que la continuidad operativa depende cada vez más de la resiliencia cibersegura de proveedores clave de componentes criticos.",
+          "fuentes": [
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/seguridad/ciberataque-paraliza-fabricas-mundiales-lg-que-proveen-baterias-a-tesla-gm-hyundai"
+            }
+          ]
+        },
+        {
+          "titular": "Apple planea crear una tienda de aplicaciones dedicada a agentes autónomos de IA",
+          "que_ha_pasado": "La compañía tecnológica trabaja en el desarrollo de una sección especializada en su ecosistema de aplicaciones para integrar asistentes virtuales y agentes de inteligencia artificial de terceros directamente en la infraestructura de Siri.",
+          "por_que_importa": "A medida que la tecnología evoluciona de modelos conversacionales a agentes capaces de ejecutar acciones de forma autónoma, el control sobre el canal de distribución resulta clave. Apple busca extender su modelo de comisiones y gobernanza de software hacia el mercado incipiente de la automatización personal.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+            }
+          ]
+        },
+        {
+          "titular": "Satya Nadella sitúa la ventaja competitiva en la integración de la IA y no en su consumo",
+          "que_ha_pasado": "El consejero delegado de Microsoft ha defendido que las empresas ganadoras del ciclo tecnológico no serán las que utilicen más volumen de inteligencia artificial, sino las que logren reestructurar internamente sus procesos de trabajo para extraer valor de ella.",
+          "por_que_importa": "Supone un giro en el discurso de la industria tecnológica hacia una fase de madurez operativa. Para la consultoría de negocio, el foco inversor de los grandes clientes migra del despliegue experimental de modelos masivos hacia la consecución de retornos de inversión palpables en productividad.",
+          "fuentes": [
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/robotica-e-ia/satya-nadella-ceo-microsoft-empresas-que-ganen-no-seran-que-usen-ia"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "PP y Vox acuerdan auditar el sistema electoral e impugnar las elecciones en Melilla",
+          "que_ha_pasado": "El Partido Popular y Vox han pactado en el Congreso de los Diputados la creación de una comisión de investigación sobre las garantías del sistema de votación en España. Paralelamente, ambas formaciones recurrirán el recuento electoral de Melilla ante la Junta Electoral Central.",
+          "por_que_importa": "La iniciativa eleva la tensión institucional al proyectar sombras de duda sobre el procedimiento de votación y la neutralidad del escrutinio. Forma parte de la estrategia parlamentaria de la oposición para fiscalizar la legitimidad del bloque gubernamental mediante el cuestionamiento de las dinámicas electorales.",
+          "fuentes": [
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/espana/2026-12-07/ultima-hora-de-la-actualidad-politica-en-directo.html"
+            },
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-12-07/el-pp-y-vox-impulsaran-una-comision-de-investigacion-sobre-las-garantias-del-sistema-electoral_4479840/"
+            }
+          ]
+        },
+        {
+          "titular": "El PP exige acotar la capacidad de acción del Gobierno durante su etapa en funciones",
+          "que_ha_pasado": "La dirección del Partido Popular ha enviado una propuesta a La Moncloa en la que requiere acceder anticipadamente a las decisiones del Consejo de Ministros y reclama imponer restricciones legales al Ejecutivo en funciones, impidiendo medidas de calado como los indultos.",
+          "por_que_importa": "El movimiento incide en la falta de concreción de la normativa española sobre el alcance exacto de un Gobierno en interinidad. La batalla política busca reducir al mínimo el margen de maniobra del Gabinete saliente y condicionar el traspaso de poderes en periodos de bloqueo parlamentario.",
+          "fuentes": [
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-exige-a-sanchez-conocer-de-antemano-las-decisiones-que-llevara-en-funciones-al-consejo-de-ministros.html"
+            }
+          ]
+        },
+        {
+          "titular": "El recuento del voto exterior en Madrid valida el escrutinio sin alterar la correlación de fuerzas",
+          "que_ha_pasado": "La contabilización de las actas de los residentes en el extranjero (voto CERA) en la Comunidad de Madrid ha confirmado el triunfo del Partido Popular, seguido por el PSOE y Vox, manteniendo intacta la asignación original de escaños.",
+          "por_que_importa": "Tras la supresión del sistema de voto rogado, el censo exterior ha adquirido una relevancia táctica destacada en comicios ajustados. En esta ocasión, la ausencia de variaciones consolida las mayorías parlamentarias obtenidas el día de la votación presencial.",
+          "fuentes": [
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-gana-en-madrid-el-voto-cera-que-no-altera-el-recuento-del-29-n.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "La pujanza de la escena canaria reconfigura el panorama cultural y musical en España",
+          "que_ha_pasado": "Artistas como el músico Quevedo y autoras como Andrea Abreu encabezan un auge de creativos procedentes de Canarias que lideran las listas de reproducciones musicales y de ventas literarias haciendo gala del habla y la identidad insular.",
+          "por_que_importa": "Muestra una descentralización progresiva de la producción cultural española, históricamente supeditada al eje Madrid-Barcelona. La integración de especificidades lingüísticas y regionales se consolida como un factor de autenticidad muy valorado comercialmente por las nuevas audiencias globales.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-07/la-musica-canaria-conquista-las-listas-de-espana-vivimos-una-primavera-cultural-en-las-islas.html"
+            }
+          ]
+        },
+        {
+          "titular": "Polémica por la privatización de Perlora, icono de las vacaciones obreras asturianas",
+          "que_ha_pasado": "Organizaciones de arquitectos, sindicatos y asociaciones de vecinos han manifestado su rechazo a los planes de licitación privada para reabrir la ciudad de vacaciones de Perlora (Asturias), un complejo residencial público construido durante el franquismo para el asueto de los trabajadores.",
+          "por_que_importa": "Plantea el choque entre la conservación del patrimonio histórico de la arquitectura social del siglo XX y la tendencia gubernamental a buscar inversores privados para sostener activos públicos en desuso. Abre un debate sobre la turistificación y la pérdida de uso social del suelo patrimonial.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-11-07/perlora-la-ciudad-de-vacaciones-franquista-que-enfrenta-un-futuro-rodeado-de-polemica.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Política de mendigar al vecino (Beggar-thy-neighbor)",
+    "explicacion": "Estrategia de política económica en la que un país intenta solucionar sus problemas internos (como el desempleo, el bajo crecimiento o el déficit comercial) mediante medidas proteccionistas que empeoran directamente la situación de sus socios comerciales. Estas tácticas incluyen devaluaciones competitivas de la divisa, aranceles punitivos o subsidios masivos a la producción local para desplazar competidores extranjeros. Aunque puede generar beneficios a corto plazo para la economía que la aplica, suele provocar respuestas de represalia entre los aliados, derivando en un deterioro generalizado del comercio global y la eficiencia de los mercados.",
+    "ejemplo": "La aprobación de paquetes masivos de subsidios industriales por parte de las grandes potencias para atraer la fabricación de chips y tecnología limpia a sus territorios, perjudicando la competitividad de las industrias exportadoras de países vecinos."
+  },
+  "fecha": "2026-12-07"
+}
