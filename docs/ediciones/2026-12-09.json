@@ -1,0 +1,255 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "Los hutíes golpean el corazón financiero de Riad al atacar el rascacielos Kingdom Tower",
+      "resumen": "La milicia yemeni impacta con un proyectil la emblemática torre de la capital saudí provocando al menos 13 heridos y elevando la tensión geopolítica regional."
+    },
+    {
+      "titular": "La Reserva Federal afronta su decisión sobre tipos bajo presiones directas de la Casa Blanca",
+      "resumen": "Donald Trump envía cartas exigiendo bajadas de tipos al banco central estadounidense mientras la volatilidad cunde en los mercados a la espera del anuncio."
+    },
+    {
+      "titular": "Sánchez y Feijóo acuerdan reunirse este lunes en Moncloa para encauzar el traspaso de poderes",
+      "resumen": "Tras días de fricciones públicas y acusaciones mutuas, ambos líderes buscarán ordenar los cauces institucionales de información."
+    },
+    {
+      "titular": "El Parlamento de Israel ultima la votación que pondría fin al Gobierno de Netanyahu",
+      "resumen": "El exjefe del Estado Mayor Gadi Eisenkot perfila los apoyos necesarios en la Knéset para constituir un nuevo ejecutivo y revertir la reforma judicial."
+    },
+    {
+      "titular": "Microsoft abandera una propuesta para regular la IA obligando al uso de infraestructuras 'cloud'",
+      "resumen": "El gigante informático plantea exigencias legales de seguridad que limitarían el desarrollo de modelos avanzados fuera de la nube corporativa."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "Un ataque hutí con proyectiles alcanza la Kingdom Tower de Riad y deja 13 heridos",
+          "que_ha_pasado": "Al menos 13 personas han resultado heridas en Riad después de que un proyectil lanzado por la milicia rebelde hutí impactara contra la torre Kingdom Center, centro neurálgico del poder económico saudí. El incidente se suma al ataque perpetrado días antes con drones contra otro rascacielos de la capital.",
+          "por_que_importa": "La intensificación de las incursiones hutíes sobre objetivos urbanos y financieros saudíes busca deteriorar el atractivo inversor y la percepción de seguridad en el Golfo Persico. El ataque amplifica las ramificaciones regionales del conflicto de Oriente Próximo y complica los esfuerzos diplomáticos de desescalada.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-09/al-menos-13-heridos-en-un-ataque-de-los-huties-contra-la-torre-del-kingdom-center-de-riad-la-capital-de-arabia-saudi.html"
+            },
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "La Knéset votará la investidura de Eisenkot para formar un nuevo Gobierno en Israel",
+          "que_ha_pasado": "El exjefe del Estado Mayor de Israel, Gadi Eisenkot, apura las negociaciones parlamentarias para cerrar un acuerdo de coalición antes de la sesión de investidura fijada para este jueves. El pacto incluye derogar elementos clave de la polémica reforma judicial que desencadenó protestas masivas durante el mandato de Benjamin Netanyahu.",
+          "por_que_importa": "El relevo en el Ejecutivo certificaría la salida del primer ministro más longevo en la historia del país y reconfiguraría el tablero político de la región. Un gabinete liderado por perfiles de la cúpula militar podría buscar un giro estratégico en la gestión de las operaciones de defensa y la reconstrucción institucional.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html"
+            },
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Irán decreta un paro institucional forzoso por la falta de gas y el repunte de gripe",
+          "que_ha_pasado": "El Gobierno iraní ha anunciado la paralización de la actividad del sector público en el país a causa del desabastecimiento en sus infraestructuras gasistas, dañadas por ataques atribuidos a Estados Unidos. Las autoridades han advertido a la población de que afrontará uno de los inviernos más severos en décadas.",
+          "por_que_importa": "La vulnerabilidad energética de Teherán evidencia el impacto directo de las operaciones contra su infraestructura crítica en un momento de marcada debilidad socioeconómica interna. La crisis de suministros puede exacerbar el descontento popular y acotar el margen de maniobra exterior de la República Islámica.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "Las tensiones por la soberanía de las Malvinas descarrilan las negociaciones comerciales entre el Reino Unido y Mercosur",
+          "que_ha_pasado": "Las conversaciones bilaterales para estructurar un acuerdo de libre comercio entre el Reino Unido y el bloque sudamericano se han suspendido por la reactivación de las disputas territoriales sobre las islas Malvinas promovidas por Argentina. Londres ha admitido el colapso del diálogo diplomático tras varios meses de escalada del desacuerdo.",
+          "por_que_importa": "El fracaso muestra cómo los contenciosos de soberanía histórica mantienen la capacidad de paralizar la agenda de integración económica transatlántica. Para la diplomacia británica supone un revés en su intento de diversificar socios comerciales mundiales tras su salida de la Unión Europea.",
+          "fuentes": [
+            {
+              "nombre": "Politico Europe",
+              "url": "https://www.politico.eu/article/uk-mercosur-trade-talks-break-down-over-falklands-tensions-minister-admits/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "Cautela en las bolsas ante la reunión de la Fed y la presión inédita de Trump sobre los tipos",
+          "que_ha_pasado": "Los principales índices bursátiles registran contención mientras la Reserva Federal celebra su reunión de política monetaria en medio de una carta enviada por Donald Trump exigiendo recortes de tipos. La tensión inversora se ve agravada por la incertidumbre en el sector tecnológico ante el retraso de los resultados de Nvidia.",
+          "por_que_importa": "La presión epistolar directa de la Casa Blanca sobre los miembros del comité monetario representa una injerencia sin precedentes recientes a la independencia de la Fed. Cualquier desviación entre la senda de tipos que fije el banco central y las expectativas políticas amenaza con detonar episodios de volatilidad en los mercados de renta fija y variable.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/economia/2026-12-09/trump-escribio-a-los-miembros-de-la-reserva-federal-para-exigir-que-bajen-tipos-en-la-reunion-de-hoy.html"
+            },
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1"
+            },
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/economia/2026-12-09/trump-escribio-a-los-miembros-de-la-reserva-federal-para-exigir-que-bajen-tipos-en-la-reunion-de-hoy.html"
+            }
+          ]
+        },
+        {
+          "titular": "Boeing anuncia el despido de 2.500 empleados debido a los persistentes fallos en el 737",
+          "que_ha_pasado": "El fabricante aeroespacial estadounidense comenzará a entregar miles de notificaciones de despido para reducir un 5% la plantilla de su división de aviación comercial. La medida busca recortar gastos ante el impacto financiero generado por las paralizaciones en la producción del modelo 737.",
+          "por_que_importa": "El ajuste estructural pone de manifiesto la incapacidad de Boeing para resolver de forma rápida los cuellos de botella de sus líneas de montaje y recuperar los niveles de entrega prepandemia. El frenazo productivo repercute además de manera directa en los planes de expansión de las grandes aerolíneas mundiales.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/companias/2026-12-09/boeing-se-prepara-para-emitir-2500-avisos-de-despido-en-medio-de-los-problemas-de-produccion-del-avion-737.html"
+            }
+          ]
+        },
+        {
+          "titular": "CAF afianza su expansión en Estados Unidos con pedidos de transporte limpio por más de 100 millones de euros",
+          "que_ha_pasado": "La compañía española CAF iniciará la fabricación de autobuses eléctricos en territorio estadounidense con un encargo inicial de 26 unidades para la ciudad de Los Ángeles. A esta adjudicación se suma un nuevo contrato de tranvías en Portland que refuerza su cartera en el mercado norteamericano.",
+          "por_que_importa": "Los contratos consolidan la posición de la industria española de bienes de equipo en el proceso de modernización del transporte público estadounidense. El movimiento muestra cómo el cumplimiento de los requisitos de producción local exige a los proveedores internacionales el despliegue de capacidad manufacturera directa en suelo estadounidense.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/companias/2026-12-09/caf-iniciara-la-produccion-de-autobuses-electricos-en-ee-uu-con-una-flota-de-26-unidades-para-los-angeles.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "Spotify recorta 400 empleos y prevé nuevos ajustes para contener costes",
+          "que_ha_pasado": "La compañía de servicios de audio ha iniciado el despido de 400 trabajadores, lo que representa cerca del 5% de su fuerza laboral global. Además, la dirección ha advertido de que negociará con los comités de empresa la supresión de unos 250 puestos adicionales a lo largo del próximo año.",
+          "por_que_importa": "El anuncio confirma que el sector tecnológico mantiene la disciplina de costes e intensifica la reorganización de plantillas tras el ciclo de sobrecontratación vivido años atrás. Las grandes plataformas priorizan la rentabilidad del flujo de caja sobre la mera expansión de usuarios.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/"
+            },
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce"
+            }
+          ]
+        },
+        {
+          "titular": "Microsoft aboga por regular la IA supeditando el desarrollo avanzado a las plataformas de su nube",
+          "que_ha_pasado": "El presidente de Microsoft, Brad Smith, ha hecho públicas sus propuestas legislativas para gobernar la inteligencia artificial, que incluyen la prohibición de algoritmos destinados a romper cifrados y de modelos autorecursivos sin supervisión. La iniciativa plantea que el control normativo se ejecute mediante el despliegue obligatorio en entornos de computación en la nube.",
+          "por_que_importa": "Aunque las medidas se presentan como un marco de seguridad pública, el modelo regulatorio sugerido beneficia la posición dominante de los proveedores de nube 'hyperscale'. Obligar a supervisar la IA desde la nube crea importantes barreras de entrada para desarrolladores independientes y plataformas de código abierto.",
+          "fuentes": [
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/seguridad/microsoft-ha-pedido-que-regulen-ia-que-verdad-propone-que-control-pase-su-nube"
+            }
+          ]
+        },
+        {
+          "titular": "El Estado de Nueva York recurre a la IA para eliminar más de 500 tramas de burocracia administrativa",
+          "que_ha_pasado": "La gobernadora de Nueva York, Kathy Hochul, ha anunciado la aprobación de más de medio millar de simplificaciones normativas en decenas de agencias estatales impulsadas mediante el análisis automatizado de procesos con inteligencia artificial.",
+          "por_que_importa": "La iniciativa representa uno de los mayores proyectos de aplicación directa de herramientas algorítmicas para la eficiencia en el sector público. Establece un precedente para el trabajo de consultoría de administración pública en materia de auditoría regulatoria y reducción de cargas burocráticas.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "Sánchez y Feijóo se reunirán el lunes en Moncloa en medio del debate sobre el traspaso de poderes",
+          "que_ha_pasado": "Pedro Sánchez y Alberto Núñez Feijóo mantendrán un encuentro oficial el próximo lunes en el Palacio de la Moncloa. La cita se produce tras las discrepancias públicas suscitadas por las peticiones formuladas por el Partido Popular sobre la entrega de documentación y el funcionamiento de la transición institucional.",
+          "por_que_importa": "La reunión busca formalizar los canales de interlocución directa entre los dos principales partidos en un contexto de elevada fricción política. El resultado del encuentro medirá la capacidad del sistema para sostener consensos básicos en cuestiones de Estado a pesar del clima de polarización parlamentaria.",
+          "fuentes": [
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/espana/2026-12-09/ultima-hora-de-la-actualidad-politica-en-directo.html"
+            },
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-12-09/sanchez-y-feijoo-se-veran-en-moncloa-el-lunes-para-avanzar-en-el-traspaso-de-poderes_4480715/"
+            }
+          ]
+        },
+        {
+          "titular": "Un ensayo clínico del grupo español SOLTI evita la quimioterapia en más de la mitad de pacientes con cáncer de mama",
+          "que_ha_pasado": "El grupo académico de investigación médica SOLTI ha hecho públicos los resultados de un ensayo clínico que demuestra que la administración previa de un fármaco específico permite prescindir de la quimioterapia en el 52% de las pacientes afectadas por cáncer de mama hormonal de alto riesgo.",
+          "por_que_importa": "El avance sitúa a la investigación médica española a la cabeza del desarrollo de la oncología personalizada y la desescalada de tratamientos invasivos. Prescindir de la quimioterapia reduce las secuelas secundarias graves en las pacientes y optimiza el uso de recursos en los servicios de salud pública.",
+          "fuentes": [
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/salud/2026/12/09/6b194959fc6c8393158b459d.html"
+            }
+          ]
+        },
+        {
+          "titular": "Roberta Metsola cierra los apoyos para presidir la Eurocámara hasta 2029",
+          "que_ha_pasado": "Los grupos parlamentarios popular, socialista y liberal han renovado su coalición en el Parlamento Europeo, garantizando el acuerdo para que la maltesa Roberta Metsola encadene un mandato inédito que mantendrá su liderazgo al frente de la institución hasta el final de la legislatura.",
+          "por_que_importa": "El pacto aporta estabilidad institucional a la toma de decisiones en la Unión Europea tras el reequilibrio de fuerzas de las pasadas elecciones. La continuidad del acuerdo tripartito confirma el dominio de las fuerzas centristas tradicionales frente al empuje de las formaciones de extrema derecha.",
+          "fuentes": [
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/internacional/2026/12/09/6b1943f7e4d4d8d43f8b4599.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "Carmen Machi conducirá la gala de los Premios Goya 2027 en Pamplona",
+          "que_ha_pasado": "La Academia de Cine ha designado a la actriz Carmen Machi para presentar la 41ª edición de los Premios Goya, que se celebrará el 6 de febrero de 2027 en la capital navarra bajo la dirección de Tinet Rovira y Ángel Custodio.",
+          "por_que_importa": "La elección consolida la estrategia institucional de itinerancia de la gran cita del cine español para descentralizar los eventos culturales de primer nivel fuera de Madrid. Apostar por una figura de gran popularidad busca asimismo reforzar los datos de audiencia del formato televisivo.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/premios-goya/2026-12-09/carmen-machi-y-felix-sabroso-presentara-la-gala-de-los-goya-2027-en-pamplona.html"
+            }
+          ]
+        },
+        {
+          "titular": "Picos de E. coli en el Támesis siembran dudas sobre la efectividad del nuevo superalcantarillado de Londres",
+          "que_ha_pasado": "Diversos análisis de calidad de las aguas del río Támesis han registrado niveles elevados y continuados de la bacteria E. coli durante el último año, cuestionando la capacidad real del nuevo sistema de alcantarillado para frenar los vertidos fecales.",
+          "por_que_importa": "El caso expone los desafíos técnicos de las megainfraestructuras hidráulicas frente a la intensidad de las lluvias extremas y la densidad urbana. El hallazgo incrementa la presión reguladora y social sobre las empresas de agua privadas del Reino Unido por sus deficiencias de gestión ambiental.",
+          "fuentes": [
+            {
+              "nombre": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Permuta de incumplimiento crediticio (Credit Default Swap - CDS)",
+    "explicacion": "Un Credit Default Swap (CDS) es un instrumento financiero derivado que funciona como una póliza de seguro contra el riesgo de impago de un emisor de deuda (sea un Estado o una corporación). En el acuerdo, el comprador realiza pagos periódicos al vendedor; a cambio, el vendedor se compromete a indemnizar la pérdida financiera en caso de que la entidad emisora incurra en un evento de crédito, como el impago de cupones o la quiebra. El precio o 'spread' del CDS refleja de forma inmediata la percepción que tiene el mercado sobre la solvencia y la calidad crediticia del emisor.",
+    "ejemplo": "Durante el periodo de incertidumbre operativa por los problemas de fabricación en su modelo 737, el coste de los CDS de Boeing se encareció notablemente, reflejando el aumento del coste que exigían los inversores para cubrirse ante un hipotético impago de la deuda de la compañía."
+  },
+  "fecha": "2026-12-09"
+}
