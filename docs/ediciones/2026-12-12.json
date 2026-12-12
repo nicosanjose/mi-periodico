@@ -1,0 +1,247 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "Una explosión masiva devasta una fábrica de armamento en Serbia bajo sospechas de sabotaje",
+      "resumen": "Las detonaciones en Barić dejan al menos 11 muertos y 1.600 heridos mientras la fiscalía investiga un posible vínculo con el conflicto ucraniano."
+    },
+    {
+      "titular": "El primer ministro belga dimite tras el colapso de las negociaciones presupuestarias",
+      "resumen": "Bart de Wever presenta su renuncia al rey Felipe tras romperse la coalición de gobierno, dejando al país con presupuestos prorrogados."
+    },
+    {
+      "titular": "Carles Puigdemont regresa a España y consuma la aplicación de la amnistía",
+      "resumen": "El expresidente catalán vuelve a Barcelona tras nueve años en Bélgica para asumir su acta de diputado en el Parlament."
+    },
+    {
+      "titular": "Irán intensifica sus ataques marítimos y amenaza el tráfico de crudo en el golfo de Omán",
+      "resumen": "Las incursiones contra buques mercantes frente a Fujairah obligan a los armadores a revisar los sistemas de transbordo en la región."
+    },
+    {
+      "titular": "Italia frena en seco la ampliación del mercado comunitario de emisiones de carbono",
+      "resumen": "Giorgia Meloni abandera la oposición de varios países europeos a extender el sistema cap-and-trade por su impacto en la competitividad."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "Una fuerte explosión destruye una fábrica de armamento en Serbia con sospechas de sabotaje",
+          "que_ha_pasado": "Una cadena de detonaciones en la fábrica de explosivos Prva Iskra en Barić, cerca de Belgrado, ha causado al menos 11 muertos y más de 1.600 heridos. La onda expansiva ha destruido gran parte del centro urbano colindante y la Fiscalía contra el Crimen Organizado ha asumido la investigación.",
+          "por_que_importa": "La planta es una infraestructura estratégica dentro del sector de defensa balcánico, que abastece tanto a mercados regionales como internacionales. De confirmarse la hipótesis del sabotaje en el contexto de la guerra en Ucrania, el incidente supondría una grave escalada de las operaciones encubiertas en suelo europeo y elevaría la vulnerabilidad de las cadenas de suministro militares.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html"
+            },
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "Politico Europe",
+              "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            }
+          ]
+        },
+        {
+          "titular": "El primer ministro de Bélgica dimite tras colapsar la negociación presupuestaria",
+          "que_ha_pasado": "Bart de Wever ha presentado la dimisión de su Ejecutivo tras la imposibilidad de acordar las cuentas públicas con sus socios de coalición. El rey Felipe ha aceptado la renuncia y le ha encargado liderar un Gobierno en funciones con presupuestos prorrogados.",
+          "por_que_importa": "La crisis presupuestaria evidencia las profundas fracturas políticas e identitarias que paralizan periódicamente la gobernabilidad belga. Esta inestabilidad dificulta la consolidación fiscal exigida por las reglas fiscales comunitarias y reduce la capacidad de maniobra de Bruselas como sede de las principales instituciones de la Unión Europea.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-12/el-primer-ministro-de-belgica-anuncia-su-dimision-tras-otro-fracaso-en-la-negociacion-presupuestaria.html"
+            },
+            {
+              "nombre": "Politico Europe",
+              "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            }
+          ]
+        },
+        {
+          "titular": "Polonia busca un asiento permanente en el G20 con el respaldo de Estados Unidos",
+          "que_ha_pasado": "Varsovia ha intensificado sus contactos diplomáticos con potencias emergentes para lograr una plaza fija en el G20 apoyada por Washington. Sin embargo, Rusia se opone formalmente a la iniciativa y varias economías del Sur Global muestran escepticismo.",
+          "por_que_importa": "El intento polaco refleja el deseo de Europa Central de traducir su peso geoeconómico y su gasto militar en mayor representatividad global. No obstante, la resistencia de Moscú y de otros países en desarrollo demuestra la creciente dificultad para reformar los foros multilaterales en un entorno de polarización entre bloques.",
+          "fuentes": [
+            {
+              "nombre": "Politico Europe",
+              "url": "https://www.politico.eu/article/trump-wants-poland-in-the-g20-russia-is-standing-in-the-way/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            }
+          ]
+        },
+        {
+          "titular": "Estonia fortifica su frontera oriental ante la combinación de presión militar e incursiones híbridas de Rusia",
+          "que_ha_pasado": "El Gobierno estonio ha incrementado el despliegue de infraestructuras defensivas y alambradas a lo largo de su frontera con Rusia. Tallin denuncia una campaña continuada que combina maniobras de espionaje, sabotajes y presión táctica para testar los límites de la Alianza Atlántica.",
+          "por_que_importa": "Estonia representa uno de los puntos geopolíticos más sensibles del flanco oriental de la OTAN. La estrategia del país báltico ilustra cómo los Estados limítrofes con Rusia adaptan sus doctrinas de seguridad nacional ante la guerra de zona gris, buscando desincentivar agresiones antes de que alcancen el umbral del enfrentamiento armado directo.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-12/estonia-convive-con-la-creciente-amenaza-rusa-en-dos-frentes-la-escalada-militar-y-la-estrategia-hibrida-de-sabotajes-y-espionajes.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "Los ataques de Irán en el golfo de Omán amenazan las rutas de exportación de crudo",
+          "que_ha_pasado": "Teherán ha intensificado sus acciones contra buques petroleros frente a la costa de Fujairah, obligando a los armadores a reorganizar sus operaciones logísticas y de transbordo. Los incidentes han encarecido inmediatamente los fletes marítimos en la zona.",
+          "por_que_importa": "El golfo de Omán y el estrecho de Ormuz son arterias vitales por las que transita una quinta parte del petróleo mundial. La reactivación de las hostilidades en este enclave estratégico incrementa la prima de riesgo geopolítico sobre las materias primas energéticas y tensiona las cadenas internacionales de suministro.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Italia frena la extensión del mercado europeo de derechos de emisión de carbono",
+          "que_ha_pasado": "La primera ministra italiana, Giorgia Meloni, ha liderado la oposición a ampliar el alcance del sistema comunitario de comercio de derechos de emisión (ETS). La medida detiene temporalmente la reforma regulatoria diseñada por la Comisión Europea.",
+          "por_que_importa": "El mercado de carbono es el pilar central de la política medioambiental de la Unión Europea para incentivar la descarbonización industrial. La postura de Italia refleja el creciente rechazo de varios Estados miembros a asumir los costes competitivos y sociales del Pacto Verde en medio de un contexto de débil crecimiento económico.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Los fallos informáticos en Estados Unidos provocan acopio de bienes y cancelaciones de vuelos",
+          "que_ha_pasado": "Semanas de interrupciones continuadas en los sistemas de información corporativos han provocado compras de pánico en supermercados y cancelaciones masivas de rutas aéreas en EE. UU. Las empresas afectadas tratan de restablecer sus plataformas operativas.",
+          "por_que_importa": "El episodio expone la fragilidad de la infraestructura digital subyacente a sectores esenciales como la aviación comercial y la distribución minorista. Las pérdidas económicas acumuladas ponen de relieve cómo la dependencia de sistemas informáticos centralizados representa un riesgo sistémico para el consumo y la movilidad nacional.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "La cancelación de la fusión entre SpaceX y Tesla destapa desacuerdos de gobernanza",
+          "que_ha_pasado": "La propuesta de integración corporativa entre la firma aeroespacial SpaceX y el fabricante automovilístico Tesla se ha cancelado bruscamente antes de formalizarse. La decisión deja sin efecto la creación del mayor conglomerado tecnológico bajo el control directo de Elon Musk.",
+          "por_que_importa": "La fallida operación buscaba sinergias entre la exploración espacial, la inteligencia artificial y los vehículos eléctricos, pero planteaba serias dudas legales y de valoración entre los inversores. Su abandono evita la contaminación cruzada de pasivos y alivia el escrutinio de los reguladores sobre el gobierno corporativo de ambas empresas.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart"
+            }
+          ]
+        },
+        {
+          "titular": "El cofundador de Anthropic cederá participaciones de la empresa a los nacidos entre 2022 y 2026",
+          "que_ha_pasado": "Tom Brown ha anunciado un plan para transferir una porción del capital accionarial de Anthropic a todos los niños nacidos en Estados Unidos en ese quinquenio. El objetivo declarado es distribuir directamente los rendimientos económicos generados por la IA.",
+          "por_que_importa": "La iniciativa representa una fórmula novedosa de redistribución privada del capital derivado de la automatización avanzada. Aunque su alcance real dependerá del valor futuro de la compañía, abre un precedente sobre la responsabilidad patrimonial de los pioneros de la inteligencia artificial ante el impacto distributivo de sus tecnologías.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+            }
+          ]
+        },
+        {
+          "titular": "La comercialización del sector aeroespacial permite comprar programas espaciales 'llave en mano'",
+          "que_ha_pasado": "El auge de los proveedores comerciales de lanzamiento y satélites está permitiendo a diversos países adquirir capacidades espaciales completas sin necesidad de desarrollar infraestructuras públicas previas. Varias naciones de tamaño medio han contratado ya estos servicios integrados.",
+          "por_que_importa": "El acceso comercial al espacio democratiza las capacidades de observación satelital y telecomunicaciones para gobiernos con presupuestos modestos. Sin embargo, este modelo traslada el control estratégico de infraestructuras críticas desde las agencias estatales hacia un reducido grupo de corporaciones tecnológicas privadas.",
+          "fuentes": [
+            {
+              "nombre": "Ars Technica",
+              "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "Carles Puigdemont regresa a Barcelona para consumar el acuerdo de amnistía tras nueve años de fuga",
+          "que_ha_pasado": "El expresidente de la Generalitat ha aterrizado en Barcelona procedente de Bruselas para acudir al Parlament tras haber permanecido huido de la justicia española desde 2017. Su llegada culmina el recorrido de la Ley de Amnistía aprobada por las Cortes General.",
+          "por_que_importa": "El retorno de Puigdemont cierra la etapa de judicialización derivada del proceso independentista catalán, pero reordena las fuerzas políticas en Cataluña y condiciona las alianzas del Gobierno central en el Congreso de los Diputados de cara al resto de la legislatura.",
+          "fuentes": [
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1d4ccfe4d4d8d9108b457d.html"
+            },
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regresa-a-barcelona-y-culmina-la-aplicacion-de-la-amnistia-tras-nueve-anos-en-belgica.html"
+            },
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "Patronal y partidos se enfrentan por las vacantes laborales y la cuantía de los salarios",
+          "que_ha_pasado": "El 40% de los empresarios españoles asegura tener dificultades para encontrar trabajadores, disparando el choque entre la CEOE y Vox sobre si la escasez se debe a la falta de mano de obra o a ofertas salariales insuficientes. Expertos laborales recuerdan que el crecimiento exige la incorporación de trabajadores extranjeros.",
+          "por_que_importa": "España evidencia una rigidez estructural en su mercado de trabajo al convivir con tasas de desempleo elevadas y puestos sin cubrir en sectores clave como la hostelería o la construcción. El resultado de este debate condicionará las políticas de inmigración y las reformas de la negociación colectiva.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/economia/2026-12-12/el-choque-de-vox-y-ceoe-resucita-el-debate-sobre-las-vacantes-de-empleo-faltan-trabajadores-o-mejores-salarios.html"
+            }
+          ]
+        },
+        {
+          "titular": "La industria química pide al Gobierno aplazar el fin de las nucleares y exigir protección frente a China",
+          "que_ha_pasado": "La patronal química Feique ha solicitado al Ejecutivo prorrogar el calendario de cierre de las centrales nucleares para abaratar los costes de la energía. Asimismo, exige a Bruselas la aplicación de medidas arancelarias proteccionistas ante la competencia de las importaciones chinas.",
+          "por_que_importa": "Los sectores electrointensivos advierten de los riesgos de pérdida de competitividad y deslocalización industrial frente a mercados con costes energéticos inferiores. La petición presiona al Gobierno para revisar su plan de transición energética y sumarse a las tesis proteccionistas en el seno de la UE.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/companias/2026-12-12/la-industria-quimica-reclama-al-nuevo-gobierno-aplazar-el-fin-de-las-nucleares-para-abaratar-el-precio-de-la-energia.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "El Reino Unido adapta la arquitectura de edificios históricos para proteger especies raras de murciélagos",
+          "que_ha_pasado": "Un programa de conservación dotado con 260.000 libras ha comenzado la rehabilitación de construcciones de piedra y casas antiguas en Gran Bretaña para crear refugios adecuados para especies amenazadas de murciélagos, adecuando grietas y tejados.",
+          "por_que_importa": "La iniciativa ilustra la confluencia entre la preservación del patrimonio arquitectónico rural y la restauración ecológica. Ante la pérdida de hábitats naturales, las infraestructuras históricas adaptadas emergen como herramientas clave para sostener la biodiversidad regional.",
+          "fuentes": [
+            {
+              "nombre": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "La industria cultural navideña se consolida como un motor económico impulsado por la nostalgia",
+          "que_ha_pasado": "El mercado del entretenimiento registra cada año el estreno de decenas de títulos cinematográficos y la venta masiva de libros vinculados a las fiestas de fin de año, convirtiendo la tradición en una de las campañas comerciales más rentables del sector.",
+          "por_que_importa": "El fenómeno demuestra cómo las industrias creativas rentabilizan la estacionalidad del consumo apoyándose en resortes emocionales compartidos. Esta dinámica asegura liquidez y volúmenes de ventas recurrentes fundamentales para la viabilidad de editoriales y distribuidoras.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/podcasts/la-culturra/2026-12-12/la-navidad-una-fabrica-de-nostalgia-y-felicidad.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Desapalancamiento financiero",
+    "explicacion": "El desapalancamiento es el proceso mediante el cual los agentes económicos (empresas, hogares o Gobiernos) reducen de forma continuada su nivel de endeudamiento amortizando pasivos o vendiendo activos, en lugar de recurrir a nuevo crédito. Este proceso suele desencadenarse tras períodos de sobreendeudamiento o contracción de las condiciones de financiación. A diferencia de una reestructuración puntual, el desapalancamiento implica una disciplina patrimonial prolongada que limita la capacidad de gasto e inversión, lo que a menudo ralentiza el crecimiento del conjunto de la economía.",
+    "ejemplo": "Tras la crisis financiera de 2008, el sector privado español acometió un prolongado desapalancamiento que redujo la deuda corporativa desde niveles superiores al 120% del PIB hasta cotas sostenibles una década después."
+  },
+  "fecha": "2026-12-12"
+}
