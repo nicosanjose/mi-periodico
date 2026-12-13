@@ -1,0 +1,239 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "Serbia investiga un posible sabotaje tras una mortífera explosión en una fábrica militar",
+      "resumen": "La detonación en una planta de municiones deja al menos 13 muertos y cerca de 1.800 heridos, encendiendo las alarmas sobre la seguridad en la región."
+    },
+    {
+      "titular": "Israel restablece sus relaciones diplomáticas de pleno nivel con España e Irlanda",
+      "resumen": "El nuevo ministro de Exteriores israelí confirma el retorno de su embajador a Madrid tras meses de distanciamiento bilateral."
+    },
+    {
+      "titular": "ExxonMobil destina 45.000 millones a proyectos de gas para diversificar la oferta mundial",
+      "resumen": "La petrolera impulsará plantas de GNL en Mozambique y Papúa Nueva Guinea para reducir la dependencia del suministro procedente de Oriente Medio."
+    },
+    {
+      "titular": "Moscú canalizó 10.000 millones de dólares en criptomonedas para esquivar las sanciones",
+      "resumen": "Una red respaldada por el Kremlin utilizó la 'stablecoin' Tether para que empresas rusas abonaran importaciones estratégicas al margen del circuito bancario."
+    },
+    {
+      "titular": "Logran desviar ciberataques de agentes de IA utilizando videojuegos como señuelo",
+      "resumen": "Investigadores de ciberseguridad consiguen frenar la actividad de sistemas autónomos maliciosos al interponer distracciones digitales en entornos de prueba."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "Explosión masiva en una fábrica militar en Serbia bajo sospechas de sabotaje",
+          "que_ha_pasado": "Al menos 13 personas han muerto y cerca de 1.800 han resultado heridas tras una cadena de explosiones en una instalación de munición bélica cercana a Belgrado. El Gobierno serbio ha desplegado a los servicios de inteligencia y no descarta una acción deliberada.",
+          "por_que_importa": "Las cadenas de suministro de material de defensa en el este de Europa registran una vulnerabilidad creciente. Una interrupción prolongada en la producción balcánica distorsiona tanto el equipamiento regional como las dinámicas de exportación armamentística en plena recomposición de la seguridad europea.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html"
+            },
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Corea del Norte amenaza las bases de misiles en Japón tras despliegues en Hokkaido",
+          "que_ha_pasado": "Pyongyang ha fijado las bases de misiles de largo alcance de Japón como objetivos prioritarios de su arsenal estratégico. La advertencia responde a la instalación de un nuevo sistema defensivo en la isla de Hokkaido por parte de Tokio, criticado también por Pekín y Moscú.",
+          "por_que_importa": "La arquitectura de seguridad en el Indopacífico intensifica su espiral de disuasión. La integración militar más estrecha entre Tokio, Seúl y Washington empuja a Corea del Norte a consolidar un frente diplomático y estratégico coordinado con Rusia y China.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-13/corea-del-norte-designa-objetivos-principales-de-sus-armas-estrategicas-las-bases-japonesas-de-misiles-de-largo-alcance.html"
+            }
+          ]
+        },
+        {
+          "titular": "Los Verdes franceses respaldan a Mélenchon en la carrera hacia la presidencia",
+          "que_ha_pasado": "Las bases de la formación ecologista en Francia han votado a favor de apoyar la candidatura del líder de la izquierda radical Jean-Luc Mélenchon. El movimiento coincide con duras críticas de líderes locales hacia el margen de intervención de la Comisión Europea.",
+          "por_que_importa": "La articulación de una alianza progresista unificada altera la dinámica electoral francesa ante el empuje de la extrema derecha. Esta convergencia influye en el debate presupuestario comunitario y en el grado de soberanía económica que París exige a las instituciones de Bruselas.",
+          "fuentes": [
+            {
+              "nombre": "Politico Europe",
+              "url": "https://www.politico.eu/article/deal-greens-path-victory-france-election-jean-luc-melenchon/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "ExxonMobil moviliza 45.000 millones de dólares para potenciar el suministro global de GNL",
+          "que_ha_pasado": "ExxonMobil dará luz verde a proyectos de gas natural licuado en Mozambique y Papúa Nueva Guinea con el objetivo de afianzarse como potencia del sector. La estrategia busca diversificar su huella de producción energética fuera de Oriente Medio.",
+          "por_que_importa": "El movimiento redefine la geoeconomía de las materias primas hacia regiones estratégicas del Sur Global. Disminuir la exposición a los cuellos de botella del Golfo Pérsico aporta previsibilidad a las cadenas industriales importadoras de Europa y Asia.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Una red respaldada por el Kremlin canaliza 10.000 millones en criptomonedas",
+          "que_ha_pasado": "Una plataforma tecnofinanciera vinculada a Moscú empleó la 'stablecoin' USDT de Tether para facilitar importaciones clave a firmas rusas. El sistema permitió realizar transacciones internacionales complejas sorteando el sistema bancario controlado por Occidente.",
+          "por_que_importa": "Pone de manifiesto el uso intensivo de activos digitales para eludir las sanciones financieras internacionales. La liquidez de las criptomonedas estables plantea severos desafíos regulatorios para el Departamento del Tesoro de EE.UU. y la Unión Europea a la hora de monitorear el comercio transfronterizo.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Encallan las conversaciones sobre inteligencia artificial entre EE.UU. y China",
+          "que_ha_pasado": "El diálogo de alto nivel entre Washington y Pekín para regular la IA se encuentra bloqueado debido a los controles estadounidenses al envío de semiconductores. La tensión marca los prolegómenos de los encuentros bilaterales en la cumbre del G20 en Miami.",
+          "por_que_importa": "La rivalidad tecnológica por los semiconductores avanzados condiciona la estabilidad económica global. La incapacidad de pactar salvaguardas técnicas mínimas acelera la fragmentación geoeconómica y la creación de ecosistemas digitales incompatibles.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "La SEC acusa de fraude bursátil al fundador de Freedom Holding",
+          "que_ha_pasado": "El regulador de los mercados en EE.UU. acusa a Timur Turlov de comercializar acciones inexistentes a sus clientes y encubrir las operaciones. El financiero ejerce también como máximo dirigente de la Federación Internacional de Ajedrez.",
+          "por_que_importa": "El expediente pone el foco sobre los riesgos de supervisión en firmas financieras transfronterizas asentadas en esquemas 'offshore'. La actuación refleja la vigilancia reforzada del regulador estadounidense sobre intermediarios bancarios con una fuerte huella en economías emergentes.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/opinion/2026-12-13/timur-turlov-un-rey-financiero-que-se-tambalea-sobre-los-escaques.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "Frenan ataques informáticos de agentes de IA mediante señuelos en videojuegos",
+          "que_ha_pasado": "Investigadores de la firma Tracebit lograron desviar ataques autónomos ejecutados por inteligencia artificial introduciendo videojuegos en los servidores vulnerables. Los agentes digitales interrumpieron sus tareas de análisis defensivo para interactuar con el software de ocio.",
+          "por_que_importa": "Con la automatización creciente de los ciberataques, las técnicas de defensa derivan hacia métodos de distracción avanzada. Explotar los patrones de decisión de la IA mediante señuelos permite ganar tiempo crítico y neutralizar intrusiones sin colapsar la infraestructura principal.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+            }
+          ]
+        },
+        {
+          "titular": "Google congela sus operaciones con la startup de etiquetado de datos Mercor",
+          "que_ha_pasado": "Google ha pausado de manera temporal sus encargos a la empresa de anotación de datos Mercor. La interrupción se produce en pleno escrutinio sobre las actividades operativas de la firma en territorio chino.",
+          "por_que_importa": "La calidad y procedencia de los datos procesados es el factor crítico en la carrera por los grandes modelos lingüísticos. La dependencia de proveedores externos somete a los gigantes tecnológicos a una estricta auditoría de cumplimiento en materia de ciberseguridad.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+            }
+          ]
+        },
+        {
+          "titular": "Jaca solicita a Google Maps corregir el tráfico desviado a un pequeño núcleo rural",
+          "que_ha_pasado": "El municipio de Jaca ha pedido al servicio de navegación que modifique sus algoritmos de enrutamiento en el Pirineo. Las indicaciones de la aplicación están dirigiendo el paso de vehículos por Navasa, una pedanía de menos de cien habitantes colapsada por el flujo constante.",
+          "por_que_importa": "Evidencia el impacto de la gestión algorítmica sobre la infraestructura física. La redistribución de tráfico mediante plataformas digitales puede saturar redes viales locales no preparadas, obligando a las administraciones a reclamar margen de intervención sobre los servicios de mapas.",
+          "fuentes": [
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/aplicaciones/jaca-pide-a-google-maps-que-deje-desviar-trafico-pirineo-navasa-esta-colapsando-pueblo"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "Israel confirma la reincorporación de su embajador en España",
+          "que_ha_pasado": "El Ministerio de Exteriores israelí ha dispuesto el regreso de su embajador a Madrid y la reapertura de la legación en Irlanda. La decisión busca normalizar la vía diplomática formal tras el enfriamiento de los vínculos bilaterales registrado en los últimos meses.",
+          "por_que_importa": "El restablecimiento plena la representación diplomática facilita la interlocución directa sobre seguridad regional e inversiones. Permite mantener canales estables de comunicación en un momento decisivo para la estabilidad del Mediterráneo oriental.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html"
+            },
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html"
+            }
+          ]
+        },
+        {
+          "titular": "La oposición respalda a la disidencia venezolana en un acto político en Madrid",
+          "que_ha_pasado": "La dirigente conservadora Cayetana Álvarez de Toledo se ha reunido con la opositora venezolana María Corina Machado. Durante el encuentro ha reclamado la convocatoria de un calendario electoral con garantías e instituciones transparentes.",
+          "por_que_importa": "La posición institucional respecto a la crisis institucional venezolana se mantiene como un foco de debate prioritario en la política exterior española. Las iniciativas parlamentarias buscan condicionar la posición de España en los consejos de ministros comunitarios.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-12-13/pp-defiende-sanciones-delcy-venezuela-1tna-1tps_4483282/"
+            }
+          ]
+        },
+        {
+          "titular": "La independencia de los órganos de control económico somete a prueba los contrapesos",
+          "que_ha_pasado": "La cobertura de las vacantes en los principales organismos de supervisión económica e institucional con perfiles promovidos por el Ejecutivo sitúa la imparcialidad del sistema regulatorio en el centro del debate político.",
+          "por_que_importa": "La credibilidad de las instituciones de fiscalización condiciona la seguridad jurídica indispensable para la inversión internacional. Garantizar el equilibrio entre el mandato político y la autonomía técnica de los contrapoderes resulta clave para la estabilidad macroeconómica.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "El sesgo hacia los formatos digitales cuestiona el concepto de propiedad cultural",
+          "que_ha_pasado": "El descarte de ediciones físicas en lanzamientos masivos del entretenimiento evidencia que los compradores adquieren licencias temporales de uso en lugar del bien en propiedad. La dinámica consolida el cambio de paradigma en el consumo de ocio.",
+          "por_que_importa": "La migración total a servidores de terceros condiciona los derechos del consumidor y el archivo histórico cultural. Al depender del soporte digital, los dueños de las plataformas retienen el control técnico para modificar o retirar obras de los catálogos sin supervisión externa.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-13/tus-libros-videojuegos-o-discos-digitales-no-te-pertenecen-la-trampa-mundial-de-comprar-cultura-online.html"
+            }
+          ]
+        },
+        {
+          "titular": "Álex Grijelmo ingresa en la RAE destacando el idioma como reflejo del clima social",
+          "que_ha_pasado": "El periodista y escritor Álex Grijelmo se incorpora oficialmente a la Real Academia Española. En su discurso de ingreso sostiene que la evolución del lenguaje funciona como un indicador preciso de las transformaciones y tensiones de la sociedad.",
+          "por_que_importa": "El estudio normativo de la lengua permite diagnosticar fenómenos contemporáneos como la fragmentación del debate público y la influencia de las redes en la comunicación. Reafirma la función institucional de la academia como observatorio del cambio lingüístico.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-13/alex-grijelmo-ante-su-ingreso-en-la-rae-el-lenguaje-es-un-termometro-de-la-sociedad-nos-dice-si-esta-mas-o-menos-enferma.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Esterilización monetaria",
+    "explicacion": "Mecanismo de política monetaria mediante el cual un banco central neutraliza el impacto que provocan sus intervenciones en el mercado de divisas sobre la oferta monetaria interna. Cuando la autoridad monetaria adquiere moneda extranjera para contener la apreciación del tipo de cambio, inyecta liquidez en moneda nacional. Para evitar un aumento indisciplinado de la masa monetaria y prevenir presiones inflacionarias, el banco central absorbe ese excedente mediante la emisión de títulos de deuda pública o elevando las exigencias de reservas bancarias.",
+    "ejemplo": "El Banco Central de China ha recurrido tradicionalmente a la esterilización monetaria emitiendo bonos para retirar del mercado interno los yuanes emitidos al comprar masivamente dólares estadounidenses."
+  },
+  "fecha": "2026-12-13"
+}
