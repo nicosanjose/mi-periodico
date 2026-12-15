@@ -1,0 +1,254 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "Rusia y Ucrania ejecutan el mayor canje de prisioneros de la guerra",
+      "resumen": "Moscú y Kyiv intercambian a cerca de 1.000 combatientes tras mediaciones en Abu Dabi, abriendo un canal humanitario en pleno conflicto."
+    },
+    {
+      "titular": "La brecha entre EE. UU. y Europa sobre Ucrania se evidencia en el G20",
+      "resumen": "La intervención por videoconferencia de Putin y la postura flexible de Washington abren divisiones estratégicas con los socios europeos."
+    },
+    {
+      "titular": "La Unión Europea vetará el uso de inteligencia artificial para decidir despidos",
+      "resumen": "La nueva directiva exigirá supervisión humana obligatoria en cualquier sanción o cese laboral dictado por algoritmos predictivos."
+    },
+    {
+      "titular": "Iberdrola supera a NextEra y se convierte en la mayor eléctrica del mundo",
+      "resumen": "La eléctrica española alcanza los 156.000 millones de euros de capitalización y se corona líder mundial en valor bursátil."
+    },
+    {
+      "titular": "Europa acuerda desarrollar su propio programa de vuelos espaciales tripulados",
+      "resumen": "Los ministros del ramo aprueban una hoja de ruta para ganar autonomía estratégica frente a la NASA y empresas como SpaceX."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "Rusia y Ucrania inician un intercambio masivo de un millar de prisioneros",
+          "que_ha_pasado": "Moscú y Kyiv han iniciado el mayor canje de prisioneros de la guerra, acordado el mes pasado tras negociaciones en Abu Dabi. Cerca de 1.000 combatientes han comenzado a cruzar la frontera bielorrusa en una operación que se prolongará durante los próximos días.",
+          "por_que_importa": "Este paso demuestra que, pese a la intensidad de los combates, persisten canales pragmáticos de negociación indirecta entre ambas potencias. Asimismo, el canje alivia tensiones políticas internas en ambos países y establece un precedente operativo ante eventuales conversaciones para un alto el fuego.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "El G20 expone el distanciamiento entre Washington y Europa respecto a Ucrania",
+          "que_ha_pasado": "La cumbre del G20 ha puesto de manifiesto una profunda fractura tras la intervención por videoconferencia de Vladímir Putin para justificar la invasión. Mientras los líderes europeos exigieron la retirada rusa, la posición más tibia del Gobierno de Donald Trump permitió a Moscú defender su postura en el foro.",
+          "por_que_importa": "La escena confirma el giro de la política exterior estadounidense y el debilitamiento del bloque occidental unificado frente al Kremlin. Esta divergencia obliga a los países de la UE a acelerar su propia autonomía defensiva y financiera para sostener la seguridad del flanco oriental de Europa.",
+          "fuentes": [
+            {
+              "nombre": "Politico Europe",
+              "url": "https://www.politico.eu/podcast/playbook-paris-podcast/g20-le-fosse-se-creuse-entre-trump-et-les-europeens-sur-lukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            }
+          ]
+        },
+        {
+          "titular": "La Corte Penal Internacional busca refugio financiero ante las sanciones de Washington",
+          "que_ha_pasado": "La Corte Penal Internacional está buscando contrarreloj vías bancarias alternativas para esquivar los efectos de las sanciones impuestas por Estados Unidos. Las restricciones amenazan con cortar el acceso del tribunal a la infraestructura financiera global y paralizar sus operaciones.",
+          "por_que_importa": "La situación evidencia el uso del sistema bancario transnacional basado en el dólar como mecanismo de coerción diplomática sobre organismos multilaterales. Además, compromete la viabilidad de las investigaciones internacionales de crímenes de guerra al limitar la financiación de sus fiscales.",
+          "fuentes": [
+            {
+              "nombre": "Politico Europe",
+              "url": "https://www.politico.eu/article/donald-trump-sanctions-icc-european-banking-lifeline/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            }
+          ]
+        },
+        {
+          "titular": "Una muerte e investigaciones por corrupción fracturan al Gobierno de Milei",
+          "que_ha_pasado": "El hallazgo sin vida de un alto cargo salpicado por irregularidades en el servicio médico de jubilados ha desatado una grave crisis política en Argentina. La investigación judicial ha reactivado acusaciones internas y grietas en la coalición oficialista de ultraderecha.",
+          "por_que_importa": "El escándalo erosiona la retórica del Ejecutivo contra la corrupción tradicional justo cuando intenta afianzar la estabilidad presupuestaria. Las disputas internas amenazan además la disciplina parlamentaria requerida para sacar adelante el paquete de reformas liberalizadoras en el Congreso.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/argentina/2026-12-15/una-muerte-denuncias-de-corrupcion-y-acusaciones-internas-sacuden-al-gobierno-de-milei.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "Iberdrola arrebata a la estadounidense NextEra el liderazgo mundial por valor en Bolsa",
+          "que_ha_pasado": "Iberdrola ha superado a la cotizada estadounidense NextEra en capitalización de mercado al alcanzar una valoración superior a los 156.000 millones de euros. La compañía presidida por Ignacio Galán se consolida así como la eléctrica más valiosa del planeta.",
+          "por_que_importa": "El sorpasso valida la apuesta de la eléctrica española por los activos de red y la generación renovable regulada en mercados desarrollados frente al entorno más volátil de EE. UU. Consolida también la relevancia de las compañías europeas en el despliegue de infraestructuras para la transición energética.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-15/iberdrola-arrebata-a-nextera-el-trono-mundial-de-las-electricas-en-bolsa.html"
+            }
+          ]
+        },
+        {
+          "titular": "El Parlamento Europeo se abre a suavizar la prohibición de coches de combustión en 2035",
+          "que_ha_pasado": "La Eurocámara se ha mostrado favorable a permitir la comercialización de vehículos con motor de combustión más allá de la fecha límite fijada para 2035. Al mismo tiempo, los eurodiputados defienden un mayor control arancelario y regulatorio a las inversiones industriales chinas.",
+          "por_que_importa": "El viraje institucional refleja la enorme presión del sector automotriz europeo ante la ralentización de las ventas de coches eléctricos. La medida busca preservar el empleo industrial continental y frenar la penetración de fabricantes chinos respaldados por subvenciones estatales.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/economia/2026-12-15/la-eurocamara-defiende-la-venta-de-coches-de-combustion-en-la-ue-despues-de-2035.html"
+            }
+          ]
+        },
+        {
+          "titular": "Bruselas prohibirá que los despidos laborales sean decididos por algoritmos de IA",
+          "que_ha_pasado": "La futura Directiva de Trabajos de Calidad de la Unión Europea vetará expresamente que decisiones sobre ceses o sanciones laborales sean tomadas exclusivamente por inteligencia artificial. El marco normativo exigirá que la decisión final recaiga siempre en un ser humano.",
+          "por_que_importa": "La UE vuelve a situarse en la vanguardia regulatoria de la tecnología con un estándar que limita el poder de decisión de los algoritmos en el ámbito laboral. La norma afectará de manera directa a la gestión analítica de recursos humanos en grandes corporaciones y plataformas digitales.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/economia/2026-12-15/la-ue-prohibira-que-la-inteligencia-artificial-decida-el-despido-o-la-sancion-de-los-trabajadores.html"
+            }
+          ]
+        },
+        {
+          "titular": "La banca estadounidense cae en Bolsa golpeada por los tipos altos y el riesgo ciber",
+          "que_ha_pasado": "El índice representativo de los principales bancos de Estados Unidos acumula un retroceso del 22% desde sus máximos del pasado verano. Las dudas sobre la sostenibilidad del crédito ante unos tipos de interés prolongados y el repunte de ciberataques han frenado las valoraciones.",
+          "por_que_importa": "Las caídas anticipan el fin del ciclo de beneficios récord propiciado por el margen de intereses tras los endurecimientos monetarios. El aumento del coste de la deuda amenaza con reducir la demanda de crédito empresarial y aumentar las provisiones por insolvencia en el balance bancario.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "El raspado masivo de datos para modelos de IA compromete los servidores de Wikipedia",
+          "que_ha_pasado": "La Fundación Wikimedia ha advertido de que los costes de mantenimiento de su infraestructura informática se han triplicado debido a la extracción masiva de contenidos por parte de desarrolladores de IA. El tráfico automatizado está saturando sus 2.500 servidores operacionales.",
+          "por_que_importa": "El problema pone de relieve el impacto económico no compensado que las empresas de inteligencia artificial generan sobre los bienes comunes de internet. Si las plataformas abiertas se ven obligadas a restringir el acceso o cobrar por sus datos, podría fragmentarse la base de conocimiento con la que se entrenan las propias computadoras.",
+          "fuentes": [
+            {
+              "nombre": "Ars Technica",
+              "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+            }
+          ]
+        },
+        {
+          "titular": "Sequoia alista un fondo masivo dedicado a Stripe con una valoración de 159.000 millones",
+          "que_ha_pasado": "La firma de capital riesgo Sequoia está levantando un vehículo de inversión centrado de forma exclusiva en Stripe que valora la pasarela de pagos en 159.000 millones de dólares. La maniobra permite a la empresa captar capital a gran escala retrasando su debut en los mercados públicos.",
+          "por_que_importa": "La transacción confirma la tendencia de los gigantes tecnológicos a prolongar su permanencia en el mercado privado mediante rondas secundarias masivas. Asimismo, refleja la enorme concentración de valor en las infraestructuras financieras digitales que sostienen el comercio electrónico.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/"
+            }
+          ]
+        },
+        {
+          "titular": "Los enjambres de agentes de IA chocan con problemas de redundancia y trabajo burocrático",
+          "que_ha_pasado": "Diversos análisis sobre el despliegue de agentes autónomos de IA muestran que estas redes sufren cuellos de botella operativos por la acumulación de tareas accesorias y bucles de gestión interna. Gran parte del procesamiento se dilapida en coordinarse entre sí sin generar valor sustancial.",
+          "por_que_importa": "Para el sector de la consultoría tecnológica, el hallazgo demuestra que añadir más autonomía algorítmica no asegura una mejora proporcional en la productividad. Sin una arquitectura de gobernanza clara, la automatización corporativa corre el riesgo de replicar la ineficiencia de las estructuras humanas.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "Venezuela advierte a la oposición española sobre los riesgos para sus empresas",
+          "que_ha_pasado": "La vicepresidenta venezolana, Delcy Rodríguez, ha advertido al líder del PP, Alberto Núñez Feijóo, de no poner en riesgo las inversiones corporativas españolas en el país, incluyendo contratos de Repsol. El choque diplomático se produce tras la llamada a consultas de la embajadora venezolana ante la UE.",
+          "por_que_importa": "El contencioso evidencia la exposición de los activos empresariales españoles a los giros políticos en Latinoamérica. Repsol y otras grandes cotizadas quedan situadas en una posición delicada entre la presión de la política interna española y la arbitrariedad regulatoria del régimen caribeño.",
+          "fuentes": [
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/espana/2026/12/15/6b218a70e85ececc2d8b458c.html"
+            },
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html"
+            }
+          ]
+        },
+        {
+          "titular": "Cataluña despide con honores institucionales al expresidente Pasqual Maragall",
+          "que_ha_pasado": "Las principales instituciones catalanas acogen las honras fúnebres del expresidente de la Generalitat Pasqual Maragall. Los actos oficiales rinden tributo a la figura clave de la transformación olímpica de Barcelona y del impulso estatutario de 2006.",
+          "por_que_importa": "La desaparición de Maragall marca la marcha de un histórico referente del catalanismo socialista y de la articulación territorial de España. Su legado aviva la reflexión sobre los modelos de descentralización y el encaje institucional de Cataluña en el marco constitucional.",
+          "fuentes": [
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/cataluna/2026/12/15/6b21738621efa0550c8b458c.html"
+            }
+          ]
+        },
+        {
+          "titular": "Feijóo defiende recurrir la condena de Fernández Díaz y pide moderación al PSOE",
+          "que_ha_pasado": "El líder del PP ha subrayado el derecho del exministro Jorge Fernández Díaz a recurrir su condena por el caso Kitchen y ha exigido al PSOE que no prejuzgue las decisiones judiciales no firmes. Los socialistas, en cambio, demandan asunción de responsabilidades políticas a Génova.",
+          "por_que_importa": "La sentencia reaviva el choque partidista a cuenta de los escándalos judiciales del pasado en plena pugna legislativa. La estrategia de la dirección popular busca aislar la figura de los cargos condenados para mitigar el desgaste reputacional en la opinión pública.",
+          "fuentes": [
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/espana/2026-12-15/ultima-hora-de-la-actualidad-politica-en-directo.html"
+            },
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-12-15/pp-psoe-sentencia-caso-kitchen-lawfare_4484989/"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "Los ministros europeos aprueban lanzar un programa propio de transporte espacial habitado",
+          "que_ha_pasado": "Los responsables de espacio de los Estados miembros de la UE han votado a favor de diseñar un programa espacial propio para enviar astronautas sin depender de terceros. El proyecto busca prescindir progresivamente de la nave norteamericana NASA y del soporte privado de SpaceX.",
+          "por_que_importa": "La iniciativa supone un paso relevante hacia la autonomía estratégica europea en el ámbito aeroespacial y científico. Desarrollar capacidades soberanas de transporte espacial evitará que la industria europea quede excluida comercialmente de la futura explotación de la economía en órbita baja.",
+          "fuentes": [
+            {
+              "nombre": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "'La bola negra' de Los Javis entra en cinco listas cortas para los premios Oscar",
+          "que_ha_pasado": "El largometraje dirigido por Javier Calvo y Javier Ambrossi ha sido preseleccionado en cinco categorías para los Oscar, igualando el registro histórico de 'Sirat'. La cinta opta a estar nominada a mejor película internacional, fotografía, casting, banda sonora y canción.",
+          "por_que_importa": "La destacada presencia en las listas previas de la Academia estadounidense consolida el auge internacional del cine español. El reconocimiento supone un importante impulso promocional que facilita la distribución del audiovisual español en los principales mercados globales.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/us/entretenimiento/2026-12-15/la-bola-negra-allana-su-camino-hacia-los-oscar-al-ser-preseleccionada-en-cinco-categorias.html"
+            },
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/cultura/cine/2026/12/15/6b216c1d21efa0ee138b4574.html"
+            },
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/us/entretenimiento/2026-12-15/la-bola-negra-allana-su-camino-hacia-los-oscar-al-ser-preseleccionada-en-cinco-categorias.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Dumping comercial",
+    "explicacion": "El dumping es una práctica de competencia desleal mediante la cual un país o empresa exporta un producto a un precio inferior a su coste de producción o al precio cobrado en su mercado interno. El objetivo es inundar el mercado de destino, asfixiar a los competidores locales incapaces de sostener precios artificialmente bajos y, una vez logrado un cuasimonopolio, elevar los precios. La Organización Mundial del Comercio permite a los Estados perjudicados imponer aranceles compensatorios tras investigaciones formales.",
+    "ejemplo": "Las fricciones entre la Unión Europea y Pekín por las subvenciones estatales a las baterías chinas, que según Bruselas permiten vender coches eléctricos a precios de dumping en el mercado europeo."
+  },
+  "fecha": "2026-12-15"
+}
