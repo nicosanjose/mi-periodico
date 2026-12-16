@@ -1,0 +1,246 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "Zelenski ofrece su dimisión supeditada al fin de la guerra tras una cumbre del G20 centrada en Ucrania",
+      "resumen": "El presidente ucraniano abre la puerta a dejar el cargo si Putin firma una paz duradera, mientras Washington supervisa nuevos canjes de prisioneros y presiona diplomáticamente."
+    },
+    {
+      "titular": "Nvidia se desploma un 50% desde máximos en medio del acercamiento comercial entre Washington y Pekín",
+      "resumen": "La compañía pierde 2,9 billones de dólares en valoración bursátil mientras el Ejecutivo de EE. UU. busca flexibilizar las exportaciones de semiconductores hacia China."
+    },
+    {
+      "titular": "Inditex desbanca al gigante del lujo LVMH como la compañía de moda de mayor valor bursátil en Europa",
+      "resumen": "El grupo gallego supera la capitalización del conglomerado francés tras un desplome del 40% en las acciones del sector del lujo durante el último año."
+    },
+    {
+      "titular": "El Congreso de EE. UU. acuerda vetar la importación de vehículos conectados chinos hasta 2042",
+      "resumen": "La normativa aprobada por la Cámara de Representantes blinda a los fabricantes de Detroit frente a la competencia de los coches eléctricos asiáticos equipados con software avanzado."
+    },
+    {
+      "titular": "Europa aprueba el desarrollo de su propio programa espacial de astronautas de forma independiente a la NASA",
+      "resumen": "Los ministros europeos respaldan una hoja de ruta para disponer de capacidades propias de transporte orbital sin depender de agencias ni firmas estadounidenses como SpaceX."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "Giro táctico de Zelenski y gestos diplomáticos al cierre de la cumbre del G20",
+          "que_ha_pasado": "El presidente de Ucrania ha declarado su disposición a dimitir si Vladímir Putin pone un fin definitivo a la guerra, desestimando las acusaciones rusas sobre su legitimidad. Paralelamente, la cumbre del G20 ha cerrado con escasos avances en gobernanza de IA y bajo la mediación estadounidense en un importante canje de prisioneros entre ambos bandos.",
+          "por_que_importa": "El movimiento retórico de Zelenski busca neutralizar la narrativa de Moscú frente a los aliados occidentales en un momento de estancamiento militar. La presencia directa de enviados de la Casa Blanca en los intercambios de prisioneros subraya que la diplomacia paralela intenta sentar las bases de una negociación formal, aunque la falta de consenso multilateral dificulta cualquier acuerdo duradero.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-16/el-g-20-trumpista-en-mar-a-lago-horrendo-retrato-de-una-epoca.html"
+            },
+            {
+              "nombre": "Politico Europe",
+              "url": "https://www.politico.eu/article/volodymyr-zelenskyy-step-down-vladimir-putin-ends-ukraine-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            }
+          ]
+        },
+        {
+          "titular": "Un siniestro en la producción de TNT en Serbia deja al descubierto la vulnerabilidad del rearme europeo",
+          "que_ha_pasado": "Una explosión en la principal fábrica de municiones de Serbia ha paralizado el suministro de TNT, del que solo existe otra planta de producción activa en todo el continente europeo. El accidente afecta directamente al suministro de cargas para proyectiles de artillería, minas y granadas.",
+          "por_que_importa": "Europa enfrenta un cuello de botella crítico en su base industrial de defensa en pleno esfuerzo de reabastecimiento para Ucrania y sus propios arsenales. La escasa diversificación en insumos básicos de armamento como los explosivos militares expone la fragilidad de la cadena de suministro en el ecosistema de seguridad de la OTAN.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-16/la-explosion-de-la-fabrica-de-municiones-en-serbia-abre-una-grieta-en-el-rearme-de-europa.html"
+            }
+          ]
+        },
+        {
+          "titular": "El estancamiento militar en el Sahel acentúa la necesidad de vías de negociación política",
+          "que_ha_pasado": "Analistas internacionales advierten de que la crisis bélica en el Sahel se encamina a un punto muerto donde ni las juntas militares ni las facciones yihadistas pueden imponerse decisivamente. A pesar de los llamamientos para dialogar con los sectores insurgentes más moderados, los gobiernos de la región rechazan el contacto.",
+          "por_que_importa": "El deterioro prolongado de la estabilidad regional amenaza con consolidar corredores de desestabilización desde el Atlántico hasta el mar Rojo, afectando a la seguridad del sur de Europa. El rechazo al diálogo por parte de las dictaduras militares incrementa la dependencia de mercenarios externos y perpetúa el desplazamiento masivo de población.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-16/el-sahel-se-hunde-en-una-guerra-que-ni-los-yihadistas-ni-las-juntas-militares-pueden-ganar.html"
+            }
+          ]
+        },
+        {
+          "titular": "Reino Unido contempla imponer un gravamen general a los hogares para sostener el presupuesto de la BBC",
+          "que_ha_pasado": "El Ejecutivo británico estudia la creación de una tasa doméstica obligatoria destinada a financiar las operaciones del ente público de radiodifusión. La medida responde al deterioro del modelo tradicional de licenciamiento ante los cambios de consumo audiovisual.",
+          "por_que_importa": "El debate trasciende la viabilidad financiera de la cadena pública para situarse en la lucha contra la desinformación en el ecosistema mediático anglosajón. Garantizar la sostenibilidad de los medios públicos requiere costes políticos elevados, pero constituye una herramienta clave de diplomacia pública y soberanía informativa para Londres.",
+          "fuentes": [
+            {
+              "nombre": "Politico Europe",
+              "url": "https://www.politico.eu/article/andy-burnham-household-levy-rescue-bbc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "Nvidia sufre un severo ajuste bursátil mientras Washington y Pekín abordan el comercio de chips",
+          "que_ha_pasado": "La cotización de Nvidia se ha reducido a la mitad respecto a sus máximos del pasado octubre, borrando cerca de 2,9 billones de dólares en capitalización. El desplome coincide con negociaciones entre Washington y Pekín para suavizar ciertas restricciones a la exportación de tecnología de semiconductores.",
+          "por_que_importa": "La fuerte corrección del gigante de los microchips refleja el temor de los inversores a la saturación de capital acumulado en infraestructuras de IA y al impacto del arbitraje geoeconómico. La disposición de la administración estadounidense a facilitar ventas a China indica un intento de evitar el desacoplamiento total en sectores clave de hardware.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Las bolsas europeas retroceden arrastradas por el sector bancario e incertidumbres macroeconómicas",
+          "que_ha_pasado": "Los principales selectivos europeos han cerrado la sesión a la baja, perdiendo el Ibex 35 el nivel de los 18.700 puntos a causa del castigo a los valores bancarios. Las caídas en el mercado bursátil se han producido pese a un comportamiento positivo inicial de los futuros tecnológicos en Nueva York.",
+          "por_que_importa": "La banca encaja el ajuste de expectativas sobre la senda de los tipos de interés de los bancos centrales y la ralentización económica en el eurozona. La falta de impulso en el parqué refleja la prudencia institucional ante la revisión de las valoraciones tras meses de subidas prolongadas.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/la-bolsa-y-el-ibex-35.html"
+            }
+          ]
+        },
+        {
+          "titular": "BlackRock prevé un nuevo ciclo alcista en los mercados impulsado por la automatización de procesos mediante IA",
+          "que_ha_pasado": "La mayor gestora de activos del mundo anticipa una aceleración bursátil hacia 2027 a medida que las corporaciones implanten sistemas autónomos capaces de ejecutar tareas complejas de extremo a extremo. BlackRock confía en la ganancia de productividad corporativa a largo plazo.",
+          "por_que_importa": "Frente a las volatilidad puntual de las valoraciones de fabricantes de semiconductores, el foco institucional se traslada a las empresas capaces de traducir la tecnología de IA en eficiencias operativas reales. El informe subraya la transición desde una fase de inversión en infraestructura a una de retorno de valor corporativo.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-16/blackrock-identifica-pero-no-revela-a-las-26-cotizadas-que-disparan-su-rentabilidad-con-la-ia.html"
+            }
+          ]
+        },
+        {
+          "titular": "Los transportistas aplazan el paro de Navidad en España pero convocan huelga indefinida para enero",
+          "que_ha_pasado": "Los sindicatos del sector del transporte por carretera han suspendido las movilizaciones previstas para las fiestas navideñas tras constituirse una mesa de evaluación con la Seguridad Social. No obstante, mantienen la convocatoria de paro indefinido desde el 15 de enero para reclamar coeficientes reductores en la edad de jubilación.",
+          "por_que_importa": "La postergación da una tregua provisional a las cadenas de suministro en plena campaña de consumo navideño, evitando interrupciones en la logística minorista. La persistencia del conflicto a comienzos de año amenaza con tensionar la distribución de mercancías y encarecer costes operativos en la industria.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "El Congreso de EE. UU. aprueba un veto de casi dos décadas a la importación de coches chinos conectados",
+          "que_ha_pasado": "La Cámara de Representantes ha dado luz verde al proyecto de ley que prohíbe la entrada y venta de automóviles producidos en China equipados con software de conexión y tecnologías de asistencia hasta 2042. La norma ha contado con el respaldo conjunto del sector automotriz estadounidense.",
+          "por_que_importa": "La medida responde al temor de la industria estadounidense a perder cuota de mercado frente a la competitividad del vehículo eléctrico chino, escudándose en la protección de datos y la seguridad nacional. Este proteccionismo regulatorio sienta un precedente de fragmentación profunda en la cadena global de la movilidad.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy"
+            }
+          ]
+        },
+        {
+          "titular": "Vanta ajusta plantilla un 16% ante la ralentización de ingresos tras su expansión acelerada",
+          "que_ha_pasado": "La firma de automatización de cumplimiento y seguridad Vanta ha despedido al 16% de sus trabajadores. La dirección ha justificado los recortes por una pérdida de agilidad organizativa tras duplicar su equipo sin lograr el crecimiento de facturación previsto.",
+          "por_que_importa": "El caso evidencia las dificultades de escala que afrontan muchas empresas de software que expandieron plantilla vertiginosamente al calor del capital riesgo. Muestra el viraje estratégico de las firmas tecnológicas hacia la eficiencia operativa y la contención de gastos fijos frente al crecimiento a cualquier coste.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
+            }
+          ]
+        },
+        {
+          "titular": "Un juzgado de EE. UU. tramita sanciones contra un litigante por el uso de redactores de IA generativa",
+          "que_ha_pasado": "Un usuario se enfrenta a sanciones judiciales tras emplear ChatGPT para elaborar escritos procesales contra una plataforma de alquileres turísticos. La presencia de argumentos y referencias imprecisas ha desencadenado una investigación por falta de rigor legal ante la corte.",
+          "por_que_importa": "Evidencia los riesgos de introducir herramientas de lenguaje generativo en procedimientos legales sin supervisión experta. La proliferación de 'alucinaciones' normativas plantea retos éticos y deontológicos a los sistemas judiciales, que empiezan a imponer penalizaciones estrictas por la aportación de documentación procesal automatizada no verificada.",
+          "fuentes": [
+            {
+              "nombre": "Ars Technica",
+              "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "Inditex supera a LVMH en capitalización y se sitúa a la cabeza del sector textil europeo",
+          "que_ha_pasado": "El grupo de distribución textil Inditex se ha convertido en la compañía de su sector más valiosa del mercado europeo al sobrepasar la valoración bursátil del conglomerado LVMH por primera vez desde 2017. El hito se produce tras una caída pronunciada de las acciones del grupo francés en un entorno de moderación del consumo de lujo.",
+          "por_que_importa": "El sorpasso refleja la resiliencia del modelo de producción flexible frente al estancamiento de la demanda de bienes de alto nivel en Asia y Norteamérica. Posiciona a la compañía española como el referente europeo en capacidad de ejecución operativa en un contexto macroeconómico exigente para el consumo minorista.",
+          "fuentes": [
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b227d5ffdddff30428b45cd.html"
+            }
+          ]
+        },
+        {
+          "titular": "María Jesús Lamas asumirá la dirección general de la Agencia Europea del Medicamento",
+          "que_ha_pasado": "La actual responsable de la AEMPS española ha sido designada para liderar la Agencia Europea del Medicamento (EMA). Ocupará el puesto directivo del organismo encargado de supervisar la evaluación y la regulación de fármacos en todo el territorio comunitario.",
+          "por_que_importa": "El nombramiento refuerza la influencia técnica y estratégica de España en el marco regulador de la Unión Europea. Lamas gestionará los desafíos de la nueva legislación farmacéutica europea, los desabastecimientos de insumos clave y la adopción de tecnologías avanzadas en ensayos clínicos.",
+          "fuentes": [
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/salud/2026/12/16/6b22824021efa080078b45af.html"
+            }
+          ]
+        },
+        {
+          "titular": "El juzgado archiva la imputación de la exconsellera Pradas por caducidad de los plazos de instrucción",
+          "que_ha_pasado": "La magistrada instructora ha determinado el sobreseimiento de la causa abierta contra Salomé Pradas en relación con los audios de la gestión de la DANA al expirar el límite legal de investigación sin prorrogar las actuaciones. El PSOE ha anunciado recurso contra la decisión.",
+          "por_que_importa": "El cierre por plazos procesales evita el enjuiciamiento de fondo de las decisiones administrativas tomadas durante la emergencia, poniendo de relieve el impacto del cumplimiento estricto de las normas procesales en causas de alto calado político. El caso continuará en fase de recursos judiciales.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-16/fin-plazo-instruccion-salome-pradas-audio-manipulado_4485554/"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "Los ministros europeos de Investigación aprueban crear un programa espacial propio de transporte humano",
+          "que_ha_pasado": "Los representantes políticos de la Agencia Espacial Europea han acordado avanzar en el desarrollo de infraestructuras soberanas para enviar astronautas al espacio sin apoyarse en los sistemas de la NASA o de contratistas privados estadounidenses.",
+          "por_que_importa": "Responde al mandato geopolítico de autonomía estratégica tecnológica frente a terceros países. Contar con capacidad de lanzamiento y tripulación propia garantiza la continuidad del programa científico de la UE y fortalece la base tecnológica e industrial del sector aeroespacial europeo.",
+          "fuentes": [
+            {
+              "nombre": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "La adquisición de epístolas inéditas arroja nueva luz sobre los días previos a la muerte de Lorca",
+          "que_ha_pasado": "La Fundación Cajasol ha adquirido en subasta tres cartas del poeta Federico García Lorca en las que detalla su intención de trasladarse a Granada para despedirse de su familia poco antes de su asesinato en 1936, junto a dos primeras ediciones de sus obras.",
+          "por_que_importa": "Las cartas aportan valor historiográfico al reconstruir los movimientos y el estado de ánimo del autor antes del estallido de la Guerra Civil. Reafirman la importancia del patrimonio documental para la comprensión precisa del contexto cultural y político de la Segunda República española.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-16/la-carta-de-lorca-que-da-nuevos-datos-sobre-sus-ultimos-dias-me-voy-a-granada-a-despedirme-de-mi-familia.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Screening de inversiones extranjeras (FDI Screening)",
+    "explicacion": "Mecanismo normativo de supervisión que permite a un Estado evaluar, condicionar o bloquear las adquisiciones de activos de su territorio por parte de capital extranjero cuando estas afecten a la seguridad nacional, a las infraestructuras críticas o a la soberanía tecnológica. A diferencia de las reglas tradicionales de competencia, el análisis no busca evitar monopolios, sino evitar que terceros países adquieran influencia estratégica o acceso a tecnologías sensibles de doble uso. Es un instrumento central dentro del proteccionismo de seguridad que condiciona la inversión directa global.",
+    "ejemplo": "Las restricciones legislativas promovidas en el Congreso de EE. UU. mediante iniciativas como la ley MATCH Act para frenar transferencias tecnológicas indeseadas o limitar la capacidad de inversores extranjeros sobre empresas de semiconductores y datos masivos."
+  },
+  "fecha": "2026-12-16"
+}
