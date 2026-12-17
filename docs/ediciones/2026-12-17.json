@@ -1,0 +1,254 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "Trump aplica un veto in extremis a la desclasificación de los archivos sobre Jeffrey Epstein",
+      "resumen": "El presidente de EE. UU. bloquea la ley aprobada por el Congreso minutos antes de su entrada en vigor, abriendo una severa pugna política con el órgano legislativo."
+    },
+    {
+      "titular": "La cumbre de la UE aplaza la financiación clave a Ucrania a 2027 pero impulsa su adhesión",
+      "resumen": "Los líderes comunitarios evitan el choque presupuestario inmediato posponiendo el paquete de ayuda económica, aunque dan luz verde al avance en las negociaciones de integración."
+    },
+    {
+      "titular": "EE. UU. y Reino Unido liberan 2,2 billones de dólares a la banca tras suavizar las reglas de capital",
+      "resumen": "La desregulación impulsada por la Administración Trump desmantela exigencias clave poscrisis de 2008, elevando la liquidez bancaria pero encendiendo alertas sobre el riesgo sistémico."
+    },
+    {
+      "titular": "Mueren cuatro cascos azules de la ONU por disparos de artillería israelí en el Golán",
+      "resumen": "El impacto no intencionado sobre una posición de las Naciones Unidas en el sur de Siria eleva la tensión diplomática en plena escalada de operaciones militares en la frontera."
+    },
+    {
+      "titular": "FCC vende el 51% de Aqualia al fondo australiano IFM por 2.900 millones de euros",
+      "resumen": "La constructora cede el control total de su filial de gestión del agua, mientras que IFM se compromete a invertir 1.000 millones adicionales en infraestructuras hídricas en España."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "Trump aplica un veto de última hora a la desclasificación de los archivos de Epstein",
+          "que_ha_pasado": "A escasos minutos de que expirase el plazo legal, el presidente Donald Trump ha vetado el proyecto de ley que obligaba a su administración a hacer públicos los archivos oficiales sobre Jeffrey Epstein. La Cámara de Representantes tiene previsto votar este jueves para intentar recabar la mayoría cualificada necesaria que anule el veto presidencial.",
+          "por_que_importa": "El movimiento abre una brecha directa entre la Casa Blanca y sectores del propio Partido Republicano impulsores de la transparencia institucional. La controversia ilustra la creciente tensión entre el ejecutivo estadounidense y el Congreso por el control de la información confidencial y el uso de las prerrogativas presidenciales en asuntos de alto impacto político.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html"
+            }
+          ]
+        },
+        {
+          "titular": "La cumbre comunitaria aplaza la financiación a Ucrania pero avanza en su proceso de adhesión",
+          "que_ha_pasado": "Los jefes de Estado y de Gobierno de la Unión Europea han pospuesto hasta la negociación del próximo marco presupuestario plurianual el acuerdo definitivo para financiar a Kyiv. No obstante, las instituciones comunitarias han enviado una señal de respaldo político al confirmar progresos técnicos en las conversaciones para la futura integración del país en el bloque.",
+          "por_que_importa": "La incapacidad para pactar un paquete financiero de urgencia pone de manifiesto la fatiga presupuestaria y las fricciones internas entre los 27 ante compromisos financieros de largo alcance. Al desligar el apoyo político del compromiso económico inmediato, Bruselas intenta mantener la cohesión diplomática frente a Rusia sin forzar vetos de los socios más reticentes.",
+          "fuentes": [
+            {
+              "nombre": "Politico Europe",
+              "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/the-man-who-could-spoil-le-pens-presidential-dream/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            }
+          ]
+        },
+        {
+          "titular": "La muerte de cuatro cascos azules en el Golán intensifica la presión sobre las operaciones de Israel",
+          "que_ha_pasado": "Cuatro militares nepalíes pertenecientes a la misión de paz de la ONU han fallecido en el sur de Siria al ser alcanzados por disparos de artillería del ejército israelí. Las fuerzas armadas de Israel han argumentado que el ataque afectó de forma involuntaria a las instalaciones de Naciones Unidas durante una acción de combate en los Altos del Golán.",
+          "por_que_importa": "El trágico incidente evidencia los graves riesgos de fricción no intencionada que conlleva el uso de fuego masivo en zonas de combate linderas con despliegues internacionales. La pérdida de vidas de cascos azules estrecha el margen de maniobra diplomático de Israel y aumenta las exigencias internacionales para revisar las reglas de empeñamiento militar en la región.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "La explosión de una fábrica de munición en Serbia aviva la polémica sobre la influencia rusa en los Balcanes",
+          "que_ha_pasado": "La destrucción de una destacada planta serbia de explosivos ha provocado la suspensión inmediata de los envíos de material bélico destinados indirectamente a Ucrania. A pesar de que no existen pruebas materiales sobre la responsabilidad de Moscú, el suceso ha desencadenado un agrio debate político e insinúa la sombra de operaciones encubiertas en la región.",
+          "por_que_importa": "Los Balcanes occidentales continúan siendo uno de los tableros geopolíticos más frágiles de Europa, donde se cruzan intereses de seguridad y la dependencia energética regional. La parálisis de estos suministros militares priva a las fuerzas ucranianas de munición crucial y pone de relieve la vulnerabilidad de las cadenas de aprovisionamiento de defensa en territorio europeo.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-17/la-destruccion-de-la-fabrica-serbia-de-explosivos-reaviva-el-debate-sobre-la-influencia-de-putin-en-los-balcanes.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "FCC vende el 51% de Aqualia al fondo IFM por 2.900 millones e impulsa su plan hídrico",
+          "que_ha_pasado": "FCC ha cerrado la venta del 51% de Aqualia al fondo australiano IFM Investors por 2.900 millones de euros, con lo que la firma de inversión alcanza la propiedad total del capital. La entidad compradora prevé ejecutar un plan de inversión de 1.000 millones de euros para fortalecer las infraestructuras de agua en el mercado español.",
+          "por_que_importa": "La transacción subraya la alta valoración que los grandes fondos globales de infraestructuras otorgan a los activos hídricos regulados por su estabilidad frente al ciclo económico. Para el grupo vendedor supone una sustancial inyección de caja que le permitirá desapalancar su balance o abordar nuevas adquisiciones estratégicas.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/companias/2026-12-17/fcc-vende-el-51-de-aqualia-a-su-socio-ifm-por-2900-millones.html"
+            }
+          ]
+        },
+        {
+          "titular": "EE. UU. y Reino Unido relajan las reglas de capital bancario por valor de 2,2 billones de dólares",
+          "que_ha_pasado": "Las mayores entidades financieras de Wall Street y la City londinense han obtenido un margen de liquidez estimado en 2,2 billones de dólares tras la suavización de normativas prudenciales impuestas tras la crisis de 2008. La flexibilidad regulatoria se encuadra en la política de desregulación ejecutada por la Administración estadounidense.",
+          "por_que_importa": "Este paso supone un claro distanciamiento del consenso global de Basilea III por parte de las dos principales plazas financieras del mundo. Aunque la medida potencia la rentabilidad sobre el capital y la concesión de crédito a corto plazo, reactiva el temor entre los supervisores a un incremento del riesgo sistémico ante hipotéticas perturbaciones del mercado.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Patrick Drahi cede el control de Optimum tras la reestructuración de 25.000 millones de Altice USA",
+          "que_ha_pasado": "La matriz Altice USA se ha acogido al procedimiento de bancarrota bajo el marco legal estadounidense para reestructurar un pasivo de 25.000 millones de dólares. El proceso de liquidación y canje de deuda implica que el inversor francés Patrick Drahi pierda la posición de control sobre el operador de telecomunicaciones Optimum.",
+          "por_que_importa": "Se trata de uno de los mayores ajustes financieros derivados del fin del dinero barato en las grandes corporaciones de telecomunicaciones. El caso ilustra la inviabilidad de las estructuras empresariales levantadas mediante un apalancamiento agresivo cuando los tipos de interés se consolidad en niveles superiores y los ingresos de explotación se estancan.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/8405a94f-2308-46b1-a83f-68e268962931?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Las monarquías del Golfo buscan vías diplomáticas para blindarse de la tensión entre EE. UU. e Irán",
+          "que_ha_pasado": "Los países aliados de Washington en la península arábiga han acelerado los contactos diplomáticos con Teherán para evitar represalias en su suelo en caso de un choque militar directo. Los gobiernos regionales expresan inquietud por el impacto que eventuales ataques dirigidos a instalaciones petroleras y urbanas tendrían sobre sus economías.",
+          "por_que_importa": "Muestra un cambio de conducta en las cancillerías del Golfo, que prefieren la distensión estratégica a la confrontación abierta para salvaguardar sus proyectos de transformación económica. La alianza defensiva tradicional con Washington ya no se percibe como una cobertura plena, sino como una posible fuente de externalidades negativas para la estabilidad de la zona.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/e58d95df-6c8e-401b-bfba-a960f5e6dcec?syn-25a6b1a6=1"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "Apple retira la recogida de las Vision Pro en tiendas físicas ante la debilidad de la demanda",
+          "que_ha_pasado": "Las gafas de realidad mixta Vision Pro han dejado de estar disponibles para entrega inmediata en la inmensa mayoría de las tiendas de Apple en Estados Unidos. Diversos reportes del sector apuntan a un recorte progresivo en la producción del visor mientras la empresa reorienta sus recursos hacia el diseño de gafas inteligentes más ligeras.",
+          "por_que_importa": "El repliegue confirma las dificultades del dispositivo comercializado a 3.500 dólares para calar en el mercado masivo y consolidar un ecosistema atractivo de aplicaciones. El movimiento marca un giro en la hoja de ruta de los fabricantes tecnológicos, que empiezan a priorizar dispositivos portables de realidad aumentada en lugar de aparatosos cascos inmersivos.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+            },
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+            }
+          ]
+        },
+        {
+          "titular": "El servicio de ciberseguridad europeo alerta de ciberataques impulsados por IA durante las Navidades",
+          "que_ha_pasado": "El centro de respuesta ante emergencias cibernéticas de la UE (CERT-EU) ha emitido una alerta advirtiendo sobre el previsible aumento de ciberataques automatizados dirigidos mediante herramientas de inteligencia artificial durante las próximas semanas. El organismo señala que los periodos festivos son especialmente vulnerables por la reducción de personal operativo en las empresas.",
+          "por_que_importa": "La automatización del cibercrimen mediante agentes autónomos permite desplegar campañas de Phishing e ingeniería social altamente personalizadas a gran escala sin apenas coste marginal. Esto obliga a los responsables de seguridad de las organizaciones públicas y privadas a desplegar defensas analíticas en tiempo real capaces de responder de forma continua.",
+          "fuentes": [
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones"
+            }
+          ]
+        },
+        {
+          "titular": "Redes de reclutamiento ruso emplean plataformas de IA de Silicon Valley para la guerra en Ucrania",
+          "que_ha_pasado": "Investigaciones de compañías tecnológicas estadounidenses revelan que agentes vinculados al sector militar de Rusia han utilizado modelos de IA generativa y redes sociales occidentales para reclutar combatientes extranjeros. Las herramientas sirvieron para redactar anuncios dirigidos y traducir campañas de propaganda en diversos países.",
+          "por_que_importa": "El episodio destaca los complejos vacíos de moderación y control en el uso dual del software comercial de inteligencia artificial. Pone de manifiesto la capacidad de actores estatales para instrumentalizar servicios digitales civiles con el fin de llevar a cabo operaciones de influencia geopolítica y alistamiento en conflictos armados.",
+          "fuentes": [
+            {
+              "nombre": "Ars Technica",
+              "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "El AVE Madrid-Andalucía reanuda su servicio al 60% de capacidad tras las obras en Urda",
+          "que_ha_pasado": "Renfe ha restablecido la circulación de trenes de alta velocidad entre la capital y las ciudades andaluzas tras casi dos meses de interrupción provocada por el grave accidente en Urda (Toledo). El corredor ha vuelto a operar con 117 trayectos semanales por sentido, lo que representa cerca del 60% de la operativa habitual.",
+          "por_que_importa": "La reactivación de esta arteria ferroviaria alivia la presión logística sobre las comunicaciones del sur de la Península en vísperas del incremento de viajes festivos. Sin embargo, el lento retorno a la normalidad operativa mantiene sobre la mesa el escrutinio sobre las inversiones de mantenimiento y los protocolos de seguridad en la red de alta velocidad.",
+          "fuentes": [
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/economia/2026/12/17/6b22b40fe9cf4ab7348b456e.html"
+            },
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-12-17/alta-velocidad-andalucia-madrid-reabre-1tps_4486213/"
+            },
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/economia/2026-12-17/sale-el-primer-tren-ave-desde-andalucia-a-madrid-tras-el-accidente-de-urda-toledo.html"
+            }
+          ]
+        },
+        {
+          "titular": "El PSOE de Andalucía debate la apertura de una nueva etapa de liderazgo tras la salida de Sánchez",
+          "que_ha_pasado": "Cuadros territoriales de la federación socialista andaluza han expresado abiertamente la necesidad de iniciar una etapa política renovada en la región. Mientras algunos barones provinciales presionan para acelerar los plazos del congreso de sucesión, la secretaría de Organización defiende mantener los tiempos estatutarios previstos.",
+          "por_que_importa": "La mayor delegación del partido busca recomponer su estructura de mando para recuperar terreno frente a la hegemonía del Partido Popular en la comunidad. Las disputas internas sobre los plazos y liderazgos reflejan las dificultades del espacio socialista para articular una oposición consolidada en el ámbito autonómico.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-17/el-psoe-andaluz-se-resquebraja-entre-las-dudas-sobre-montero-y-la-fecha-del-congreso-para-sustituir-a-sanchez_4485761/"
+            }
+          ]
+        },
+        {
+          "titular": "Cataluña regula el riesgo laboral por inclemencias climáticas y recurre a drones para su inspección",
+          "que_ha_pasado": "El Departamento de Empresa y Trabajo de la Generalitat ha publicado nuevos protocolos obligatorios para que los centros de trabajo prevengan los efectos de olas de calor y lluvias torrenciales. Para velar por el cumplimiento de la norma, la Inspección de Trabajo ha comenzado a emplear drones en zonas al aire libre o de acceso complejo.",
+          "por_que_importa": "La iniciativa marca un precedente normativo al vincular de forma directa la legislación de salud laboral con los eventos meteorológicos extremos derivados del cambio climático. Muestra además el progresivo empleo de tecnologías de supervisión remota por parte de la administración pública para agilizar las tareas de fiscalización laboral.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/cataluna/2026-12-17/riesgos-laborales-bra_4484634/"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "El Reino Unido se encamina a registrar en 2026 el año más cálido de su serie histórica",
+          "que_ha_pasado": "La agencia meteorológica británica (Met Office) ha confirmado que 2026 superará las marcas históricas de temperatura media anual en el país por segundo año consecutivo. Las proyecciones oficiales advierten de un aumento sostenido en la frecuencia e intensidad de las olas de calor en el archipiélago.",
+          "por_que_importa": "El dato ratifica que la alteración del clima en las latitudes medias del continente europeo ha dejado de ser una contingencia puntual para convertirse en un rasgo estructural. Este escenario fuerza a las administraciones públicas a replantear sus modelos urbanísticos, de gestión de recursos hídricos y de protección de la biodiversidad local.",
+          "fuentes": [
+            {
+              "nombre": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "El Reina Sofía rescata la producción cinematográfica inédita del pintor Manolo Millares",
+          "que_ha_pasado": "El Museo Nacional Centro de Arte Reina Sofía ha abierto una exposición monográfica dedicada a las piezas audiovisuales realizadas por el artista canario Manolo Millares. Coincidiendo con el centenario de su nacimiento, la muestra exhibe cortometrajes en los que el pintor volcó sus inquietudes estéticas y políticas.",
+          "por_que_importa": "La iniciativa ofrece una perspectiva inédita sobre una figura fundamental de la abstracción española y del grupo El Paso, conocido principalmente por sus obras en arpillera. Permite comprender cómo los creadores plásticos bajo el franquismo exploraron el lenguaje del cine experimental como medio de expresión y crítica cultural.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-17/las-peliculas-de-manolo-millares-cuando-el-gran-artista-de-la-abstraccion-conto-sus-inquietudes-con-una-camara.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Cláusula Sunset (Sunset Clause)",
+    "explicacion": "Es una disposición legal o reglamentaria que establece la extinción automática de una norma, acuerdo comercial o medida de excepción en una fecha prefijada, salvo que el órgano legislativo o las partes firmantes decidan expresamente renovarla. Utilizada con frecuencia en tratados internacionales de comercio y en legislación económica de emergencia, esta herramienta evita que disposiciones temporales o extraordinarias se perpetúen de forma indefinida por inercia burocrática. Obliga a los decisores a evaluar periódicamente el coste, impacto y conveniencia geopolítica de mantener vigente la normativa ante escenarios cambiantes.",
+    "ejemplo": "Las negociaciones sobre la revisión obligatoria prevista para 2026 en el acuerdo comercial USMCA entre Estados Unidos, México y Canadá operan bajo una cláusula de este tipo."
+  },
+  "fecha": "2026-12-17"
+}
