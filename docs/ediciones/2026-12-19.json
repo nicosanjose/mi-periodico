@@ -1,0 +1,250 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "Francia aprueba su presupuesto de 2027 por decreto bajo la sombra del rescate fiscal",
+      "resumen": "El primer ministro Lecornu saca adelante las cuentas mediante el artículo 49.3 tras pactar la abstención de la extrema derecha. El respiro financiero es temporal y condicionado a los comicios presidenciales."
+    },
+    {
+      "titular": "Japón acuerda un incremento récord de su presupuesto de defensa ante el empuje chino",
+      "resumen": "Tokio formaliza un aumento masivo en el gasto militar argumentando un deterioro drástico de la seguridad regional. Pekín responde acusando al Gobierno japonés de desestabilizar el Indo-Pacífico."
+    },
+    {
+      "titular": "EE. UU. someterá las 'adquisiciones inversas' de tecnología al control antimonopolio",
+      "resumen": "La FTC y el Departamento de Justicia avisan de que revisarás las contrataciones masivas de talento y licencias de startups por parte de los gigantes de la IA para evitar compras encubiertas."
+    },
+    {
+      "titular": "El Gobierno español agrupará la prórroga de los escudos antiOPA y antiquiebra en un único decreto",
+      "resumen": "El Ejecutivo en funciones busca convalidar el próximo lunes un paquete normativo urgente en el Congreso para mantener blindajes estratégicos y de insolvencia empresarial."
+    },
+    {
+      "titular": "Primera condena penal a un militar estadounidense por operar con información privilegiada en mercados de predicción",
+      "resumen": "Un miembro de las fuerzas especiales fue hallado culpable tras lucrarse en Polymarket apostando sobre operaciones tácticas en Venezuela con datos confidenciales de servicio."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "Francia sortea la parálisis presupuestaria por decreto con el beneplácito implícito de Le Pen",
+          "que_ha_pasado": "El primer ministro francés, Sébastien Lecornu, ha aprobado por decreto el presupuesto de 2027 tras superar múltiples mociones de censura gracias a la abstención pactada con Agrupación Nacional. La maniobra evita el bloqueo inmediato de las cuentas públicas pero deja al Ejecutivo expuesto a la voluntad de la extrema derecha.",
+          "por_que_importa": "La resolución del expediente presupuestario ofrece un alivio cosmético a los mercados crediticios, aunque la elevada deuda soberana francesa sigue siendo una amenaza latente para la Eurozona. La fragilidad institucional limita el margen de maniobra de París como motor del proyecto europeo en un momento de reconfiguración geopolítica global.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-18/el-gobierno-frances-aprueba-los-ultimos-presupuestos-de-la-era-macron-gracias-al-partido-de-le-pen.html"
+            },
+            {
+              "nombre": "Politico Europe",
+              "url": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            }
+          ]
+        },
+        {
+          "titular": "Japón autoriza un aumento histórico de su gasto militar ante la presión estratégica de China",
+          "que_ha_pasado": "El Gobierno de Japón ha aprobado una ampliación sustancial de su presupuesto de defensa en respuesta a lo que define como un escenario de crisis de seguridad en el Pacífico. La decisión califica formalmente a Pekín como el mayor desafío estratégico de la nación, lo que provocó una dura réplica diplomática por parte de China.",
+          "por_que_importa": "El movimiento consolida el progresivo abandono del pacifismo constitucional nipón iniciado hace años para integrarse en la arquitectura de disuasión liderada por EE. UU. Este rearme acelera la carrera armamentística en Asia oriental y complica los equilibrios comerciales en las cadenas de suministro de alta tecnología.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "Alemania refuerza por ley las competencias de su inteligencia frente a las amenazas híbridas de Rusia",
+          "que_ha_pasado": "El Bundesrat alemán ha dado el visto bueno definitivo a una reforma legislativa que otorga mayores facultades operativas a los servicios de inteligencia del país. La normativa busca blindar las infraestructuras críticas y responder al incremento constatado de operaciones de sabotaje, ciberataques y espionaje de origen ruso.",
+          "por_que_importa": "Alemania constata que la zona gris entre la paz y la guerra abierta se ha convertido en el principal frente de fricción en suelo europeo. El marco regulatorio busca estrechar la brecha defensiva ante tácticas asimétricas que amenazan la estabilidad política y económica de los socios de la OTAN.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-18/alemania-amplia-las-competencias-de-sus-servicios-de-inteligencia.html"
+            }
+          ]
+        },
+        {
+          "titular": "Un ataque ucraniano interrumpe el tráfico ferroviario en el puente militar de Crimea",
+          "que_ha_pasado": "Las fuerzas ucranianas han efectuado una nueva ofensiva contra el puente del estrecho de Kerch, provocando la suspensión temporal del servicio de trenes según reconoció el Ministerio de Transportes ruso. Las autoridades de Moscú aún no han determinado el alcance de los daños estructurales provocados por la incursión.",
+          "por_que_importa": "El viaducto constituye una arteria logística crítica para el abastecimiento del despliegue militar ruso en la península ocupada y el sur de Ucrania. Golpear reiteradamente esta infraestructura desgasta la capacidad defensiva de Moscú y mantiene el valor simbólico del control sobre la soberanía territorial.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "El Gobierno unificará el blindaje antiOPA y las medidas antiquiebra en un real decreto ley",
+          "que_ha_pasado": "El Ejecutivo en funciones prepara una norma urgente para este lunes que agrupa las prórrogas relativas al control de inversiones extranjeras directas en empresas estratégicas y los mecanismos de protección concursal. La medida deberá someterse a la validación parlamentaria de una Cámara de compleja aritmética legislativa.",
+          "por_que_importa": "La prórroga del veto a las adquisiciones transfronterizas sin autorización previa busca evitar que capitales soberanos u oportunistas tomen posiciones de control en sectores energéticos o tecnológicos locales. No obstante, la prórroga continua de estos marcos de emergencia genera escepticismo entre los inversores internacionales que demandan predictibilidad regulatoria.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html"
+            }
+          ]
+        },
+        {
+          "titular": "El esfuerzo económico para el alquiler consumición más del 40% de los salarios de convenio en España",
+          "que_ha_pasado": "Un informe elaborado por el sindicato UGT evidencia que el arrendamiento de una vivienda tipo de 60 metros cuadrados supera con creces el límite del 30% del nivel de ingresos aconsejado en nueve de cada diez convenios colectivos. En los grandes núcleos urbanos, la renta mensual llega a absorber la totalidad de los ingresos líquidos medias.",
+          "por_que_importa": "La sobrecarga del coste habitacional actúa como una mecha sobre el consumo privado y limita la movilidad laboral intraestatal. Además, esta distorsión incrementa la presión sindical para exigir subidas salariales alineadas con la inflación subyacente del sector inmobiliario más que con las ganancias reales de productividad.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/economia/vivienda/2026-12-19/el-alquiler-se-come-mas-del-40-de-nueve-de-cada-diez-salarios-de-convenio.html"
+            }
+          ]
+        },
+        {
+          "titular": "Gabriel Attal plantea limitar el gasto en pensiones en Francia para evitar una 'gerontocracia'",
+          "que_ha_pasado": "El exprimer ministro francés ha irrumpido en el debate de las futuras presidenciales proponiendo un endurecimiento en las partidas destinadas a las prestaciones por jubilación. Attal argumenta que mantener la trayectoria actual de gasto asistencial ahoga la capacidad de inversión del Estado en juventud e innovación tecnológica.",
+          "por_que_importa": "La demografía europea plantea un reto ineludible de sostenibilidad fiscal donde el peso del votante mayoritariamente jubilado condiciona las decisiones parlamentarias. La propuesta abre un incómodo cisma dentro del centro del tablero político francés sobre la equidad intergeneracional en el reparto de las cargas públicas.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Condenado un militar estadounidense por operar en Polymarket con información confidencial sobre Venezuela",
+          "que_ha_pasado": "Un tribunal estadounidense ha declarado culpable a un integrante de las fuerzas especiales por lucrarse con más de 400.000 dólares realizando apuestas en la plataforma descentralizada Polymarket. El acusado utilizó conocimiento operativo confidencial relativo a misiones estratégicas vinculadas a la captura del mandatario venezolano Nicolás Maduro.",
+          "por_que_importa": "El caso sienta un antecedente judicial relevante sobre los límites legales y la tipificación del uso de información privilegiada en mercados de predicción descentralizados. A medida que estas plataformas adquieren liquidez e impacto en la formación de expectativas, se acentúa el escrutinio regulatorio sobre las fronteras entre el análisis predictivo y el delito financiero.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "Las autoridades antimonopolio de EE. UU. auditarán las 'adquisiciones inversas' en el ámbito de la IA",
+          "que_ha_pasado": "La Federal Trade Commission y el Departamento de Justicia han anunciado un cambio de criterio para examinar las maniobras donde una corporación contrata en bloque al personal clave y liciencia la propiedad intelectual de una startup sin adquirir formalmente la mercantil. Los reguladores advierten que estas operaciones se abordarán como adquisiciones encubiertas sujetas a revisión de competencia.",
+          "por_que_importa": "Gigantes tecnológicos habían recurrido a este vacío legal para absorber de facto competidores emergentes en inteligencia artificial esquivando la obligatoriedad de notificación de fusiones. La nueva postura estrecha el margen para la consolidación oligopólica en el sector de los modelos de lenguaje y obliga a reestructurar la adquisición de talento estratégico.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+            }
+          ]
+        },
+        {
+          "titular": "La sofisticación de las ciberofensivas impulsadas por IA sitúa en alerta máxima a las empresas",
+          "que_ha_pasado": "Los responsables de seguridad informática coinciden en que la automatización del software malicioso mediante IA está desbordando los protocolos tradicionales de mitigación de incidentes, coincidiendo con filtraciones masivas de datos sufridas por firmas de distribución durante el periodo navideño. Las herramientas generativas permiten a los atacantes redactar vectores de entrada personalizados a escala masiva e indetectable.",
+          "por_que_importa": "Para las firmas de consultoría e infraestructuras críticas, la ciberdefensa ha dejado de ser un asunto puramente técnico para convertirse en un riesgo operativo de primer orden corporativo. El desacoplamiento entre la velocidad de evolución de las ciberamenazas y los procesos de respuesta interna eleva las primas de seguro y exige rediseñar la gobernanza de datos.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+            },
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes"
+            }
+          ]
+        },
+        {
+          "titular": "Google acelera el ritmo de actualizaciones de sus LLM para competir con la última generación de Anthropic",
+          "que_ha_pasado": "Poco después de lanzar Gemini 4 Hydrogen, la multinacional estadounidense ultima el despliegue de una iteración orientada a competir directamente con la versión Opus 5.5 de Anthropic, mientras despliega capacidades de interacción de voz avanzada en los sistemas operativos de escritorio. La vorágine de anuncios evidencia el acortamiento drástico en los ciclos de producto de la IA.",
+          "por_que_importa": "La rápida obsolescencia de los modelos dificulta las decisiones de inversión en arquitectura tecnológica dentro de las empresas, que corren el riesgo de integrar interfaces superadas a los pocos meses. La batalla comercial se desplaza del rendimiento en pruebas sintéticas hacia la integración operativa en los sistemas de trabajo diarios de los usuarios.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+            },
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "La Fiscalía interpone una querella contra la directiva del FC Barcelona por un presunto fraude fiscal en comisiones",
+          "que_ha_pasado": "El Ministerio Público ha emprendido acciones penales contra la antigua junta directiva de Josep Maria Bartomeu y el hermano de Lionel Messi por impagos tributarios de hasta 2,7 millones de euros. Las pesquisas sostienen que el club ocultó pagos opacos a intermediarios durante operaciones de fichaje y renovación de futbolistas.",
+          "por_que_importa": "Este proceso judicial profundiza la delicada situación patrimonial e institucional del club catalán, que acumula múltiples causas por irregularidades en su gestión financiera. La fiscalización estricta sobre la intermediación deportiva refleja la creciente presión de la Agencia Tributaria sobre las estructuras opacas de cobro en el deporte profesional.",
+          "fuentes": [
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b256f8be85ececa188b4590.html"
+            }
+          ]
+        },
+        {
+          "titular": "La Biblioteca Regional de Madrid catalogará y digitalizará el legado epistolar de María Lejárraga",
+          "que_ha_pasado": "Los documentos y correspondencia de la dramaturga María Lejárraga han sido incorporados a los fondos de la Biblioteca Regional para su preservación digital. El archivo incluye correspondencia epistolar histórica e intercambios documentados con figuras internacionales de las industrias creativas como Walt Disney durante su etapa de exilio.",
+          "por_que_importa": "La iniciativa consolida la recuperación institucional de una de las figuras fundamentales de la intelectualidad española de entreguerras, cuya producción fue frecuentemente eclipsada o firmada bajo el nombre de su cónyuge. La puesta a disposición pública del fondo aporta valiosas fuentes primarias para el estudio de la diplomacia cultural en el siglo XX.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/madrid/2026-12-19/cartas-manuscritos-archivo-maria-lejarraga-publico_4485755/"
+            }
+          ]
+        },
+        {
+          "titular": "El mercado del arte contemporáneo en Madrid redefine su modelo tras el ciclo expansivo pospandemia",
+          "que_ha_pasado": "Las galerías de arte de la capital ajustan sus estructuras comerciales tras el marcado repunte de ventas registrado en el periodo inmediato a la crisis sanitaria. Espacios de exhibición y creadores analizan la maduración del circuito madrileño ante la mayor exigencia del coleccionismo corporativo e internacional.",
+          "por_que_importa": "Madrid ha buscado consolidarse como un nodo central para el mercado del arte en el sur de Europa frente a plazas tradicionales como París o Londres. Medir el volumen real de transacciones tras la fase de ebullición sirve como indicador de la capacidad de la ciudad para retener capital cultural de alto valor añadido.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/madrid/2026-12-19/galerias-madrid-resistencia-arte-capital_4487775/"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "Sevilla reúne la mayor muestra expositiva de la imaginería barroca de Juan de Mesa",
+          "que_ha_pasado": "Una retrospectiva monográfica reúne en Sevilla cerca de medio centenar de esculturas atribuidas al maestro barroco Juan de Mesa, procedentes de decenas de instituciones religiosas y museísticas. La muestra registra una afluencia masiva de visitantes para contemplar obras emblemáticas de la imaginería sacra del siglo XVII.",
+          "por_que_importa": "Se trata de un acontecimiento patrimonial inédito por la complejidad técnica de trasladar bienes culturales de devoción pública y alto valor histórico. La exposición recalca el peso de la escultura barroca andaluza como uno de los capítulos más singulares de la historia del arte europeo y su impacto persistente en la identidad local.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-19/fervor-y-largas-colas-en-sevilla-los-cristos-iconicos-de-juan-de-mesa-se-reunen-en-una-gran-exposicion.html"
+            }
+          ]
+        },
+        {
+          "titular": "Albert Monteys adapta 'La conjura de los necios' al formato de novela gráfica",
+          "que_ha_pasado": "El dibujante Albert Monteys ha llevado al lenguaje del cómic la célebre novela de John Kennedy Toole, transformando las vivencias del personaje Ignatius J. Reilly en viñetas. El proyecto afronta el reto de traducir el tono corrosivo y el universo estilístico de la obra original al plano visual.",
+          "por_que_importa": "La adaptación de clásicos literarios contemporáneos al noveno arte responde al excelente momento creativo y de ventas que atraviesa el sector de la novela gráfica. El trabajo sobre una pieza cumbre de la comedia amarga permite reevaluar la vigencia de la crítica social presente en la literatura norteamericana de la segunda mitad del siglo XX.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-19/ignatius-j-reilly-kilometro-cero-de-la-comedia-incomoda-la-lia-en-vinetas.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Adquisición inversa de talento (Reverse Acquirhire)",
+    "explicacion": "Modalidad de compra corporativa en la que una gran compañía no adquiere el control societario de una startup, sino que contrata de forma masiva a sus fundadores e ingenieros clave y suscribe licencias no exclusivas sobre su tecnología. Esta estructura permite a la empresa compradora absorber el conocimiento técnico relevante y desactivar a un rival en potencia sin incurrir en los umbrales financieros de facturación o activos que activan el control automático de fusiones por parte de las autoridades de competencia.",
+    "ejemplo": "Las recientes inspecciones abiertas por la FTC y el Departamento de Justicia de EE. UU. sobre grandes tecnológicas que integraron a los equipos directivos de startups destacadas de inteligencia artificial sin ejecutar una fusión formal."
+  },
+  "fecha": "2026-12-19"
+}
