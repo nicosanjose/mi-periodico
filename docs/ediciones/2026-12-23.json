@@ -1,0 +1,262 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "EE. UU. aprueba nuevos controles de exportación a los chips de IA y desata el rechazo global",
+      "resumen": "Washington endurece las restricciones tecnológicas hacia Pekín, generando duras críticas de la Unión Europea y Japón en pleno terremoto regulatorio del sector."
+    },
+    {
+      "titular": "SpaceX logra por primera vez la recuperación simultánea de ambas etapas de la nave Starship",
+      "resumen": "La compañía de Elon Musk completa con éxito el vuelo 16, atrapando el propulsor Super Heavy y la propia nave en un hito histórico para la reutilización espacial."
+    },
+    {
+      "titular": "El Congreso aprueba la prórroga del impuesto a la banca y destinará la recaudación a vivienda",
+      "resumen": "El Ejecutivo logra validar en la Cámara Baja el gravamen bancario con el respaldo de Junts y certifica además la revalorización de las pensiones."
+    },
+    {
+      "titular": "McKinsey restringe el uso ilimitado de IA a sus consultores ante la escalada del gasto en licencias",
+      "resumen": "La firma estratégica busca embridar los abultados costes de cómputo en un movimiento que evidencia el dilema entre productividad y retorno real de la inversión."
+    },
+    {
+      "titular": "Muere Clint Eastwood a los 96 años, icono indiscutible del cine de Hollywood",
+      "resumen": "El director y actor, ganador de cuatro premios Oscar y referente del wéstern y el cine dramático, falleció en su rancho de Carmel."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "EE. UU. desata un conflicto diplomático comercial al restringir de nuevo los microchips para IA",
+          "que_ha_pasado": "El Congreso estadounidense ha sacado adelante un nuevo paquete normativo para limitar la exportación de semiconductores avanzados de inteligencia artificial. La iniciativa ha generado una inmediata reacción de protesta por parte de Pekín, pero también de socios clave como la Unión Europea y Japón, en medio del escrutinio sobre el gigante Nvidia.",
+          "por_que_importa": "El control sobre la tecnología de semiconductores se ha consolidado como el principal terreno de confrontación geopolítica entre grandes potencias. Al imponer barreras extraterritoriales, Washington tensiona a sus propios aliados, obligándolos a equilibrar la seguridad nacional impulsada por EE. UU. con el mantenimiento de sus intercambios comerciales con el mercado chino.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/us/2026-12-23/el-congreso-de-ee-uu-abre-una-guerra-con-china-por-los-chips-para-inteligencia-artificial.html"
+            }
+          ]
+        },
+        {
+          "titular": "Rusia intensifica los ataques en Ucrania a escasas horas de una tregua navideña de 48 horas",
+          "que_ha_pasado": "Bombardeos aéreos rusos han provocado la muerte de al menos diez personas e inutilizado varios pasos de transporte estratégicos justo antes del comienzo de un breve alto el fuego de dos días. Por su parte, las defensas rusas afirman haber neutralizado una oleada masiva de más de 850 drones ucranianos.",
+          "por_que_importa": "La intensificación de las operaciones justo antes de una pausa temporal evidencia la profunda desconfianza entre ambas partes y el intento de maximizar ganancias tácticas o dañar infraestructuras críticas. Pone de manifiesto, además, la extrema fragilidad de los compromisos diplomáticos puntuales en una contienda dominada por la guerra de desgaste.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "El nuevo Gobierno israelí descarta acciones inmediatas contra Irán y avanza en el reclutamiento ultraortodoxo",
+          "que_ha_pasado": "El primer ministro israelí, Gadi Eisenkot, ha mantenido su primer encuentro con Donald Trump tras el cual confirmó que no hay planes inmediatos de lanzar nuevas acciones militares directas contra Teherán. Simultáneamente, su gabinete ha aprobado un marco regulatorio para incorporar progresivamente a 15.000 soldados ultraortodoxos al ejército sin interrumpir sus estudios religiosos.",
+          "por_que_importa": "La coordinación de seguridad con la administración estadounidense busca estabilizar temporalmente el frente externo para que el Ejecutivo israelí aborde sus fracturas internas. La histórica exención del servicio militar para la comunidad ultraortodoxa es uno de los debates sociopolíticos más polarizadores del país, capaz de desestabilizar la propia coalición de gobierno.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-23/sin-contacto-con-mujeres-y-con-tiempo-para-estudiar-la-tora-las-brigadas-del-ejercito-de-israel-para-integrar-a-los-ultraortodoxos.html"
+            }
+          ]
+        },
+        {
+          "titular": "Crece la tensión entre India y Bangladés ante el anuncio del regreso de la exprimera ministra Hasina",
+          "que_ha_pasado": "La exmandataria de Bangladés, Sheikh Hasina, exiliada en la India tras la dura represión de las protestas antigubernamentales que forzaron su dimisión, ha anunciado su intención de retornar a su país en los próximos días. Las declaraciones han elevado la inquietud diplomática entre Daca y Nueva Delhi.",
+          "por_que_importa": "Bangladés se encuentra en un delicado proceso de transición institucional y el hipotético retorno de Hasina amenaza con reactivar la violencia política en las calles. Para la India, la gestión del caso representa un reto de primer orden para preservar su esfera de influencia frente al empuje geopolítico chino en el sur de Asia.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "McKinsey limita el uso incontrolado de inteligencia artificial entre sus consultores para frenar los costes",
+          "que_ha_pasado": "La consultora McKinsey ha decidido restringir el consumo libre de herramientas de inteligencia artificial a sus empleados debido al vertiginoso aumento en las facturas de cómputo y licencias de software.",
+          "por_que_importa": "El movimiento refleja el gran dilema operativo que atraviesa el sector de los servicios profesionales: impulsar la automatización y adopción tecnológica sin arriesgar los márgenes de beneficio. Las firmas de consultoría se ven obligadas ahora a auditar con severidad el retorno real de inversión de cada solución de IA generativa implantada.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Los mercados cierran 2026 con marcadas divergencias entre los sectores tecnológico y automovilístico",
+          "que_ha_pasado": "Las bolsas encaran la recta final del ejercicio con un balance fuertemente polarizado: mientras las firmas de semiconductores de memoria y las refinerías de EE. UU. se sitúan a la cabeza de las ganancias, los valores del lujo y los fabricantes de coches en Europa sufren retrocesos. En España, el Ibex 35 busca afianzar los 19.300 puntos.",
+          "por_que_importa": "Los resultados evidencian una clara rotación sectorial a escala global. La industria automotriz y manufacturera europea arrastra las dudas sobre su competitividad e innovación frente a Asia y EE. UU., al tiempo que la volatilidad tecnológica refleja la incertidumbre del mercado sobre los plazos para rentabilizar la ingente infraestructura de IA.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1"
+            },
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/la-bolsa-y-el-ibex-35.html"
+            }
+          ]
+        },
+        {
+          "titular": "El capital riesgo estadounidense invierte en aplicaciones explícitas mientras Europa evalúa los límites del AI Act",
+          "que_ha_pasado": "Firmas destacadas del capital riesgo como Andreessen Horowitz han destinado fondos a plataformas de inteligencia artificial capaces de generar imágenes o chats de contenido explícito. La situación coincide con el análisis en Europa sobre las dificultades prácticas para hacer cumplir las prohibiciones de la AI Act frente a este tipo de software.",
+          "por_que_importa": "Subraya la distancia regulatoria y de sesgo inversor entre el ecosistema de innovación estadounidense y la agenda normativa europea. Pone de manifiesto que, sin mecanismos de supervisión transfronteriza y herramientas de auditoría técnica en tiempo real, los marcos legales corren el riesgo de volverse ineficaces frente al ritmo del mercado.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1"
+            },
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/opinion/2026-12-23/lecciones-europeas-de-las-nudify-apps-el-caso-grok.html"
+            }
+          ]
+        },
+        {
+          "titular": "El Banco de Corea rechaza frontalmente el plan del Gobierno para trasladar su sede fuera de Seúl",
+          "que_ha_pasado": "La plantilla del Banco de Corea ha declarado la oposición total al plan gubernamental de reubicación regional de la institución emisora. El banco central defiende que la proximidad física al corazón financiero de Seúl es indispensable para la ejecución de la política monetaria.",
+          "por_que_importa": "Ilustra la tensión latente entre los objetivos macroeconómicos de un banco central independiente y los planes de equilibrio territorial impulsados por el poder político. La controversia afecta a la eficiencia operativa del sistema bancario surcoreano en un momento de sensibilidad en los mercados de divisas asiáticos.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/14b9284d-d695-4181-9170-3ea171a21ad4?syn-25a6b1a6=1"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "SpaceX hace historia al recuperar íntegramente las dos etapas de la Starship en un único vuelo",
+          "que_ha_pasado": "Durante la prueba Vuelo 16, SpaceX logró atrapar con éxito tanto el propulsor Super Heavy como la nave espacial Starship tras desplegar 24 satélites Starlink V3. Es la primera ocasión en que se recuperan de forma combinada ambas partes de un cohete orbital.",
+          "por_que_importa": "Alcanzar la reutilización completa y rápida de un cohete de gran tonelaje reduce de forma drástica los costes del kilogramo transportado al espacio. Este avance apuntala la posición dominante de la compañía de Elon Musk en el mercado de lanzamientos comerciales y agiliza la logística para las futuras misiones a la Luna y Marte.",
+          "fuentes": [
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial"
+            },
+            {
+              "nombre": "Ars Technica",
+              "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
+            },
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+            }
+          ]
+        },
+        {
+          "titular": "La comunidad matemática exige rigor y pruebas transparentes a OpenAI y Anthropic",
+          "que_ha_pasado": "Reconocidos matemáticos han cuestionado públicamente los anuncios de OpenAI y Anthropic según los cuales sus modelos de IA habrían resuelto problemas teóricos de gran calado. Los científicos exigen la demostración completa de los procedimientos y el sometimiento de las pruebas a revisión por pares.",
+          "por_que_importa": "Pone de relieve el choque metodológico entre la cultura de las grandes tecnológicas —acostumbradas al marketing de productos— y los estándares rigurosos de la investigación académica. La falta de transparencia en las capacidades reales de razonamiento abstracto abre dudas sobre la validez de sus afirmaciones científicas.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+            }
+          ]
+        },
+        {
+          "titular": "Localizan 29 depósitos masivos de agua helada en la zona ecuatorial de Marte",
+          "que_ha_pasado": "Un nuevo estudio ha identificado casi una treintena de yacimientos subterráneos de hielo cerca del ecuador marciano, una zona donde hasta ahora se descartaba la presencia de agua utilizable a escala apreciable.",
+          "por_que_importa": "Las regiones ecuatoriales ofrecen mejores condiciones de temperatura y radiación solar para el establecimiento de bases tripuladas que los inhóspitos polos. Disponer de agua accesible en estas latitudes abarataría la producción local de combustible de retorno y el soporte vital de futuras expediciones.",
+          "fuentes": [
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/espacio/llevabamos-decadas-buscando-agua-polos-marte-verdadero-tesoro-estaba-escondido-a-plena-vista-ecuador"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "El Congreso aprueba la prórroga del tributo bancario y destinará los 1.400 millones a políticas de vivienda",
+          "que_ha_pasado": "La Cámara Baja respaldó la prórroga del impuesto extraordinario a la banca con los votos favorables de Junts y certificó la revalorización de las pensiones. La recaudación prevista se canalizará hacia la inversión pública en materia residencial.",
+          "por_que_importa": "Muestra la habilidad del Ejecutivo para articular acuerdos puntuales en un mapa parlamentario fragmentado. La reorientación de la recaudación hacia el problema del acceso a la vivienda responde a la urgencia política de dar respuesta a las crecientes demandas sociales sin violar la senda de consolidación fiscal.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-12-22/congreso-convalida-impuesto-banca-autonomos-1tps_4492315/"
+            }
+          ]
+        },
+        {
+          "titular": "Un terremoto de 4,5 grados de magnitud sacude Granada sin provocar daños estructurales",
+          "que_ha_pasado": "Un sismo con epicentro en Arenas del Rey a cinco kilómetros de profundidad se ha sentido fuertemente en la capital granadina y municipios vecinos. Las autoridades locales no han notificado víctimas ni desperfectos graves.",
+          "por_que_importa": "La cuenca de Granada representa uno de los puntos de mayor peligrosidad sísmica de España por el choque tectónico entre las placas euroasiática y africana. Estos temblores subrayan la necesidad constante de auditar la resistencia de las construcciones e infraestructuras públicas de la zona.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-12-22/terremoto-4-5-granada-1tna_4492404/"
+            }
+          ]
+        },
+        {
+          "titular": "Varios municipios rurales intensifican los programas de vivienda a coste reducido para frenar la despoblación",
+          "que_ha_pasado": "Localidades de Castilla y León han puesto en marcha iniciativas de alquiler residencial y concesión de negocios por importes simbólicos a cambio de un compromiso de empadronamiento y permanencia a largo plazo.",
+          "por_que_importa": "Las iniciativas ponen de manifiesto la búsqueda de soluciones directas frente al reto demográfico en la España interior. La viabilidad de estas políticas depende, sin embargo, de garantizar conectividad digital avanzada y acceso de calidad a servicios públicos esenciales como la sanidad y la educación.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-23/pueblo-castilla-y-leon-casa-trabajo-bar-vivienda-60-euros-zael-burgos_4489283/"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "Fallece Clint Eastwood a los 96 años, despidiendo a un titán del cine moderno",
+          "que_ha_pasado": "El célebre cineasta y actor norteamericano, ganador de cuatro premios de la Academia por títulos como 'Sin perdón' o 'Million Dollar Baby', murió en su residencia de Carmel (California) a los 96 años.",
+          "por_que_importa": "Eastwood encarnó la evolución del cine estadounidense durante más de seis décadas: de icono popular del 'spaghetti western' y del cine policiaco de acción a uno de los realizadores más sobrios, clásicos y respetados del panorama internacional. Su extensa filmografía constituye un retrato fundamental de los mitos, dilemas éticos y contradicciones de la cultura norteamericana.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1"
+            },
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b66c7fc6c83a11b8b45ab.html"
+            }
+          ]
+        },
+        {
+          "titular": "El novelista Andréi Kurkov reivindica la literatura como herramienta de resistencia e identidad en Ucrania",
+          "que_ha_pasado": "El escritor ucraniano Andréi Kurkov ha señalado en una entrevista que, en el contexto del conflicto con Rusia, la producción literaria en Ucrania actúa como terapia colectiva, documentación histórica y contraofensiva frente a la narrativa de Moscú.",
+          "por_que_importa": "El testimonio resalta la importancia de la batalla cultural en las guerras contemporáneas, donde la preservación del patrimonio idiomático y simbólico es tan decisiva como la defensa del territorio. Subraya el papel del sector intelectual en la vertebración de la cohesión social durante periodos de crisis extrema.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-23/andrei-kurkov-escritor-en-ucrania-la-literatura-es-terapia-motivacion-documentacion-y-contrapropaganda.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Cláusula de Acción Colectiva (CAC)",
+    "explicacion": "Una Cláusula de Acción Colectiva es una estipulación legal incluida en los contratos de emisión de bonos soberanos que permite a una mayoría cualificada de acreedores (por lo general entre el 75% y el 85%) acordar una reestructuración de la deuda (como quitas en el principal o extensión de vencimientos) de forma que las nuevas condiciones se apliquen automáticamente a la totalidad de los tenedores, incluidos aquellos que votaron en contra. Su propósito es evitar el bloqueo por parte de fondos especulativos o acreedores minoritarios ('holdouts') que buscan litigar para cobrar el importe íntegro.",
+    "ejemplo": "La inclusión obligatoria de las CAC en los bonos emitidos por los países de la Eurozona a partir de 2013 facilitó que las reestructuraciones financieras se lleven a cabo de manera rápida y predecible sin riesgo de parálisis legal."
+  },
+  "fecha": "2026-12-23"
+}
