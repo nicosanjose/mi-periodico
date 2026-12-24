@@ -1,0 +1,258 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "Ucrania y Rusia acuerdan un alto el fuego de 48 horas tras semanas de intensos bombardeos",
+      "resumen": "La primera tregua nacional acordada desde la primavera proporciona un breve alivio a la población civil en vísperas de las festividades navideñas."
+    },
+    {
+      "titular": "EE. UU. y China extienden seis meses más su tregua comercial mientras Washington sopesa nuevos vetos",
+      "resumen": "Ambas potencias congelan las represalias arancelarias, aunque la Casa Blanca mantiene sobre la mesa mayores restricciones a la exportación de semiconductores."
+    },
+    {
+      "titular": "Tesla entrega en Texas el primer Cybercab sin volante a un comprador particular",
+      "resumen": "El vehículo completó el trayecto autónomo hasta el domicilio del cliente a pesar de las investigaciones abiertas por las autoridades de tráfico."
+    },
+    {
+      "titular": "Altria y Japan Tobacco ultiman la compra de Imperial Brands por 30.000 millones de libras",
+      "resumen": "El consejo del grupo británico se muestra a favor de la oferta, mientras Altria descarta lanzar una OPA sobre la española Logista."
+    },
+    {
+      "titular": "La policía de Brasil aborta una trama terrorista que planeaba atentados en la investidura de Lula",
+      "resumen": "Las fuerzas de seguridad desarticulan una célula extremista a pocos días de los actos oficiales que prevén reunir a medio millón de personas."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "Ucrania y Rusia pactan una tregua de dos días por la Nochebuena y la Navidad",
+          "que_ha_pasado": "Las fuerzas de Kiev y Moscú han iniciado un alto el fuego de 48 horas a lo largo de toda la línea de frente con motivo de las fiestas navideñas. Se trata de la primera pausa operativa a escala nacional acordada entre ambos bandos desde el pasado periodo primaveral.",
+          "por_que_importa": "Aunque el cese de hostilidades aporta un alivio humanitario inmediato a la población tras semanas de severos ataques a las infraestructuras, no altera el estancamiento bélico de fondo. Su efectividad servirá como barómetro sobre la capacidad de mantener compromisos de reducción de la intensidad militar ante posibles contactos diplomáticos futuros.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "Washington y Pekín prolongan seis meses la tregua en su disputa comercial",
+          "que_ha_pasado": "El secretario del Tesoro estadounidense, Scott Bessent, confirmó una prórroga de medio año en el acuerdo de no agresión arancelaria pactado con China. El movimiento se produce mientras la Casa Blanca evalúa endurecer los controles sobre la venta de microchips avanzados a Pekín.",
+          "por_que_importa": "La extensión del pacto concede previsibilidad temporal a las cadenas de suministro globales en un momento de incertidumbre macroeconómica. Sin embargo, no resuelve la rivalidad tecnológica de fondo, ya que el Gobierno chino acelera su estrategia de autosuficiencia ante el riesgo inminente de nuevos bloqueos en el sector de la inteligencia artificial.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html"
+            }
+          ]
+        },
+        {
+          "titular": "Una explosión en una fábrica de armamento serbia desata sospechas de sabotaje ruso",
+          "que_ha_pasado": "Una potente deflagración ha destruido una planta de producción de TNT en Serbia, ocasionando cuantiosos daños materiales. La inteligencia estadounidense vincula el suceso a operaciones encubiertas del Kremlin, si bien la fiscalía serbia mantiene abierta la hipótesis de una negligencia industrial.",
+          "por_que_importa": "El suceso se alinea con el patrón de acciones de guerra híbrida registradas en suelo europeo para entorpecer el suministro de munición a las fuerzas armadas ucranianas. Para Belgrado, que busca equilibrar sus lazos tradicionales con Moscú y su acercamiento a la Unión Europea, el incidente eleva la presión diplomática interna y externa.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html"
+            }
+          ]
+        },
+        {
+          "titular": "Brasil desarticula un plan terrorista previo a la toma de posesión de Lula",
+          "que_ha_pasado": "La Policía Federal de Brasil ha desmantelado un grupo extremista que planeaba ejecutar ataques violentos durante la ceremonia de investidura del presidente electo el próximo 5 de enero. La cumbre oficial prevé convocar a más de medio millón de asistentes en Brasilia.",
+          "por_que_importa": "La operación pone de manifiesto la persistente polarización política y el riesgo de violencia extremista que arrastra el país desde los últimos comicios. La contención de estos grupos resulta clave para estabilizar el marco institucional y transmitir seguridad a los inversores internacionales.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/america/2026-12-23/la-policia-de-brasil-desarticula-un-grupo-que-pretendia-atentar-durante-la-toma-de-posesion-de-lula-el-5-de-enero.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "Imperial Brands se encamina a aceptar una oferta de compra de 30.000 millones de libras",
+          "que_ha_pasado": "El consejo de administración de la tabacalera Imperial Brands se ha mostrado inclinado a recomendar la propuesta de adquisición planteada por Altria y Japan Tobacco a 40 libras por acción. En paralelo, Altria ha descartado una oferta sobre la española Logista, provocando cautela entre los analistas sobre el futuro de sus acuerdos de distribución.",
+          "por_que_importa": "La megaoperación refleja la consolidación defensiva del sector tabacalero tradicional, golpeado por la caída sostenida de volúmenes en el cigarrillo convencional y la necesidad de escalar en alternativas libres de humo. Para Logista, la reestructuración de su principal accionista abre dudas sobre la sostenibilidad de su política de dividendos a largo plazo.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1"
+            },
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/logista-ante-el-vertigo-de-perder-el-atractivo-de-su-dividendo.html"
+            }
+          ]
+        },
+        {
+          "titular": "Estados Unidos proyecta ingresos por 45.000 millones tras el veto europeo al GNL ruso",
+          "que_ha_pasado": "El embajador estadounidense ante Bélgica señaló que la prohibición de la Unión Europea al gas natural licuado de origen ruso deja un vacío de suministro sustancial en el continente. Washington calcula que sus empresas exportadoras captarán ese mercado con ventas estimadas en 45.000 millones de dólares.",
+          "por_que_importa": "El movimiento consolida la profunda reconfiguración del mapa energético europeo iniciada tras la invasión de Ucrania. La Unión Europea logra desacoplarse del suministro de hidrocarburos de Moscú, pero incrementa de forma paralela su dependencia comercial del gas de esquisto estadounidense y de su volatilidad de precios.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Las recompras de acciones en Wall Street registran un récord de 1,2 billones de dólares",
+          "que_ha_pasado": "Los programas de recompra de títulos por parte de cotizadas estadounidenses han batido máximos históricos impulsados por los fabricantes de microchips y hardware. Este despliegue de capital ha compensado la menor actividad compradora de los gigantes tecnológicos centrados en infraestructuras masivas de IA.",
+          "por_que_importa": "La retribución mediante recompras busca sostener las valoraciones bursátiles en un entorno de tipos de interés altos y fuerte competencia por el capital. Además, pone de relieve la sólida generación de caja del segmento de hardware frente a las dudas sobre el retorno de inversión que afrontan otros actores del ecosistema de la inteligencia artificial.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5"
+            }
+          ]
+        },
+        {
+          "titular": "Los activos digitales vinculados a la familia Trump pierden 8.500 millones de dólares",
+          "que_ha_pasado": "La acusada corrección que vive el mercado de las criptodivisas ha provocado un desplome masivo en la valoración de los proyectos de activos digitales participados por el presidente estadounidense y sus familiares. La pérdida de valor acumulada supera los 8.500 millones de dólares.",
+          "por_que_importa": "La fuerte devaluación evidencia el elevado riesgo reputacional y los conflictos de interés inherentes a la promoción de activos especulativos por parte de cargos públicos en activo. Asimismo, el caso aviva el debate sobre la falta de marcos de supervisión específicos para los tokens vinculados a figuras políticas de alto perfil.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "Tesla efectúa la primera entrega a un particular de su robotaxi Cybercab sin volante",
+          "que_ha_pasado": "Un vehículo Cybercab de dos plazas sin volante ni pedales realizó un trayecto totalmente autónomo desde la Gigafábrica de Tesla en Austin hasta el domicilio de su nuevo propietario. El hito comercial se produce mientras las autoridades federales investigan si el modelo cumple con las exigencias de seguridad vial.",
+          "por_que_importa": "Representa el primer paso real del fabricante en la comercialización masiva de vehículos autónomos prescindiendo de controles humanos mecánicos. El éxito del modelo de negocio dependerá de que Tesla logre superar los recelos de los reguladores federales y estatales respecto a la tasa de siniestralidad de su software.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+            },
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+            }
+          ]
+        },
+        {
+          "titular": "SpaceX admite la restricción deliberada del servicio Starlink para el ejército ucraniano",
+          "que_ha_pasado": "SpaceX detalló ante el Congreso estadounidense que ralentizó intencionadamente la conectividad satelital de Starlink en drones y equipos militares ucranianos en movimiento durante el pasado otoño. La compañía argumentó que actuó de acuerdo con la Fuerza Aérea de EE. UU. para evitar el uso de la red con fines ofensivos no autorizados.",
+          "por_que_importa": "El caso expone el enorme poder geopolítico que ostentan las corporaciones tecnológicas privadas al controlar infraestructuras clave en zonas de conflicto. El incidente refuerza los planes de la Unión Europea y de la OTAN para desarrollar redes satelitales soberanas que eviten la dependencia militar de decisiones empresariales externas.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+            },
+            {
+              "nombre": "Ars Technica",
+              "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+            }
+          ]
+        },
+        {
+          "titular": "Sam Altman propone la creación de una agencia federal para regular la IA superinteligente",
+          "que_ha_pasado": "El consejero delegado de OpenAI planteó públicamente la necesidad de fundar un organismo público en EE. UU. dedicado en exclusiva a la supervisión de la inteligencia artificial. Altman afirmó que las capacidades avanzadas de los modelos actuales ya superan la inteligencia humana en áreas operativas clave.",
+          "por_que_importa": "El llamamiento pretende establecer un marco de seguridad institucional antes de que la tecnología genere riesgos sistémicos. No obstante, voces de la industria advierten del riesgo de un 'encierro regulatorio' que favorezca a los actores dominantes frente al desarrollo de modelos alternativos de código abierto.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "La Sindicatura de Cuentas constata un agujero patrimonial de 56.500 millones en la Comunitat Valenciana",
+          "que_ha_pasado": "El órgano de control autonómico advirtió en su último informe anual del continuo deterioro del patrimonio neto de la Generalitat Valenciana. La Sindicatura instó al gobierno regional a emprender acciones legales y políticas ante el Ejecutivo central para acelerar la reforma del modelo de financiación.",
+          "por_que_importa": "La cifra pone de manifiesto la infrafinanciación estructural que sufren varias comunidades autónomas bajo el modelo vigente, caducado desde 2014. El desequilibrio obliga a recurrir de forma sistemática a mecanismos de liquidez estatal como el FLA, aumentando la dependencia financiera y complicando el equilibrio presupuestario nacional.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-24/agujero-patrimonial-generalitat-56-500-financiacion_4493256/"
+            }
+          ]
+        },
+        {
+          "titular": "El Tribunal Supremo confirma el desahucio de un inmueble cedido sin contrato en 1971",
+          "que_ha_pasado": "La Sala de lo Civil del Supremo ha respaldado la demanda interpuesta por un antiguo torero para desalojar la vivienda que prestó a su mozo de espadas hace más de cinco décadas. La resolución judicial ordena el abandono de la casa por parte de los descendientes del empleado, imponiendo la inscripción registral sobre la posesión continuada.",
+          "por_que_importa": "El fallo consolida la jurisprudencia que protege la titularidad de la propiedad frente a situaciones de uso precario prolongado fundadas en acuerdos verbales o meras relaciones de confianza. Sienta un criterio claro para la resolución de litigios inmobiliarios derivados de cesiones informales del siglo pasado.",
+          "fuentes": [
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/madrid/2026/12/24/6b2cbbd921efa0756e8b45ac.html"
+            },
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/madrid/2026-12-24/supremo-confirma-desahucio-vivienda-torero-1tna-1tps_4493650/"
+            }
+          ]
+        },
+        {
+          "titular": "Felipe VI ultima su tradicional mensaje de Nochebuena marcado por el escenario político",
+          "que_ha_pasado": "La Casa Real emitirá este 24 de diciembre el tradicional discurso navideño del Rey a través de los principales canales de televisión. La intervención del jefe del Estado se produce en un contexto de marcada polarización institucional y de reconfiguración de los apoyos parlamentarios del Gobierno.",
+          "por_que_importa": "El mensaje anual funciona como una toma de posición institucional respecto a la vigencia de la Constitución, la separación de poderes y la cohesión social. El análisis detallado de sus referencias permitirá evaluar la postura de la Corona ante las principales tensiones políticas del curso saliente.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-12-24/discurso-navidad-rey-horario-donde-ver-tv-directo-mensaje-felipe-vi-1qrt_4493047/"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "'Puedes verlo todo' indaga en la manipulación mediática a través de la figura de Elizabeth Holmes",
+          "que_ha_pasado": "El cineasta Nathan Fielder y el realizador Lance Oppenheim han estrenado una película que recrea los últimos 34 días en libertad de la fundadora de Theranos antes de ingresar en prisión. El largometraje propone un juego narrativo que difumina las fronteras entre la realidad, el documental y la sátira.",
+          "por_que_importa": "La propuesta profundiza en la fascinación colectiva por las grandes estafas tecnológicas y el modo en que los medios construyen o destruyen mitos empresariales. El proyecto invita a reflexionar sobre la verdad performativa y el uso del espectáculo audiovisual como herramienta de exoneración personal.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/podcasts/la-culturra/2026-12-24/puedes-verlo-todo-y-si-nathan-fielder-nos-esta-enganando.html"
+            }
+          ]
+        },
+        {
+          "titular": "El castor regresa al condado de Yorkshire tras 500 años de extinción local",
+          "que_ha_pasado": "Una familia de castores ha sido reintroducida en un espacio natural protegido de 1.000 hectáreas en el oeste de Yorkshire (Reino Unido). Se trata del primer asentamiento confirmado de esta especie en la región desde su desaparición en el siglo XVI.",
+          "por_que_importa": "El proyecto ilustra la eficacia de las estrategias de 'asilvestramiento' o rewilding para la recuperación de ecosistemas. La actividad constructora de los castores crea humedales naturales que mejoran la biodiversidad local y actúan como barreras eficaces frente a los riesgos de inundación provocados por el cambio climático.",
+          "fuentes": [
+            {
+              "nombre": "BBC Science",
+              "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Bono demográfico (Demographic dividend)",
+    "explicacion": "El bono demográfico es el potencial de crecimiento económico que se genera cuando la estructura por edades de una población cambia, de modo que la proporción de personas en edad de trabajar (de 15 a 64 años) supera holgadamente a la de dependientes (niños y ancianos). Esta coyuntura temporal permite un aumento de la fuerza laboral disponible, una mayor tasa de ahorro e inversión nacional y una menor presión fiscal en gasto asistencial, siempre que el país sea capaz de absorber ese capital humano en el mercado laboral formal.",
+    "ejemplo": "Diversas economías del Sudeste Asiático e India buscan maximizar en la actualidad su bono demográfico frente al envejecimiento acelerado y la falta de reemplazo generacional que afrontan China, Europa y Japón."
+  },
+  "fecha": "2026-12-24"
+}
