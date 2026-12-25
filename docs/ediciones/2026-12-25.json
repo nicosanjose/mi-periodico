@@ -1,0 +1,231 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "Tregua frágil en Ucrania tras el año más sangriento para los civiles",
+      "resumen": "Moscú y Kiev mantienen un alto el fuego navideño salpicado de acusaciones mutuas, mientras el balance de 2026 deja más de 3.300 civiles muertos."
+    },
+    {
+      "titular": "La inestabilidad geopolítica eleva en 680.000 millones la factura energética global",
+      "resumen": "El conflicto en Oriente Medio y los ataques a infraestructuras petroleras rusas disparan los costes de importación de combustible durante 2026."
+    },
+    {
+      "titular": "Documentos judiciales revelan que Meta conocía el impacto de su IA en el tráfico de los medios",
+      "resumen": "Filtraciones en un litigio por derechos de autor muestran admisiones internas de que sus modelos extraían valor del contenido periodístico sin compensación."
+    },
+    {
+      "titular": "EE. UU. endurece las reglas de importación a las sociedades domiciliadas en Delaware",
+      "resumen": "La nueva regulación aduanera exigirá agentes validados a partir de enero para frenar la opacidad en la propiedad corporativa."
+    },
+    {
+      "titular": "El discurso de Navidad del Rey revalida la brecha entre el PP y la oposición de izquierdas",
+      "resumen": "Las fuerzas conservadoras respaldan la alocución de Felipe VI mientras los socios parlamentarios del Gobierno critican su posicionamiento."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "Frágil alto el fuego navideño en Ucrania tras el año más mortífero para los civiles desde 2022",
+          "que_ha_pasado": "Rusia y Ucrania observan una tregua de 48 horas con motivo de la Navidad que se mantiene a grandes rasgos, aunque ambas partes se acusan de centenares de infracciones puntuales con artillería y drones. El año 2026 concluye como el más sangriento para la población civil ucraniana desde el inicio de la invasión a gran escala, registrando más de 3.300 fallecidos.",
+          "por_que_importa": "El cese temporal de las hostilidades no oculta el estancamiento de un conflicto de alta intensidad que continúa desgastando las reservas logísticas de ambos bandos. Para la arquitectura de seguridad europea, la persistencia de los combates consolida la reorientación industrial de la defensa en la OTAN y mantiene la presión sobre las cadenas de suministro energéticas.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html"
+            }
+          ]
+        },
+        {
+          "titular": "Moldavia advierte de una inestabilidad prolongada por las injerencias de Moscú",
+          "que_ha_pasado": "La presidenta moldava, Maia Sandu, ha declarado que Rusia continuará siendo una fuente constante de desestabilización en la región a través de operaciones de interferencia política. Sandu subrayó que el proceso de integración en la Unión Europea constituye la principal salvaguarda institucional para consolidar la democracia en su país.",
+          "por_que_importa": "El país se sitúa en una posición estratégica sumamente vulnerable en el flanco oriental europeo, agravada por la presencia de tropas rusas en la región separatista de Transnistria. La capacidad de Chisináu para avanzar hacia Bruselas se ha convertido en un indicador clave del alcance real de la política de ampliación de la UE frente a la influencia del Kremlin.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-25/maia-sandu-presidenta-de-moldavia-rusia-continuara-siendo-una-fuente-de-inestabilidad-durante-muchos-anos.html"
+            }
+          ]
+        },
+        {
+          "titular": "Un atentado suicida sacude la franja fronteriza entre Pakistán y Afganistán",
+          "que_ha_pasado": "Un ataque suicida perpetrado durante un funeral cerca de la frontera afgano-pakistaní ha dejado al menos 27 muertos y cerca de medio centenar de heridos. El atentado se produce en el marco de un repunte de las hostilidades y los enfrentamientos armados entre las fuerzas de seguridad de ambos países.",
+          "por_que_importa": "El deterioro del plano de seguridad en la frontera evidencia las crecientes tensiones entre Islamabad y el régimen talibán en Kabul por el refugio de grupos insurgentes. La inestabilidad en este corredor compromete la seguridad del sur de Asia y ralentiza los proyectos de conectividad comercial entre Asia Central y el Océano Índico.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html"
+            }
+          ]
+        },
+        {
+          "titular": "Tensión política en Bangladesh ante el anunciado retorno de Sheikh Hasina",
+          "que_ha_pasado": "La depuesta primera ministra de Bangladesh, Sheikh Hasina, ha reiterado su intención de regresar al país de forma inminente a pesar de haber sido condenada a muerte por crímenes contra la humanidad. El anuncio ha desatado temores a un estallido de violencia civil entre sus partidarios y las fuerzas del gobierno interino.",
+          "por_que_importa": "Bangladesh atraviesa una delicada transición institucional tras la caída del régimen de Hasina, en un contexto de fragilidad económica que afecta directamente al sector textil global. Una desestabilización prolongada en el segundo mayor exportador de ropa del mundo alteraría los costes de producción para grandes multinacionales de la moda.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "La inestabilidad bélica dispara en 680.000 millones la factura energética de los países importadores",
+          "que_ha_pasado": "Las naciones importadoras netas de energía han abonado un sobrecoste de 680.000 millones de dólares en combustibles durante el último año. El conflicto en el Golfo y los constantes ataques contra infraestructuras petroleras rusas han elevado los precios globales de los hidrocarburos y la prima de riesgo marítima.",
+          "por_que_importa": "Este drenaje de divisas actúa como un impuesto implícito sobre la actividad económica global, reduciendo el margen fiscal de los Estados y desacelerando el crecimiento en regiones como la Unión Europea. Además, complica el proceso de desinflación, lo que obliga a los bancos centrales a mantener una postura monetaria cautelosa.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "El cierre de espacios aéreos en Oriente Medio reconfigura las rutas y eleva costes en la aviación",
+          "que_ha_pasado": "Las restricciones de vuelo y los desvíos obligatorios alrededor del Golfo han obligado a las aerolíneas a añadir millones de millas adicionales a sus trayectos internacionales. La reordenación de los pasillos aéreos ha supuesto un incremento millonario en el gasto de combustible y en los tiempos de vuelo entre Europa y Asia.",
+          "por_que_importa": "El espacio aéreo del Golfo constituye una infraestructura crítica para la conectividad intercontinental. Su fragmentación rompe las economías de escala del sector aéreo, forzando un encarecimiento del transporte de mercancías por vía aérea y repercutiendo negativamente en las cadenas de valor internacionales.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "EE. UU. exige agentes aduaneros acreditados a las filiales importadoras en Delaware y Texas",
+          "que_ha_pasado": "A partir del 5 de enero entra en vigor la exigencia de contar con un agente de aduanas validado para operar comercialmente en Estados Unidos a través de sociedades constituidas en estados con alta privacidad corporativa. La norma busca evitar la elusión de aranceles y la falta de transparencia en la propiedad real de los bienes importados.",
+          "por_que_importa": "La medida incrementa la carga de cumplimiento para las empresas internacionales que utilizaban estructuras societarias ligeras en jurisdicciones estadounidenses favorables. Washington endurece la fiscalización sobre el comercio exterior como parte de su estrategia para combatir el fraude fiscal y eludir el control de sanciones.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/opinion/2026-12-25/ee-uu-quiere-saber-quien-se-sienta-a-su-mesa-y-a-ti-te-urge-prepararte.html"
+            }
+          ]
+        },
+        {
+          "titular": "El sector tecnológico prevé que 2027 sea el año de examen para la rentabilidad corporativa de la IA",
+          "que_ha_pasado": "Tras corregir los excesos de valoración en bolsa de las grandes tecnológicas, el mercado desplaza el foco de atención hacia los retornos operativos reales generados por la inteligencia artificial. La industria afronta el reto de demostrar que los elevados desembolsos en capacidad de cómputo se traducen en ingresos estables.",
+          "por_que_importa": "Las dudas sobre el calendario de monetización de la tecnología pueden frenar la expansión acelerada de los gastos de capital en centros de datos. Para la consultoría de negocio, 2027 marcará el paso de la adopción experimental de la IA a la exigencia de ganancias de productividad mensurables en los balances de las empresas.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-25/2027-el-ano-de-la-verdad-para-las-inversiones-en-ia.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "Filtraciones judiciales revelan que Meta asumió el impacto de su IA en las audiencias de la prensa",
+          "que_ha_pasado": "Documentos no redactados en la demanda por derechos de autor entre Entrepreneur Magazine y Meta muestran discusiones internas donde empleados reconocían que sus modelos de IA desviarían tráfico de los medios creadores de contenido. Los textos citan expresamente el beneficio obtenido por la tecnológica sin compartir ingresos con los editores.",
+          "por_que_importa": "El caso proporciona evidencia directa sobre la estrategia de uso de datos masivos sin remuneración previa, un punto central en las disputas regulatorias sobre propiedad intelectual. Este antecedente judicial reforzará las demandas de los medios de comunicación para exigir cánones obligatorios por el entrenamiento de grandes modelos de lenguaje.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+            }
+          ]
+        },
+        {
+          "titular": "Rabbit relanza su dispositivo R1 con una arquitectura orientada a agentes de inteligencia artificial",
+          "que_ha_pasado": "La empresa Rabbit ha presentado la actualización OS3 para su gadget R1, calificándola de reinvención tras las frías críticas recibidas por su hardware inicial. El nuevo sistema operativo está diseñado para desplegar agentes autónomos capaces de interactuar con aplicaciones en múltiples plataformas.",
+          "por_que_importa": "La evolución del R1 refleja la dificultad de consolidar ecosistemas de hardware independientes del smartphone tradicional. La apuesta por la navegación agéntica muestra la prisa de las empresas de tecnología por liderar la interfaz entre el usuario y las tareas automatizadas antes de que sea absorbida por los grandes sistemas operativos móviles.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "El mensaje navideño del Rey refleja el abismo de consensos entre la oposición y la mayoría parlamentaria",
+          "que_ha_pasado": "El Partido Popular ha cerrado filas en torno al discurso de Nochebuena de Felipe VI, valorando positivamente su apelación institucional. Por contra, partidos del bloque parlamentario que apoya al Gobierno, como ERC, BNG y Frente Amplio, han manifestado su absoluto rechazo al contenido del mensaje real.",
+          "por_que_importa": "La brecha en la valoración de la Corona pone de manifiesto la arraigada polarización del mapa político español. La imposibilidad de construir consensos mínimos sobre el papel de las instituciones de Estado condiciona la gobernabilidad y la estabilidad de las reformas legislativas a largo plazo.",
+          "fuentes": [
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html"
+            }
+          ]
+        },
+        {
+          "titular": "El Supremo condena el envío sin permiso de imágenes íntimas compartidas en charlas privadas",
+          "que_ha_pasado": "El Tribunal Supremo ha ratificado la condena penal impuesta a una mujer por difundir fotos sexuales de un hombre sin su autorización a terceros. La sentencia aclara que, aunque la captura inicial del material fuera consentida en un entorno privado, su posterior transmisión constituye delito.",
+          "por_que_importa": "El fallo fija jurisprudencia inequívoca sobre el alcance del derecho a la intimidad en la era de las aplicaciones de mensajería instantánea. Refuerza la tutela penal frente a la violencia digital y limita la impunidad en la difusión no consentida de contenidos personales.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-12-25/supremo-condena-difusion-fotos-sexuales-whatsapp-1tps_4493896/"
+            }
+          ]
+        },
+        {
+          "titular": "Cortes temporales en la Línea 6 de Metro de Madrid por ensayos para su conducción automatizada",
+          "que_ha_pasado": "La red de Metro de Madrid suspenderá el servicio en la Línea 6 durante diez días en el periodo festivo para realizar pruebas de seguridad en los sistemas. Las interrupciones son necesarias para avanzar en la sustitución de la flota y la automatización integral de la línea circular.",
+          "por_que_importa": "El proyecto representa una importante inversión de modernización para adaptar infraestructuras de transporte clave a estándares de alta frecuencia y eficiencia operativa. La automatización busca absorver la saturación diaria en la arteria con mayor demanda de viajeros de la capital.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/madrid/2026-12-25/1qrt-nuevo-cierre-linea-6-metro-madrid-ano-nuevo-estaciones-autobuses_4493166/"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "Descubren un fortín romano en Granada habitado de forma continuada hasta el periodo andalusí",
+          "que_ha_pasado": "Un equipo de arqueólogos ha localizado un asentamiento fortificado romano en la provincia de Granada habitado de manera ininterrumpida entre los siglos V y X. El enclave dejó de estar poblado cuando el emir Abderramán II ordenó el traslado de los residentes a la alcazaba de Huéscar.",
+          "por_que_importa": "El hallazgo aporta luz sobre los procesos de transición social y territorial durante la Alta Edad Media en la Península Ibérica. Evidencia la persistencia del poblamiento hispanorromano tardío y las dinámicas de reorganización del espacio impuestas por el emirato de Córdoba.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-25/hallado-un-asentamiento-romano-fortificado-en-una-sierra-de-granada.html"
+            }
+          ]
+        },
+        {
+          "titular": "El Museo Picasso de Barcelona rediseña su plan para reordenar la afluencia de público local",
+          "que_ha_pasado": "La nueva dirección del Museo Picasso de Barcelona ha anunciado una estrategia orientada a reconectar con el público residente a través de lecturas directas de la obra de la colección. Las visitas de ciudadanos locales representan actualmente solo el 11% del total de entradas, dominado por el turismo internacional.",
+          "por_que_importa": "El desequilibrio entre visitantes locales y turistas representa un dilema común para las instituciones culturales en grandes destinos globales. La iniciativa busca equilibrar la sostenibilidad financiera derivada del turismo masivo con la función de servicio público y retorno social a la comunidad de origen.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-25/rosario-peiro-hay-que-repensar-a-picasso-con-una-lectura-directa-y-valiente-pero-a-traves-de-su-obra.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Cláusula de salvaguardia",
+    "explicacion": "Una cláusula de salvaguardia es un mecanismo de defensa comercial contemplado en acuerdos bilaterales o multilaterales que permite a un Estado suspender temporalmente concesiones arancelarias o imponer cuotas a la importación de un producto específico. Su aplicación requiere demostrar que se ha producido un incremento masivo e imprevisto de las importaciones que causa o amenaza con causar un perjuicio grave a la industria nacional competidora. A diferencia de las medidas antidumping, no sanciona prácticas desleales, sino que otorga tiempo de adaptación a un sector frente a shocks de mercado externos.",
+    "ejemplo": "La imposición de contingentes de salvaguardia por parte de la Comisión Europea sobre las importaciones de determinados productos de acero para evitar el desvío masivo de flujos comerciales hacia el mercado comunitario tras el aumento de aranceles en otras potencias."
+  },
+  "fecha": "2026-12-25"
+}
