@@ -1,0 +1,235 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "Rusia reanuda los ataques masivos sobre Kiev tras expirar la tregua navideña",
+      "resumen": "El lanzamiento de misiles deja sin agua al este de la capital ucraniana tras el año más sangriento para la población civil desde el inicio del conflicto."
+    },
+    {
+      "titular": "La inestabilidad en el mar Rojo castiga la economía saudí y paraliza sus megaproyectos",
+      "resumen": "Las disrupciones en Ormuz y los ataques hutíes fuerzan al régimen de Riad a recortar y aplazar sus ambiciosos planes de inversión."
+    },
+    {
+      "titular": "La saturación de la red eléctrica amenaza con frenar el despliegue de la IA",
+      "resumen": "Los gigantes tecnológicos sufren severos retrasos y costes desorbitados por la falta de capacidad para conectar nuevos centros de datos."
+    },
+    {
+      "titular": "China intensifica la presión fiscal sobre las grandes fortunas para ingresar 300.000 millones",
+      "resumen": "Pekín aprieta la inspección tributaria a los patrimonios altos para compensar la caída de ingresos inmobiliarios y municipales."
+    },
+    {
+      "titular": "Las incursiones aéreas de misiles y drones rusos elevan la alerta en el flanco este de la OTAN",
+      "resumen": "Finlandia y Rumanía multiplican las misiones de interceptación en sus fronteras ante el incremento del tráfico militar de Moscú."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "Rusia reanuda las ofensivas masivas sobre Ucrania tras expirar el alto el fuego navideño",
+          "que_ha_pasado": "Tras un breve paréntesis de calma coincidiendo con el día de Navidad, las fuerzas rusas lanzaron este viernes un masivo ataque con misiles sobre Kiev que ha dejado sin suministro de agua a todo el sector oriental de la capital. Este episodio se produce tras confirmarse que 2026 se cierra como el año más sangriento para la población civil ucraniana desde el inicio de la invasión en 2022.",
+          "por_que_importa": "Las breves treguas pactadas durante estas fechas no alteran la dinámica de desgaste sistemático sobre las infraestructuras críticas ucranianas. La destrucción sostenida de la red eléctrica e hídrica busca quebrar la resistencia civil en pleno invierno y presionar diplomáticamente a las potencias occidentales de cara a futuras negociaciones de paz.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-25/tregua-de-navidad-en-ucrania-es-la-primera-vez-que-veo-un-arbol-iluminado.html"
+            },
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html"
+            }
+          ]
+        },
+        {
+          "titular": "Las incursiones aéreas rusas ponen en alerta la defensa del flanco este de la OTAN",
+          "que_ha_pasado": "Finlandia ha confirmado que el proyectil interceptado esta semana en su espacio aéreo era un misil ruso, convocando al embajador de Moscú para exigir explicaciones. Paralelamente, las fuerzas armadas rumanas revelaron haber realizado 119 misiones de interceptación en lo que va de año para perseguir y derribar drones rusos en su espacio marítimo y aéreo.",
+          "por_que_importa": "Aunque Helsinki considera que la incursión no fue un acto deliberado, el drástico incremento de misiones en la frontera oriental de la Alianza Atlántica evidencia el riesgo de un error de cálculo táctico. La saturación del espacio aéreo fronterizo fuerza a la OTAN a mantener patrullas permanentes y elevar la disposición de sus sistemas de defensa antiaérea.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html"
+            }
+          ]
+        },
+        {
+          "titular": "La crisis de seguridad en el mar Rojo castiga la economía de Arabia Saudí",
+          "que_ha_pasado": "El impacto prolongado de las operaciones hutíes y las disrupciones en los estrechos de Ormuz y Bab el-Mandeb han provocado un severo frenazo económico en Arabia Saudí. El deterioro de las cuentas públicas ha obligado al régimen de Riad a cancelar, recortar o aplazar de forma notable varias de sus inversiones multimillonarias y megaproyectos emblemáticos.",
+          "por_que_importa": "La inestabilidad en las rutas marítimas clave no solo afecta al comercio internacional, sino que desbarata la agenda 'Vision 2030' impulsada por el príncipe heredero Mohamed bin Salmán para diversificar su economía. El coste financiero de proteger y subsidiar la actividad económica regional pone a prueba la resiliencia fiscal del reino wahabí.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html"
+            }
+          ]
+        },
+        {
+          "titular": "Pakistán prohíbe la emisión de Al Jazeera tras su cobertura de ataques militantes",
+          "que_ha_pasado": "Las autoridades paquistaníes han revocado la licencia de emisión de la cadena catarí Al Jazeera por la cobertura realizada sobre un reciente atentado terrorista en el país. El medio de comunicación ha calificado la medida como un grave atropello contra la libertad de prensa.",
+          "por_que_importa": "La decisión refleja el nervosismo del gobierno de Islamabad ante el deterioro de la seguridad interna y la creciente actividad de grupos insurgentes en la región. El cierre del canal añade tensión diplomática a las relaciones de Pakistán con los países del Golfo y acentúa el sesgo restrictivo hacia los medios internacionales.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "El cuello de botella energético amenaza con frenar las inversiones en infraestructura de IA",
+          "que_ha_pasado": "Gigantes tecnológicos como Microsoft, Amazon, Alphabet, Oracle y Meta se enfrentan a crecientes demoras y costes desorbitados para conectar sus nuevos centros de datos a las redes eléctricas. La incapacidad de la infraestructura energética para absorber el consumo masivo de la inteligencia artificial está retrasando proyectos clave.",
+          "por_que_importa": "La transición tecnológica no solo depende del desarrollo de algoritmos o semiconductores avanzados, sino de la capacidad física del sistema eléctrico. Este cuello de botella pone de relieve la falta de planificación en infraestructuras básicas y amenaza con convertir el suministro de energía en el verdadero límite del crecimiento tecnológico.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/opinion/2026-12-26/la-falta-de-electricidad-amenaza-con-desenchufar-la-fiebre-de-la-ia.html"
+            }
+          ]
+        },
+        {
+          "titular": "China endurece la inspección fiscal a las grandes fortunas para fortalecer los ingresos del Estado",
+          "que_ha_pasado": "Pekín ha intensificado en 2026 la supervisión y exigencia de cumplimiento tributario sobre las rentas más altas y patrimonios elevados con el objetivo de alcanzar una recaudación récord de 300.000 millones de dólares. La campaña busca compensar el debilitamiento de los ingresos derivados del sector inmobiliario y de las arcas municipales.",
+          "por_que_importa": "El movimiento combina la urgencia de consolidación fiscal del gobierno central con la narrativa política de 'prosperidad compartida' de Xi Jinping. El estrechamiento del control sobre las élites económicas reduce los incentivos para la acumulación privada de capital en China e impulsa la salida discreta de patrimonios hacia otras jurisdicciones.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "El rearme europeo impulsa los resultados y contratos del grupo armamentístico Saab",
+          "que_ha_pasado": "La compañía sueca de defensa Saab se consolida como una de las grandes beneficiadas del aumento del gasto militar en los países miembro de la OTAN. El éxito comercial del caza Gripen y de su material táctico sitúa a Suecia en una posición de referencia mientras la industria europea de defensa intenta escalar su capacidad productiva.",
+          "por_que_importa": "Tras décadas de infrainversión, el conflicto en Ucrania y los compromisos de gasto de la OTAN han transformado la industria armamentística en un sector tractor de la economía europea. No obstante, la fragmentación del mercado de defensa en el continente sigue dificultando el desarrollo de proyectos integrados a gran escala.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "La filantropía mediante fondos canalizados cuadruplica las donaciones de los ultrarricos",
+          "que_ha_pasado": "Los clientes de mayor patrimonio de firmas financieras como Goldman Sachs han multiplicado por cuatro sus aportaciones a través de fondos filantrópicos estructurados (DAF), registrando una aportación media superior a los 70.000 euros. Las donaciones se benefician de ventajas fiscales atractivas en pleno proceso de planificación patrimonial.",
+          "por_que_importa": "El fuerte crecimiento de estos vehículos reaviva el debate sobre la frontera entre el compromiso social genuino y la optimización tributaria de las grandes fortunas. Estos instrumentos permiten diferir deducciones impositivas inmediatas sin la obligación legal de distribuir los fondos de forma urgente a causas finales.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/fortunas/2026-12-26/caridad-o-negocio-los-ricos-cuadruplican-sus-donaciones-mediante-fondos-de-filantropia.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "Crece la ola de dimisiones éticas entre los investigadores de inteligencia artificial",
+          "que_ha_pasado": "El fenómeno denominado 'pace-quitting' se ha consolidado a lo largo de 2026, con numerosos científicos abandonando los principales laboratorios de inteligencia artificial al considerar que el acelerado ritmo de desarrollo comercial sacrifica la evaluación de riesgos y la seguridad.",
+          "por_que_importa": "La fuga de talento clave hacia el ámbito regulatorio o académico pone de manifiesto la brecha entre la ambición corporativa por liderar el mercado y las advertencias éticas de los propios desarrolladores. Este movimiento alimenta las presiones legislativas para endurecer la supervisión sobre la superinteligencia en 2027.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+            }
+          ]
+        },
+        {
+          "titular": "Europa bate su récord al generar 57 nuevos unicornios tecnológicos en 2026",
+          "que_ha_pasado": "El ecosistema emprendedor europeo ha superado las expectativas al registrar 57 nuevas empresas emergentes valoradas en más de 1.000 millones de dólares a lo largo del año, alcanzando una tasa media de más de un nuevo unicornio por semana.",
+          "por_que_importa": "El dato refleja la maduración del tejido tecnológico continental y su capacidad para atraer capital privado pese a un entorno macroeconómico exigente. Sin embargo, la falta de mercados de capitales plenamente integrados en la UE sigue dificultando que estas compañías alcancen la escala global de sus rivales estadounidenses o chinas.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+            }
+          ]
+        },
+        {
+          "titular": "La severa crisis financiera de Volkswagen evidencia el vuelco del sector automovilístico frente a China",
+          "que_ha_pasado": "El grupo germano Volkswagen ha cerrado el ejercicio sumido en una profunda crisis tras encajar pérdidas trimestrales de 6.500 millones de dólares y afrontar serias dudas sobre su competitividad estructural de cara a su 90º aniversario.",
+          "por_que_importa": "Volkswagen actúa como el indicador adelantado del deterioro del modelo industrial tradicional europeo ante la agresiva expansión del vehículo eléctrico chino. La pérdida acelerada de cuota de mercado en Asia y los elevados costes operativos en Europa ponen en peligro el liderazgo histórico de la automoción continental.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "El Consell valenciano prorroga los presupuestos de 2026 para evitar negociar con Vox",
+          "que_ha_pasado": "El gobierno autonómico de la Comunidad Valenciana ha decidido agotar su mandato prorrogando las cuentas públicas de 2026 para el ejercicio 2027 sin abrir una negociación parlamentaria con Vox. Para evitar el bloqueo administrativo, la Generalitat ha aprobado decretos que garantizan las subvenciones plurianuales a empresas.",
+          "por_que_importa": "La prórroga presupuestaria pone de manifiesto la extrema dificultad para armar mayorías estables en las comunidades autónomas tras las rupturas de los pactos de gobierno. El uso extensivo del decreto ley evidencia el recurso a vías extraordinarias para mantener la gobernabilidad en un marco de alta fragmentación política.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-26/llorca-negociacion-vox-elecciones-presupuestos-2027_4493431/"
+            }
+          ]
+        },
+        {
+          "titular": "La Audiencia Nacional avala las cartas de perdón de presos de ETA para conceder beneficios penitenciarios",
+          "que_ha_pasado": "Un tribunal de la Audiencia Nacional ha confirmado la libertad condicional de la reclusa Ana Belén Egues al estimar sus escritos de arrepentimiento como prueba válida de reinserción, descartando que se tratara de un mero ardid procesal para obtener ventajas penitenciarias.",
+          "por_que_importa": "La resolución judicial consolida el criterio jurisprudencial respecto al valor de los desmarques por escrito de la violencia en el marco del itinerario de reinserción de los reos. La decisión refuerza el debate jurídico y político sobre la evaluación objetiva del arrepentimiento en condenas por delitos de terrorismo.",
+          "fuentes": [
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/espana/2026-12-26/la-audiencia-nacional-avala-las-cartas-de-perdon-de-los-presos-de-eta-como-prueba-de-reinsercion.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "La literatura surcoreana se afianza en Occidente explorando los límites del colapso humano",
+          "que_ha_pasado": "Las traducciones al español de autores como Cheon Myeong-kwan y Choi Jin-young están cosechando una notable acogida crítica con novelas que abordan la empatía, el trauma y la violencia en escenarios distópicos y deshumanizados.",
+          "por_que_importa": "El auge global de las letras surcoreanas complementa el éxito de su industria audiovisual y musical, proyectando una mirada existencialista sobre las contradicciones del desarrollo económico acelerado y las presiones sociales en Asia Oriental.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-26/amar-y-sobrevivir-en-el-colapso-la-literatura-surcoreana-ante-las-situaciones-limite.html"
+            }
+          ]
+        },
+        {
+          "titular": "Elmer Mendoza indaga en las alianzas entre política y crimen en su nueva novela",
+          "que_ha_pasado": "El célebre autor mexicano ha publicado 'La sirena y el jubilado', una obra donde retrata las complejas dinámicas entre el crimen organizado y las estructuras de poder político en México a través del género negro.",
+          "por_que_importa": "Mendoza se consolida como el principal cronista literario del fenómeno de la narcopolítica, utilizando la novela policial como una herramienta narrativa de análisis sociológico para abordar realidades complejas sin caer en el reduccionismo periodístico.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/babelia/2026-12-26/elmer-mendoza-escritor-yo-siempre-evito-que-la-realidad-me-condicione.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Impuesto sobre beneficios extraordinarios (Windfall Tax)",
+    "explicacion": "Es un tributo excepcional aplicado a empresas o sectores económicos que registran ganancias desproporcionadas a causa de factores externos e imprevistos, como crisis geopolíticas, perturbaciones en las cadenas de suministro o subidas bruscas en los precios de las materias primas. Su objetivo principal es redistribuir parte de las rentas caídas del cielo ('windfall profits') hacia las arcas públicas para financiar medidas de contención social o consolidación presupuestaria, argumentando que dichos beneficios no provienen de avances en la eficiencia o la inversión de la firma, sino de una distorsión coyuntural del mercado.",
+    "ejemplo": "La tasa sobre los beneficios extraordinarios aprobada en Europa para gravar los márgenes desbocados de las grandes energéticas y entidades bancarias tras el repunte de los precios del gas y las rápidas subidas de tipos de interés."
+  },
+  "fecha": "2026-12-26"
+}
