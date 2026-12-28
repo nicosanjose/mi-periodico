@@ -1,0 +1,252 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "Estados Unidos lanza un ataque de precisión en Cuba contra su programa de drones y misiles",
+      "resumen": "La intervención militar estadounidense eleva al máximo la tensión en la región, mientras Washington amenaza con responder con mayor dureza si La Habana replica."
+    },
+    {
+      "titular": "La candidatura estudiantil logra una victoria aplastante en las presidenciales de Serbia",
+      "resumen": "Radomir Saičić obtiene cerca del 84% de los votos impulsado por el movimiento social que forzó la salida del régimen de Vučić."
+    },
+    {
+      "titular": "China frena el gasto masivo en infraestructuras y fía su PIB al motor exportador",
+      "resumen": "El cambio de estrategia de Pekín busca contener el endeudamiento local, aunque incrementa la dependencia económica de las ventas al exterior."
+    },
+    {
+      "titular": "Felipe VI inicia la ronda de consultas de investidura sin pacto de gobierno articulado",
+      "resumen": "La falta de acuerdos concluyentes entre las fuerzas parlamentarias traslada la incertidumbre política a la apertura del nuevo ciclo del año."
+    },
+    {
+      "titular": "Una cadena de ciberataques de fin de año compromete a la firma Mistral AI y a Vodafone",
+      "resumen": "La filtración no autorizada de datos en ambas compañías subraya la vulnerabilidad recurrente en las infraestructuras digitales de gran calibre."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "EE. UU. ejecuta un ataque aéreo de precisión en Cuba y avisa de nuevas acciones",
+          "que_ha_pasado": "Las fuerzas armadas estadounidenses han bombardeado objetivos estratégicos en territorio cubano con el argumento de desmantelar su capacidad operativa en drones y misiles. La Casa Blanca ha calificado la operación militar de éxito rotundo y ha advertido sobre represalias más severas en caso de respuesta defensiva por parte de La Habana.",
+          "por_que_importa": "El movimiento representa la mayor escalada directa entre Washington y La Habana en décadas, alterando radicalmente el tablero de seguridad en el Caribe. Además de tensar las alianzas geopolíticas regionales, la acción abre un foco de inestabilidad diplomática que puede entorpecer los esfuerzos de canalizar la crisis migratoria y energética del archipiélago.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html"
+            },
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1"
+            },
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html"
+            },
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html"
+            },
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/internacional/2026/12/28/6b320dcee9cf4ae5278b457a.html"
+            }
+          ]
+        },
+        {
+          "titular": "El movimiento universitario serbio arrolla en las urnas y confirma el cambio de régimen",
+          "que_ha_pasado": "El profesor Radomir Saičić, candidato impulsado por la plataforma estudiantil de protesta, se ha adjudicado la presidencia de Serbia con más del 83% de los sufragios. El recuento preliminar consolida la derrota absoluta de los sectores afines al expresidente Aleksandar Vučić tras meses de movilización social continua.",
+          "por_que_importa": "Este vuelco electoral reconfigura las dinámicas políticas de los Balcanes Occidentales, retirando a una figura clave del equilibrismo entre Bruselas y Moscú. El ascenso de las candidaturas cívicas independientes pondrá a prueba la capacidad institucional del país para acelerar las reformas exigidas por la Unión Europea y contener la injerencia rusa en la región.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html"
+            },
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "Ucrania golpea posiciones en Rusia con armamento autóctono mientras el Kremlin endurece la censura",
+          "que_ha_pasado": "Las fuerzas armadas ucranianas han completado con éxito varias ofensivas en profundidad sobre suelo ruso utilizando exclusivamente misiles balísticos y de crucero desarrollados por su propia industria de defensa. En respuesta a la vulnerabilidad de sus infraestructuras, Vladímir Putin ha promulgado penas de prisión para los medios que publiquen datos sobre los daños ocasionados por los bombardeos.",
+          "por_que_importa": "El desarrollo de vector de ataque propios otorga a Kiev mayor autonomía operativa frente a las restricciones de uso impuestas por los socios occidentales sobre su armamento. A su vez, las drásticas leyes de silencio aprobadas por Moscú reflejan la urgencia del régimen por controlar el relato interno ante el desgaste de la guerra en la economía y la opinión pública rusa.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-28/la-guerra-golpea-la-industria-petrolera-rusa-y-desata-los-nervios-en-el-kremlin.html"
+            },
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "Singapur imputa a una firma tecnológica por el desvío ilícito de microchips hacia China",
+          "que_ha_pasado": "Las autoridades judiciales de Singapur han presentado cargos penales contra la empresa Megaspeed por la transferencia no autorizada de semiconductores avanzados desarrollados por Nvidia. Se trata de la primera acción de esta naturaleza formalizada contra una corporación acusada de saltarse las restricciones internacionales de exportación.",
+          "por_que_importa": "La causa penal pone de manifiesto la creciente efectividad de los mecanismos de supervisión sobre los intermediarios en terceros países para evitar el contrabando tecnológico hacia China. El caso subraya la presión a la que están sometidas las firmas de informática en la nube y los centros de distribución en Asia para verificar la traza final del hardware sensible.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "La tensión geopolítica contiene la renta variable e impulsa el protagonismo petrolero de América",
+          "que_ha_pasado": "Los mercados bursátiles internacionales han reaccionado con prudencia y contención ante la incertidumbre derivada del ataque estadounidense a Cuba y los incidentes tecnológicos globales. Paralelamente, el mercado energético confirma el desplazamiento del eje de producción de crudo hacia el continente americano debido a la inestabilidad acumulada en Oriente Próximo.",
+          "por_que_importa": "El reposicionamiento del mapa petrolero internacional consolida a las economías americanas como suministradores de refugio frente a la disrupción de las rutas de tránsito del Golfo. No obstante, la acumulación de primas de riesgo por fricciones geopolíticas amenaza con ralentizar el ritmo de flexibilización de los costes de financiación para las empresas europeas.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-bolsa-y-el-ibex-35.html"
+            }
+          ]
+        },
+        {
+          "titular": "Pekín desacelera la inversión en obras públicas para evitar el sobreendeudamiento",
+          "que_ha_pasado": "El Gobierno de China ha reducido notablemente el ritmo de gasto en grandes proyectos de infraestructura pública respecto a ejercicios anteriores. La decisión responde a la necesidad de estabilizar las finanzas provinciales y redirigir los esfuerzos al fortalecimiento de las ventas comerciales externas como principal soporte del PIB.",
+          "por_que_importa": "Fiar el crecimiento casi en exclusiva a la demanda externa agrava los desequilibrios comerciales de China con sus socios internacionales y aumenta la probabilidad de que surjan nuevas medidas de contención arancelaria. Además, el menor empuje de la construcción interna resta tracción al mercado de materias primas industriales a nivel mundial.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Trump advierte del impacto comercial y militar si se endurecen los controles de chips",
+          "que_ha_pasado": "Donald Trump ha instado a la bancada republicana a rechazar la propuesta legislativa que busca blindar aún más las exportaciones de semiconductores a China, aduciendo que la medida dañaría irremisiblemente las relaciones bilaterales y elevaría el riesgo geopolítico en Asia. Pese a las objeciones formuladas, el texto legal seguirá su curso normativo.",
+          "por_que_importa": "La controversia deja al descubierto la fractura dentro del ámbito político estadounidense sobre el alcance y rigor que debe imponerse al bloqueo tecnológico frente a Pekín. El debate genera tensión añadida entre las grandes firmas de microchips, divididas entre la salvaguarda de sus volúmenes de negocio internacionales y el estricto cumplimiento del marco de seguridad nacional.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "Mistral AI y Vodafone sufren filtraciones de datos en la recta final del año",
+          "que_ha_pasado": "La tecnológica francesa Mistral AI ha hecho público un acceso no autorizado a los datos de clientes registrado en su entorno Vibe a inicios de noviembre. El incidente se suma a la intrusión confirmada por Vodafone en Reino Unido, que obligó a desconectar de urgencia sistemas comprometidos para aislar la información de miles de usuarios.",
+          "por_que_importa": "La coincidencia de estos brechas evidencia el aumento de los riesgos operativos en la cadena de suministro de software y servicios de telecomunicaciones. Para el sector corporativo, la brecha en un desarrollador clave de inteligencia artificial pone de relieve el desafío crítico de auditar la seguridad interna ante el despliegue apresurado de modelos de lenguaje.",
+          "fuentes": [
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/seguridad/intruso-entro-mistral-ai-noviembre-empresa-aviso-nochebuena-que-se-sabe-que-no-ataque-a-vibe"
+            }
+          ]
+        },
+        {
+          "titular": "Google limita las capacidades de Gemini para proteger los estándares de criptografía",
+          "que_ha_pasado": "La firma Google ha implantado salvaguardas avanzadas en su arquitectura de inteligencia artificial Gemini con el propósito de restringir aquellas funciones que puedan debilitar o romper algoritmos criptográficos. La medida impone cortafuegos deliberados para evitar abusos defensivos o la automatización de ciberataques.",
+          "por_que_importa": "El movimiento plantea un dilema recurrente para la industria sobre cómo equilibrar la potencia de procesamiento de los modelos con la ciberseguridad global. Establecer limitaciones técnicas preventivas evita que los avances en inteligencia artificial aceleren la obsolescencia de los estándares de cifrado vigentes en el sector financiero y corporativo.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "El Rey arranca las consultas políticas ante la falta de un candidato con apoyos amarrados",
+          "que_ha_pasado": "Felipe VI ha iniciado la ronda de contactos con los representantes de las formaciones parlamentarias de cara a la designación del candidato al pleno de investidura. El proceso se inicia en medio de las discrepancias manifiestas entre el Partido Popular y Vox para cerrar un programa articulado de mayoría.",
+          "por_que_importa": "El estancamiento en las negociaciones prolonga la interinidad del Ejecutivo y aplaza la tramitación de los Presupuestos Generales del Estado en un momento económico delicado. El resultado del trámite determinará si el calendario institucional deriva en un debate viable a comienzos de año o aboca a la repetición de los contactos.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/espana/2026-12-28/el-rey-comienza-la-ronda-de-consultas-sin-acuerdo-cerrado-entre-pp-y-vox.html"
+            }
+          ]
+        },
+        {
+          "titular": "La reforma laboral cumple cinco años con menor tasa de temporalidad pero paro estructural elevado",
+          "que_ha_pasado": "Diversos análisis coinciden en señalar el vuelco registrado en el mercado de trabajo tras un lustro de vigencia de la reforma laboral, destacando el incremento continuo de la ocupación y la reducción sustancial de los contratos eventuales. Sin embargo, los informes advierten de que las tasas de desempleo estructural y la rotación de los puestos fijos discontinuos siguen siendo asignaturas pendientes.",
+          "por_que_importa": "El balance evidencia avances en la estabilidad teórica del empleo, pero subraya los desajustes crónicos de productividad e inserción que padece la economía española. Para el análisis macroeconómico, los datos obligan a revisar la eficiencia de las políticas activas en un contexto de cambio de ciclo y transformación digital.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/economia/2026-12-28/examen-a-cinco-anos-de-reforma-laboral-mas-empleo-menos-temporalidad-y-todavia-mucho-paro.html"
+            }
+          ]
+        },
+        {
+          "titular": "Hallan los restos de una residencia cortesana nazarí en el conjunto de la Alhambra",
+          "que_ha_pasado": "Una excavación arqueológica en el recinto de la Alhambra de Granada ha puesto al descubierto una vivienda noble del periodo nazarí de 41 metros de extensión. El hallazgo incluye estructuras de jardín de crucero, fragmentos de solería original y aposentos que habrían pertenecido a la dinastía real o a altos dignatarios del sultanato.",
+          "por_que_importa": "El descubrimiento amplía el mapa patrimonial sobre la evolución de la arquitectura cortesana en el Reino de Granada durante el siglo XIV. Asimismo, aporta datos inéditos a la historiografía sobre el aprovechamiento del espacio residencial y la ordenación botánica dentro del recinto amurallado.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-12-28/descubrimiento-palacio-nazari-alhambra-cerro-sol-1tna-1tps_4494675/"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "Raúl Tola indaga en la crisis institucional del fujimorismo en su última novela",
+          "que_ha_pasado": "El periodista y escritor peruano Raúl Tola ha presentado la obra 'El peso del aire', un volumen donde reconstruye el periodo de deterioro democrático e institucional vivido bajo el mandato de Alberto Fujimori. La narración utiliza la ficción documental para examinar las dinámicas de corrupción del poder de la época.",
+          "por_que_importa": "La obra ofrece una lectura oportuna para entender las raíces del prolongado desencanto cívico y la fragmentación partidista que arrastra el sistema político peruano en la actualidad. A través del análisis de la memoria reciente, el texto aborda los mecanismos institucionales que facilitan la deriva autocrática.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-24/raul-tola-autor-de-el-peso-del-aire-peru-nacio-jodido.html"
+            }
+          ]
+        },
+        {
+          "titular": "Quentin Tarantino canaliza su visión crítica de la cultura popular en su producción literaria",
+          "que_ha_pasado": "El director cinematográfico Quentin Tarantino ha ampliado el universo narrativo de sus personajes a través del relato escrito, proyectando la voz de su alter ego Cliff Booth para cuestionar los iconos de la música rock comercial y la industria del entretenimiento clásico.",
+          "por_que_importa": "El uso del formato impreso permite al cineasta desmontar los mitos estéticos del siglo XX sin las ataduras presupuestarias de la pantalla grande. El ejercicio reafirma su influencia en la revisión de los códigos de la cultura de masas contemporánea.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-28/las-llamas-de-quentin-tarantino.html"
+            },
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/cultura/2026-12-28/las-llamas-de-quentin-tarantino.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Sanciones quirúrgicas (Smart Sanctions)",
+    "explicacion": "Se trata de medidas coercitivas internacionales diseñadas para castigar a individuos, empresas u organismos estatales específicos mediante el bloqueo de activos financieros o restricciones de viaje, en lugar de imponer embargos económicos generales contra todo un país. El objetivo primordial de este instrumento geopolítico consiste en estrechar el margen de actuación de las élites dirigentes o responsables de infracciones de derecho internacional, minimizando al mismo tiempo los daños colaterales y la privación de suministros básicos sobre la población civil inocente.",
+    "ejemplo": "La imputación penal y el bloqueo financiero impuestos por las autoridades de Singapur a la firma Megaspeed por la transferencia irregular de microchips procesadores hacia China."
+  },
+  "fecha": "2026-12-28"
+}
