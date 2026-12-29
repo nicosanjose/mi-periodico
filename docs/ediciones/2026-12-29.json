@@ -1,0 +1,274 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "Bombardeo de EE. UU. en Cuba desencadena tensión militar en el Caribe y rechazo en el Congreso",
+      "resumen": "Washington ataca una base naval en La Habana alegando amenazas a su seguridad, mientras la nueva mayoría demócrata en el Capitolio prepara medidas para recortar la capacidad bélica del presidente."
+    },
+    {
+      "titular": "La vivienda en España se encarece un 14,5% en 2026 ante la falta estructural de oferta",
+      "resumen": "El precio medio de los inmuebles mantiene una fuerte racha alcista según la tasadora Tinsa, lo que anticipa un acceso al mercado residencial aún más tenso para el próximo año."
+    },
+    {
+      "titular": "Las multinacionales aceleran la integración vertical para asegurar sus cadenas de suministro",
+      "resumen": "Grandes grupos como Boeing, BYD o Inter IKEA retoman la compra de sus suministradores estratégicos para reducir vulnerabilidades operativas frente a las perturbaciones geopolíticas."
+    },
+    {
+      "titular": "Singapur imputa penalmente a la firma Megaspeed por la transferencia ilegal de microchips de Nvidia",
+      "resumen": "El procesamiento judicial de servidores valorados en 162 millones de dólares ilustra los vacíos y la dificultad de aplicar controles de exportación a tecnologías avanzadas de inteligencia artificial."
+    },
+    {
+      "titular": "El auge de los centros de datos pone a prueba el modelo y el coste energético en España",
+      "resumen": "La intensa llegada de inversiones para infraestructuras digitales fuerza al Ejecutivo a buscar un equilibrio entre atraer capacidad tecnológica y evitar incrementos en la factura eléctrica."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "Estados Unidos bombardea instalaciones militares en Cuba y eleva la tensión en el Caribe",
+          "que_ha_pasado": "Fuerzas militares de Estados Unidos han llevado a cabo un ataque aéreo contra una instalación naval en La Habana, justificando la acción en la presunta presencia de armas de ataque y drones que amenazaban la seguridad estadounidense. El Gobierno cubano niega poseer dicha capacidad técnica y promete defender su soberanía, mientras Washington ofrece abrir una breve ventana de negociación.",
+          "por_que_importa": "El episodio marca un notable endurecimiento de la doctrina militar estadounidense bajo la administración Trump, sumando una nueva intervención unilateral sin aval parlamentario. La acción desestabiliza la frágil diplomacia en el Caribe e incrementa la presión sobre un régimen cubano asfixiado económicamente y dependiente de las importaciones energéticas.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/us/2026-12-29/del-no-iniciare-guerras-a-bombardear-paises-en-tres-continentes-el-giro-militar-de-trump.html"
+            },
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1"
+            },
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/internacional/2026/12/28/6b328a96e9cf4aae428b45ac.html"
+            }
+          ]
+        },
+        {
+          "titular": "El nuevo Congreso de EE. UU. planea limitar las intervenciones militares unilaterales de Trump",
+          "que_ha_pasado": "La mayoría demócrata que tomará posesión del Congreso estadounidense el próximo 3 de enero ha anunciado el impulso de iniciativas legislativas sobre poderes de guerra. La medida busca recortar la financiación militar al Ejecutivo y condicionar futuros bombardeos no autorizados en países como Cuba o Irán.",
+          "por_que_importa": "Anticipa el primer gran choque institucional y parlamentario de la legislatura entre el Capitolio y la Casa Blanca. Demuestra además cómo la oposición busca emplear el control presupuestario para contener el uso de la fuerza ejecutiva en el plano internacional.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/us/2026-12-29/el-nuevo-congreso-se-prepara-para-pararle-los-pies-a-trump-en-cuba-e-iran.html"
+            },
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Naciones Unidas alerta del riesgo de contagio regional por el conflicto transfronterizo en Sudán",
+          "que_ha_pasado": "La jefatura humanitaria de la ONU ha expresado su alarma por el rápido deterioro de la seguridad en la frontera entre Sudán y Etiopía, donde intensos combates están provocando elevadas bajas civiles y el desplazamiento de miles de personas.",
+          "por_que_importa": "El recrudecimiento de la violencia amenaza con desbordar las fronteras e involucrar a países vecinos en un choque regional de mayor escala. La crisis agrava el colapso humanitario en el Cuerno de África y desestabiliza rutas estratégicas adyacentes.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "Canadá recurre a la industria cultural para proyectar su influencia diplomática global",
+          "que_ha_pasado": "Las autoridades canadienses están estructurando una estrategia de proyección exterior apoyada en los recientes éxitos de sus producciones audiovisuales y editoriales durante 2026.",
+          "por_que_importa": "Evidencia el valor estratégico de las narrativas culturales en la diplomacia contemporánea para afianzar soberanía e influir en la opinión pública internacional sin recurrir exclusivamente al poder económico o militar.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "La vivienda en España cierra 2026 con un encarecimiento medio del 14,5%",
+          "que_ha_pasado": "De acuerdo con el informe anual de la tasadora Tinsa, los precios residenciales en España registraron una subida media del 14,5% a lo largo de 2026. El diagnóstico señala la persistente falta de nueva oferta construida como el principal factor detrás de las tensiones de precio.",
+          "por_que_importa": "El encarecimiento constante dificulta el acceso al crédito para los compradores más jóvenes y mella la renta disponible de las familias. La rigidez de la oferta residencial amenaza con prolongar esta tendencia alcista durante 2027.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html"
+            },
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html"
+            }
+          ]
+        },
+        {
+          "titular": "Las grandes corporaciones retoman la integración vertical para proteger sus operaciones",
+          "que_ha_pasado": "Multinacionales de sectores diversos como Boeing, BYD o Inter IKEA están adquiriendo participaciones directas o tomando el control de sus propios proveedores de componentes y materias primas.",
+          "por_que_importa": "Representa un giro respecto al paradigma del comercio global enfocado en la subcontratación y la eficiencia de costes de las últimas décadas. Ante la volatilidad geopolítica y las frecuentes interrupciones logísticas, los gigantes corporativos prefieren sacrificar cierto margen con tal de asegurar la continuidad de su suministro.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/opinion/2026-12-29/las-fusiones-verticales-vuelven-pero-convencen-poco.html"
+            }
+          ]
+        },
+        {
+          "titular": "El índice chino CSI 300 despide 2026 con su mayor caída anual desde la pandemia",
+          "que_ha_pasado": "Los mercados bursátiles de China continental sufrieron una fuerte oleada de ventas concentrada en el sector tecnológico, llevando al indicador CSI 300 a registrar su peor ejercicio anual en años.",
+          "por_que_importa": "Muestra las dificultades de la renta variable china para atraer capital extranjero en un contexto de escasa confianza consumidora interna y constantes barreras comerciales y de inversión aplicadas por Occidente.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "La volatilidad frena las salidas a bolsa en el mercado europeo durante 2026",
+          "que_ha_pasado": "Las ofertas públicas iniciales en Europa descendieron a lo largo del año debido a que numerosos candidatos pospusieron su debut cotizado ante la inestabilidad geopolítica y los sobresaltos en los sectores del software y la defensa.",
+          "por_que_importa": "La parálisis en el mercado de salidas a bolsa condiciona la liquidez de los fondos de capital privado y limita la capacidad de las grandes empresas continentales para captar capital fresco destinado a inversiones de expansión.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1"
+            },
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/la-bolsa-y-el-ibex-35.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "Estados Unidos retira sanciones al fabricante de memoria CXMT en medio de tensiones con la ley de chips",
+          "que_ha_pasado": "El Departamento de Defensa de EE. UU. ha decidido retirar al mayor fabricante chino de memoria DRAM, CXMT, de su lista de empresas vetadas. Simultáneamente, el presidente Trump ha evitado firmar una norma que restringe la exportación de chips de IA a China, dejando que entre en vigor de forma automática.",
+          "por_que_importa": "Refleja las fricciones internas dentro del Ejecutivo estadounidense entre la presión de los grupos de presión tecnológicos para mantener mercados de venta y la línea dura de seguridad nacional centrada en cercar el avance tecnológico chino.",
+          "fuentes": [
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/componentes/eeuu-saca-al-mayor-fabricante-chino-ram-su-lista-empresas-vetadas-no-esperamos-alivio-precios"
+            },
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+            }
+          ]
+        },
+        {
+          "titular": "Un ciberataque fuerza la desconexión prolongada de los portales de Springer Nature",
+          "que_ha_pasado": "Las plataformas web de la gran editorial científica Springer Nature han permanecido inaccesibles durante varios días tras ser objeto de una intrusión informática no autorizada detectada en vísperas navideñas.",
+          "por_que_importa": "Ilustra la creciente vulnerabilidad de los proveedores de infraestructura de conocimiento e investigación crítica, a la vez que resalta el incremento del gasto corporativo destinado a mitigar riesgos cibernéticos.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+            },
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+            }
+          ]
+        },
+        {
+          "titular": "Singapur imputa penalmente a una empresa implicada en el desvío ilícito de procesadores Nvidia",
+          "que_ha_pasado": "La justicia de Singapur ha presentado cargos contra la firma Megaspeed por la transferencia no autorizada de servidores equipados con aceleradores Nvidia por un valor cercano a los 162 millones de dólares.",
+          "por_que_importa": "Demuestra la efectividad variable de las restricciones a la exportación dictadas por Washington y los vacíos legales utilizados por redes intermediarias para suministrar componentes de IA avanzada a mercados bajo embargo.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "La Unión Europea manifiesta preocupación por la acción militar en Cuba pero evita una condena expresa",
+          "que_ha_pasado": "El Servicio de Acción Exterior de la Unión Europea ha comunicado su inquietud tras los bombardeos de EE. UU. contra la base militar en La Habana, aunque ha rehusado calificar jurídicamente el ataque como una violación del derecho internacional.",
+          "por_que_importa": "Evidencia la cautela diplomática de los países comunitarios a la hora de chocar frontalmente con la política exterior de la Casa Blanca, a pesar del impacto que estas acciones unilaterales generan en la estabilidad de Latinoamérica.",
+          "fuentes": [
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html"
+            }
+          ]
+        },
+        {
+          "titular": "La expansión de los centros de datos reabre el debate sobre la planificación eléctrica en España",
+          "que_ha_pasado": "La proliferación de grandes centros de cálculo vinculados al desarrollo de la inteligencia artificial en suelo español está obligando al Ejecutivo a analizar el impacto del consumo intensivo sobre la red energética.",
+          "por_que_importa": "Plantea un dilema clave para la política económica nacional: garantizar la llegada de inversión tecnológica sin comprometer los objetivos de descarbonización ni elevar la factura eléctrica para los consumidores industriales y residenciales.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/opinion/2026-12-29/el-reves-mas-inquietante-del-bum-de-la-inteligencia-artificial.html"
+            }
+          ]
+        },
+        {
+          "titular": "Una falla de señalización causa demoras en los trenes de alta velocidad entre Madrid y Andalucía",
+          "que_ha_pasado": "Una avería técnica localizada en Malagón (Ciudad Real) obligó a Adif a ralentizar el tráfico de trenes de alta velocidad en la línea que conecta la capital con el sur peninsular.",
+          "por_que_importa": "Afecta a miles de viajeros en una de las fechas de mayor desplazamiento del periodo navideño y vuelve a poner el foco sobre la gestión del mantenimiento operativo del sistema ferroviario español.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-12-29/incidencia-senalizacion-malagon-trenes-alta-velocidad_4495341/"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "La industria del videojuego debate su neutralidad política tras protestas en sus grandes galas",
+          "que_ha_pasado": "Las intervenciones y discursos de tinte político surgidos en entregas de premios clave del sector han abierto un intenso debate interno entre desarrolladores y grandes estudios de videojuegos sobre el margen de compromiso social de sus producciones.",
+          "por_que_importa": "Subraya la maduración del videojuego como un medio cultural maduro que ya no puede abstraerse de los debates ideológicos y laborales globales dada su relevancia económica mundial.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-29/los-videojuegos-pulsan-el-boton-de-la-politica.html"
+            }
+          ]
+        },
+        {
+          "titular": "Danny Boyle analiza el origen del periodismo sensacionalista en la película 'Ink'",
+          "que_ha_pasado": "El director británico Danny Boyle ha estrenado 'Ink', un largometraje centrado en la transformación del diario comercial 'The Sun' durante las últimas décadas del siglo pasado.",
+          "por_que_importa": "La obra establece un paralelismo histórico entre los inicios de la prensa de tabloides y la actual dinámica de las plataformas digitales dominadas por la búsqueda compulsiva de visitas y la desinformación.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/cine/2026-12-29/danny-boyle-cineasta-los-jovenes-se-alzaran-contra-los-gigantes-tecnologicos-y-nos-libraran-de-esta-pesadilla.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Integración vertical",
+    "explicacion": "La integración vertical es una estrategia corporativa en la que una empresa asume el control directo sobre varias etapas sucesivas de su cadena de valor, abarcando desde el suministro de materias primas hasta la distribución minorista. A diferencia del modelo de subcontratación externa enfocado exclusivamente en la reducción de costes fijos, la integración vertical busca reducir la vulnerabilidad frente a shocks externos, cuellos de botella logísticos o la dependencia de terceros. Aunque exige un mayor volumen de capital de inversión (CapEx) y restringe la flexibilidad operativa, aporta a la firma resiliencia estratégica y control de calidad.",
+    "ejemplo": "Grandes fabricantes como Boeing, BYD o Inter IKEA han comenzado a adquirir a sus propios proveedores de piezas clave para evitar interrupciones en sus líneas de ensamblaje ante el aumento de fricciones geopolíticas y barreras comerciales en 2026."
+  },
+  "fecha": "2026-12-29"
+}
