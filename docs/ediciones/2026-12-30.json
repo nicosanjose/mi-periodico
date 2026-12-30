@@ -1,0 +1,239 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "EE. UU. intensifica la presión diplomática sobre Cuba tras el rechazo mayoritario en la ONU",
+      "resumen": "Washington busca forzar giros políticos mediante contactos directos tras el ataque militar, mientras el Consejo de Seguridad critica la vulneración de la legalidad internacional."
+    },
+    {
+      "titular": "Las dudas sobre los retornos de la IA castigan al sector de semiconductores en Bolsa",
+      "resumen": "A pesar de cerrar un año récord en ingresos por centros de datos, los mercados dudan de la sostenibilidad del gasto en inteligencia artificial."
+    },
+    {
+      "titular": "La UE busca reanudar la cooperación defensiva en el Sahel para frenar a Rusia y China",
+      "resumen": "Bruselas intenta recomponer relaciones con las juntas militares de Malí, Níger y Burkina Faso ante el desplome de su influencia en el norte de África."
+    },
+    {
+      "titular": "Grabaciones filtradas de la cúpula de Meta alimentan el escepticismo sobre el empleo post-IA",
+      "resumen": "El responsable de IA de la firma anticipó en privado un escenario donde las máquinas superarán las capacidades humanas y transformarán radicalmente el mercado laboral."
+    },
+    {
+      "titular": "Un nuevo ciberataque a Hacienda expone domicilios y fechas de nacimiento de contribuyentes",
+      "resumen": "La Agencia Tributaria notifica la filtración de datos personales sensibles tras sufrir una brecha de seguridad en la recta final del año."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "EE. UU. intensifica la presión diplomática sobre Cuba tras el rechazo mayoritario en la ONU",
+          "que_ha_pasado": "Tras los recientes ataques militares contra instalaciones en Cuba, el presidente Donald Trump aseguró que Washington mantiene conversaciones diarias con las autoridades de la isla a través de Marco Rubio. Paralelamente, el Consejo de Seguridad de la ONU celebró una sesión de urgencia en la que la abrumadora mayoría de los países miembros condenó la operación estadounidense por vulnerar el derecho internacional.",
+          "por_que_importa": "La acción unilateral estadounidense evidencia una estrategia de coerción táctica destinada a presionar giros políticos en la isla sin incurrir en ocupaciones prolongadas. Sin embargo, el rápido aislamiento de Washington en las Naciones Unidas y los recelos planteados por aliados regionales exponen el desgaste de los consensos multilaterales y amenazan la estabilidad del comercio energético en el Caribe.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html"
+            }
+          ]
+        },
+        {
+          "titular": "La Unión Europea intenta recomponer sus lazos con el Sahel para contener la presencia de Rusia y China",
+          "que_ha_pasado": "Los Estados miembros de la UE debaten reanudar la cooperación política y defensiva con las juntas militares que gobiernan Malí, Níger y Burkina Faso. Las autoridades de estos países africanos han condicionado cualquier acuerdo al estricto respeto a su soberanía, mientras que Francia encabeza la oposición interna a este acercamiento.",
+          "por_que_importa": "El repliegue de las misiones europeas en el Sahel ha creado un vacío geopolítico que Moscú y Pekín han aprovechado rápidamente para consolidar alianzas militares y acuerdos sobre recursos estratégicos. Para Bruselas, normalizar relaciones con las juntas resulta indispensable si pretende contener las rutas de migración irregular y mantener el control sobre el combate al yihadismo en la región.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-30/europa-busca-retomar-la-cooperacion-con-las-juntas-militares-del-sahel-ante-el-avance-de-rusia-y-china-en-africa.html"
+            }
+          ]
+        },
+        {
+          "titular": "Los ataques aéreos y con drones suponen ya cuatro de cada diez episodios de violencia política en el mundo",
+          "que_ha_pasado": "El último informe del Índice de Conflictos de ACLED revela un aumento del 16 % en los actos de violencia política global durante el último año. El uso intensivo de aviación y sistemas no tripulados se ha afianzado como el método táctico dominante, con una creciente orientación hacia objetivos civiles e infraestructuras críticas.",
+          "por_que_importa": "La democratización del acceso a drones comerciales y militares está redefiniendo las doctrinas de defensa globales al abaratar drásticamente el coste del ataque. El enfoque sistemático en destruir redes eléctricas, refinerías y aeropuertos busca estrangular la economía del enemigo, diluyendo las fronteras entre el frente de batalla y las infraestructuras civiles.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-30/los-ataques-aereos-y-con-drones-ya-suponen-cuatro-de-cada-diez-episodios-de-violencia-politica-en-el-mundo.html"
+            }
+          ]
+        },
+        {
+          "titular": "República Checa afronta fricciones de integración al liderar la acogida per cápita de refugiados ucranianos",
+          "que_ha_pasado": "Con más de 390.000 desplazados ucranianos recibidos desde el inicio de la invasión en 2022, República Checa sigue siendo el país de la UE con mayor carga proporcional de acogida. A pesar del consenso inicial, el transcurso de los años ha comenzado a erosionar la solidaridad social frente al impacto en los servicios públicos.",
+          "por_que_importa": "El caso checo ilustra la fatiga estructural que experimentan los socios comunitarios tras casi cuatro años de guerra en la frontera oriental. La gestión del acceso a la vivienda, la educación y la sanidad exige una capacidad de gasto público que pone a prueba la cohesión social europea en pleno auge de los partidos de corte populista.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/europa/informada/2026-12-30/el-pais-de-la-ue-que-mas-refugiados-ucranios-acoge-por-habitante-afronta-las-tensiones-de-la-integracion.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "El sector de los semiconductores cierra un año récord entre dudas bursátiles sobre el retorno de la IA",
+          "que_ha_pasado": "La industria global de los semiconductores ha despedido el año registrando ingresos récord impulsados por la expansión de los centros de datos. Sin embargo, los mercados de renta variable han frenado su entusiasmo ante las sospechas de que el ritmo actual de inversión en infraestructura de inteligencia artificial no sea sostenible.",
+          "por_que_importa": "Existe una divergencia preocupante entre los enormes gastos de capital (CapEx) comprometidos por las grandes corporaciones y el retorno económico real generado por las aplicaciones comerciales de la IA. Si la adopción corporativa no acelera la monetización, las valoraciones bursátiles de las tecnológicas podrían sufrir un ajuste severo a corto plazo.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html"
+            }
+          ]
+        },
+        {
+          "titular": "Los fondos de alto riesgo viven un año récord de captación ante el estancamiento del capital privado",
+          "que_ha_pasado": "Los mayores 'hedge funds' del mercado han completado un ejercicio histórico en términos de captación de capital por parte de inversores institucionales. Este auge coincide con el cansancio de los inversores hacia el sector de 'private equity', derivado de la escasez de distribuciones y retornos en los últimos años.",
+          "por_que_importa": "La persistencia de tipos de interés altos y la paralización de las salidas a bolsa han atascado las desinversiones en las carteras de capital privado. Ante la imposibilidad de recuperar liquidez, los grandes patrimonios están rotando su capital hacia estrategias líquidas de fondos de cobertura para protegerse en entornos de volatilidad geopolítica.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "La Unión Europea exige representación propia en las negociaciones de paz entre Rusia y Ucrania",
+          "que_ha_pasado": "Los países miembros de la UE intentan asegurar una presencia oficial en las conversaciones de paz para poner fin al conflicto en Ucrania, al tiempo que rechazan tajantemente que los contactos se celebren en Moscú. Los cancilleres comunitarios insisten en que deben ser ellos quienes elijan a sus propios interlocutores.",
+          "por_que_importa": "Europa se juega su propia arquitectura de seguridad y el peso financiero de la futura reconstrucción ucraniana en este proceso. Quedar relegada de la mesa de negociación significaría una pérdida de peso geopolítico alarmante frente al eje Washington-Moscú-Pekín en decisiones que afectan directamente al continente.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "Declaraciones privadas del liderazgo de Meta avivan las dudas sobre la IA y el futuro del trabajo",
+          "que_ha_pasado": "La filtración de un evento privado en el que participó el responsable de inteligencia artificial de Meta, Alexandr Wang, reveló sus previsiones de que los modelos de IA superarán inevitablemente la capacidad humana. En sus declaraciones, Wang sugirió que el avance tecnológico conducirá a un escenario donde el trabajo humano se reduzca drásticamente.",
+          "por_que_importa": "La difusión de estos comentarios deja al descubierto la diferencia entre el discurso optimista y regulatorio que las grandes tecnológicas mantienen ante la opinión pública y las convicciones internas de sus directivos. Muestra que la competencia desmedida por liderar la IA avanzada prima sobre la planificación de las consecuencias socioeconómicas del desempleo tecnológico.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+            },
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+            }
+          ]
+        },
+        {
+          "titular": "Una nueva brecha de seguridad en Hacienda expone domicilios y datos de nacimiento de los contribuyentes",
+          "que_ha_pasado": "La Agencia Tributaria española ha confirmado un segundo ciberataque de gravedad que ha permitido a los atacantes acceder a información personal altamente sensible. Entre los datos expuestos figuran las fechas de nacimiento y los domicilios particulares de miles de ciudadanos.",
+          "por_que_importa": "Este incidente pone de manifiesto la vulnerabilidad latente en los sistemas centrales de la Administración pública frente a ataques cada vez más sofisticados. El robo de datos estructurales incrementa sustancialmente el riesgo de campañas avanzadas de suplantación de identidad y fraude fiscal personalizado contra los afectados.",
+          "fuentes": [
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/seguridad/hacienda-vuelve-a-sufrir-brecha-seguridad-esta-vez-tambien-han-tenido-acceso-a-domicilios-fechas-nacimiento"
+            }
+          ]
+        },
+        {
+          "titular": "XPeng prevé que los robots humanoides sean más rentables que la venta de coches en tres años",
+          "que_ha_pasado": "El consejero delegado de la tecnológica china XPeng ha asegurado que espera que su división de robótica humanoide genere mayores márgenes de beneficio que su negocio original de vehículos eléctricos en un horizonte de tres a cuatro años. La empresa acelera el desarrollo de hardware inteligente aplicable tanto a la industria como al hogar.",
+          "por_que_importa": "El pronóstico subraya la rápida convergencia entre el sector automotriz eléctrico y la robótica avanzada, donde se reaprovechan masivamente los avances en baterías, sensores y software de navegación autónoma. Si la rentabilidad se materializa, la robótica humanoide pasará de ser una apuesta especulativa a un pilar clave en la reconversión industrial.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "Detenido en Barcelona el presunto autor del ciberataque a la DGT perpetrado con inteligencia artificial",
+          "que_ha_pasado": "La Guardia Civil ha arrestado a un individuo en Barcelona acusado de haber diseñado y lanzado el ataque informático que colapsó los sistemas informáticos de la Dirección General de Tráfico. El detenido habría empleado herramientas automatizadas apoyadas en IA para vulnerar la seguridad institucional.",
+          "por_que_importa": "El suceso sienta un precedente preocupante sobre cómo el uso de la IA generativa y la automatización reduce las barreras técnicas para que cibercriminales individuales causen daños graves en infraestructuras estatales. Exige a las fuerzas defensivas acelerar la adopción de algoritmos capaces de neutralizar ataques automatizados a tiempo real.",
+          "fuentes": [
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html"
+            },
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-12-30/detenido-ciberataque-dgt-inteligencia-artificial-1tna-1tps_4496010/"
+            }
+          ]
+        },
+        {
+          "titular": "Tensiones en el bloque conservador tras las críticas de Cayetana Álvarez de Toledo por los ataques a la Corona",
+          "que_ha_pasado": "La presidenta del Congreso de los Diputados y dirigente del Partido Popular, Cayetana Álvarez de Toledo, ha criticado públicamente a ciertos sectores de la propia derecha por formular ataques frívolos e irresponsables contra la figura del rey Felipe VI en entornos digitales.",
+          "por_que_importa": "Las palabras de Álvarez de Toledo visibilizan una fractura ideológica en el espacio conservador español sobre cómo posicionarse ante la Jefatura del Estado. Reflejan cómo la polarización política ha comenzado a erosionar la monarquía parlamentaria, que tradicionalmente operaba como un espacio de consenso por encima de la contienda partidista.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-12-30/alvarez-toledo-felipe-corona-derecha-1mult_4492805/"
+            }
+          ]
+        },
+        {
+          "titular": "Prisiones traslada a Sito Miñanco fuera de Galicia para desarticular su red operativa",
+          "que_ha_pasado": "Instituciones Penitenciarias ha ordenado el alejamiento del histórico narcotraficante José Ramón Prado Bugallo, 'Sito Miñanco', de los centros penitenciarios gallegos. El traslado se produce tras su reciente detención en la Operación Nemiña, que destapó una trama de distribución de cocaína coordinada bajo su mando.",
+          "por_que_importa": "La medida responde a los protocolos de dispersión geográfica aplicados al crimen organizado para cortar los vínculos del liderazgo de las redes con su entorno de influencia. Pone además de relieve la persistente capacidad de los clanes históricos de la droga para reconstruir redes logísticas pese a los sucesivos reveses judiciales.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-12-30/sito-minanco-trasladado-prision-cordoba-1tps_4496030/"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "La primera biografía de Cormac McCarthy explora las sombras y el hermetismo del gran novelista",
+          "que_ha_pasado": "Se ha publicado la primera obra biográfica dedicada a descifrar la vida de Cormac McCarthy, autor de títulos emblemáticos como 'Meridiano de sangre'. El texto saca a la luz los pasajes más oscuros de su trayectoria personal, marcada por la reclusión deliberada y su fascinación por los límites de la violencia.",
+          "por_que_importa": "McCarthy revolucionó las letras anglosajonas al desmantelar el mito del progreso americano mediante un lenguaje austero y nihilista. Comprender el contexto personal del escritor ayuda a evaluar el impacto duradero de su visión sobre la moral y el colapso de las instituciones en la narrativa contemporánea.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-30/el-enigma-cormac-mccarthy-desentranar-al-ser-humano-que-narro-el-abismo.html"
+            }
+          ]
+        },
+        {
+          "titular": "El exilio artístico cubano evalúa cinco años de resistencia tras las protestas de 2021",
+          "que_ha_pasado": "Representantes de la oposición cultural cubana forzados al destierro, como Yunior García o Hamlet Lavastida, han reflexionado a miles de kilómetros de la isla sobre su lucha contra el régimen de Díaz-Canel cinco años después del estallido de las movilizaciones sociales.",
+          "por_que_importa": "El testimonio de los creadores en el exilio muestra cómo la expulsión sistemática de voces disidentes se mantiene como la principal herramienta del Estado cubano para sofocar las demandas democráticas. La diáspora cultural se ha convertido en el único altavoz capaz de articular la denuncia de las violaciones de derechos humanos en la isla.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2026-12-30/habla-el-exilio-artistico-cubano-que-se-levanto-contra-el-regimen-esta-es-una-lucha-a-corazon-cada-dia-sueno-con-volver.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Diplomacia de la cañonera",
+    "explicacion": "La diplomacia de la cañonera es el uso deliberado del poderío militar —históricamente mediante la presencia naval de buques de guerra y en la actualidad con aviación o ataques con drones— para amedrentar a un país soberano y forzarlo a aceptar términos desfavorables sin necesidad de declarar una guerra abierta o emprender una invasión terrestre. Nacida durante el auge de los imperios coloniales del siglo XIX, la técnica busca alterar la toma de decisiones del adversario mediante la exhibición táctica de la fuerza y la amenaza implícita de represalias mayores.",
+    "ejemplo": "La reciente ofensiva militar con ataques aéreos lanzada por la Administración estadounidense contra instalaciones en Cuba para exigir concesiones políticas mientras mantiene abiertas vías de negociación directas."
+  },
+  "fecha": "2026-12-30"
+}
