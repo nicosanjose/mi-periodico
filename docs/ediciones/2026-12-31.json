@@ -1,0 +1,242 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "EE. UU. prohíbe la importación de coches chinos por motivos de seguridad nacional",
+      "resumen": "La Casa Blanca aprueba una vetadora norma sobre los vehículos conectados y eléctricos procedentes de China para proteger su industria y la ciberseguridad."
+    },
+    {
+      "titular": "Washington veta las apuestas sobre guerras y muertes en las plataformas de predicción",
+      "resumen": "Una ley ejecutiva limita los contratos de plataformas como Kalshi y Polymarket tras acusaciones de ventajas desleales y dilemas éticos."
+    },
+    {
+      "titular": "El precio del cobre se dispara tras el anuncio de un arancel del 15% por parte de Trump",
+      "resumen": "El metal refinado experimenta subidas inmediatas ante el inminente gravamen estadounidense que entrará en vigor en enero."
+    },
+    {
+      "titular": "La fragilidad política y la deuda eclipsan el tramo final del mandato de Macron",
+      "resumen": "El presidente francés despide el año en mínimos de popularidad y con una extrema derecha consolidada ante el horizonte de 2027."
+    },
+    {
+      "titular": "Rusia y Ucrania mantienen una frágil tregua temporal con ocasión del Año Nuevo",
+      "resumen": "El alto el fuego acordado hasta la noche del 1 de enero frena puntualmente la escalada tras intensos ataques aéreos cruzados."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "Estados Unidos prohíbe el desembarco del automóvil chino en su mercado local",
+          "que_ha_pasado": "El presidente estadounidense ha promulgado una legislación que prohíbe la entrada de automóviles fabricados en China en el mercado norteamericano. La Casa Blanca justifica esta medida drástica en la necesidad de salvaguardar el empleo local y mitigar riesgos de seguridad nacional vinculados al software de los vehículos conectados.",
+          "por_que_importa": "Supone uno de los movimientos proteccionistas más agresivos contra el sector automotriz global en décadas. Esta medida no solo profundiza el desacoplamiento tecnológico entre Washington y Pekín, sino que fuerza a los fabricantes occidentales a reestructurar rápidamente sus cadenas de suministro y presiona a la Unión Europea para decidir si adopta un bloqueo comercial de escala similar.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "La inteligencia estadounidense desmiente la amenaza de los drones cubanos alegada por Trump",
+          "que_ha_pasado": "Un informe de la CIA ha rechazado oficialmente que Cuba posea capacidades militares de drones capaces de alcanzar territorio estadounidense, contradiciendo el argumento empleado por la Casa Blanca para justificar ataques recientes. Mientras tanto, la población de la isla afronta una severa crisis de abastecimiento y supervivencia en un contexto de creciente aislamiento internacional.",
+          "por_que_importa": "El desencuentro público entre la agencia de inteligencia y el Ejecutivo evidencia las tensiones internas en la fijación de la política exterior de Washington. Al mismo tiempo, el deterioro económico de La Habana acentúa su fragilidad estratégica ante la falta de apoyos firmes en América Latina, reduciendo el margen de maniobra diplomático del régimen castrista.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html"
+            }
+          ]
+        },
+        {
+          "titular": "Rusia y Ucrania respetan un alto el fuego puntual con motivo del Año Nuevo",
+          "que_ha_pasado": "Las fuerzas armadas rusas y ucranianas mantienen una tregua temporal acordada para el periodo de Año Nuevo, con vencimiento previsto para la noche del 1 de enero. La pausa llega tras varias jornadas de intensos bombardeos de lado a lado del frente.",
+          "por_que_importa": "Aunque se trata de un paréntesis táctico y de alcance muy limitado, permite evaluar la capacidad real de mando y control de ambos bandos para pausar las hostilidades. Sin embargo, no señala un viraje hacia negociaciones estructurales de paz, dado que las posiciones de fondo sobre la soberanía territorial siguen distantes.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "Macron afronta la recta final de su mandato con la extrema derecha al acecho y la deuda desbocada",
+          "que_ha_pasado": "Emmanuel Macron se dirige a la nación en su último discurso de fin de año con un capital político seriamente desgastado tras una década en el Elíseo. Francia encara un panorama dominado por la fragmentación parlamentaria, la presión del déficit público y el ascenso ininterrumpido de la extrema derecha.",
+          "por_que_importa": "La parálisis legislativa en París debilita la capacidad de liderazgo de la segunda economía de la zona euro en el tablero comunitario. Con la vista puesta en las elecciones de 2027, el deterioro fiscal francés limita el margen de maniobra para grandes reformas estructurales y compromete la cohesión del eje franco-alemán en la UE.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-30/la-ultima-navidad-de-macron-en-el-eliseo-un-legado-marcado-por-la-fractura-politica-y-la-deuda.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "El cobre registra fuertes alzas ante la entrada en vigor de los nuevos aranceles de EE. UU.",
+          "que_ha_pasado": "La cotización internacional del cobre se ha disparado después de que Washington confirmara la imposición de un gravamen del 15% al metal refinado a partir de enero. Los operadores han reaccionado acaparando inventarios ante el temor a un encarecimiento inmediato de la materia prima.",
+          "por_que_importa": "El cobre es un insumo crítico para la transición energética, la fabricación de vehículos eléctricos y la infraestructura digital. Un incremento arancelario sobre este mineral encarece los costes industriales en EE. UU., alimenta las presiones inflacionistas globales y reordena los flujos comerciales desde países productores hacia otros mercados alternativos.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "La tensión en Oriente Próximo eleva el precio del petróleo ante posibles ataques a Irán",
+          "que_ha_pasado": "El barril de crudo ha experimentado repuntes destacables debido a la preocupación de los mercados por que la administración estadounidense retome las operaciones militares de envergadura contra infraestructuras estratégicas en Irán.",
+          "por_que_importa": "Cualquier escalada militar en el golfo Pérsico introduce una prima de riesgo geopolítico sobre el suministro energético global. El riesgo de interrupción en rutas de transporte marítimo fundamentales como el estrecho de Ormuz amenaza con desestabilizar los costes logísticos y alterar las expectativas de recortes de tipos de interés de los bancos centrales.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893"
+            }
+          ]
+        },
+        {
+          "titular": "Los fondos de cobertura firman su peor ejercicio desde 2022 por el pinchazo bursátil de la IA",
+          "que_ha_pasado": "Los grandes gestores de fondos alternativos se encaminan a cerrar un año de severas pérdidas impulsadas por la corrección de las valoraciones en el sector tecnológico. La volatilidad alrededor de las grandes compañías expuestas a la inteligencia artificial ha lastrado las estrategias cuantitativas y direccionales.",
+          "por_que_importa": "El tropiezo de las grandes tecnológicas pone de relieve la exigencia de rentabilidad real sobre los colosales desembolsos de capital (CapEx) realizados en IA. La reevaluación de múltiplos por parte de Wall Street señala un cambio de ciclo donde la prudencia y la generación de flujo de caja libre desplazan al mero relato de innovación disruptiva.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "El sistema de pensiones en España encara 2027 entre cambios legales y vacíos reglamentarios",
+          "que_ha_pasado": "España arranca el ejercicio fijando la edad ordinaria de jubilación en 65 años para quienes acumulen más de 38 años y medio cotizados. Al mismo tiempo, cerca de 100.000 profesionales mutualistas permanecen en la incertidumbre tras el retraso en el desarrollo normativo de la pasarela al régimen general (RETA).",
+          "por_que_importa": "El modelo previsional español afronta tensiones por el reto demográfico y la falta de concreción reglamentaria en colectivos específicos. La incertidumbre jurídica dificulta la planificación financiera de los profesionales sénior y añade presión fiscal a la Seguridad Social en un momento de estrechez presupuestaria.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/legal/2027-01-01/2027-y-sin-fecha-para-la-pasarela-reta-100000-mutualistas-se-toman-las-uvas-sin-saber-como-gestionar-su-jubilacion.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "EE. UU. prohíbe los mercados de predicción basados en conflictos armados y fallecimientos",
+          "que_ha_pasado": "El Gobierno estadounidense ha firmado una norma que restringe drásticamente los contratos comercializables en plataformas reguladas como Kalshi o Polymarket. La medida prohíbe explícitamente las apuestas vinculadas a sucesos bélicos, bajas militares o muertes de figuras públicas.",
+          "por_que_importa": "El crecimiento acelerado de los mercados de predicción ha generado un acalorado debate ético e informativo sobre el riesgo de manipulación de noticias y el uso de información privilegiada. La intervención de los reguladores financieros marca un límite claro entre la cobertura legítima de riesgos económicos y la especulación sobre tragedias humanas.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+            },
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+            }
+          ]
+        },
+        {
+          "titular": "Snapchat fija un límite de uso diario de 90 minutos para adolescentes tras un macroacuerdo judicial",
+          "que_ha_pasado": "Snapchat implementará restricciones de tiempo de uso diario a 90 minutos, apagado nocturno y controles en sus algoritmos para menores de edad. El cambio responde a la firma de un acuerdo judicial por 350 millones de dólares con 39 estados de EE. UU. para zanjar litigios por daños a la salud mental juvenil.",
+          "por_que_importa": "Este caso sienta un precedente regulatorio determinante para las grandes plataformas de redes sociales. La adopción forzosa de diseño defensivo en las aplicaciones señala un aumento del escrutinio legal y de la responsabilidad patrimonial de las multinacionales tecnológicas en materia de protección de menores.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+            }
+          ]
+        },
+        {
+          "titular": "La energía geotérmica se alista para su despliegue comercial masivo en la red eléctrica",
+          "que_ha_pasado": "Tras varios años de hitos técnicos y perforaciones profundas, la industria geotérmica de última generación se prepara para conectar proyectos de escala comercial a la red durante el próximo ejercicio. La tecnología busca posicionarse como una fuente limpia capaz de suministrar electricidad de forma ininterrumpida.",
+          "por_que_importa": "A diferencia de la eólica o la fotovoltaica, la geotérmica proporciona carga base gestionable y constante sin depender de las condiciones meteorológicas. Su integración es clave para garantizar la estabilidad de las redes eléctricas en plena descarbonización y frente a la creciente demanda energética de los centros de datos.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "El economista Rafael Doménech defiende la rentabilidad económica de la transición ecológica",
+          "que_ha_pasado": "El catedrático de la Universidad de Valencia y responsable de Análisis Económico de BBVA Research sostiene en su última obra que la mitigación del cambio climático es plenamente compatible con la prosperidad. Según el análisis, el coste de la inacción supera con creces la inversión requerida para descarbonizar la economía.",
+          "por_que_importa": "El debate público suele plantear de forma errónea una disyuntiva entre sostenibilidad medioambiental y crecimiento económico. Argumentos fundamentados en datos ayudan a reorientar la política económica hacia marcos incentivos que atraigan inversión privada en tecnologías verdes sin castigar la competitividad del tejido productivo.",
+          "fuentes": [
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/papel/lideres/2026/12/31/6b350181fc6c8300698b45a4.html"
+            }
+          ]
+        },
+        {
+          "titular": "Investigadores advierten del repunte del riesgo de ludopatía entre los futbolistas jóvenes",
+          "que_ha_pasado": "Un estudio conjunto de tres universidades españolas alerta sobre la elevada penetración de las apuestas deportivas entre adolescentes federados en fútbol. Los autores señalan la presión del vestuario y el impacto de los pronosticadores en redes sociales como desencadenantes del problema.",
+          "por_que_importa": "La normalización de las apuestas digitales en el entorno deportivo juvenil representa un desafío creciente de salud pública e integridad en el deporte. El estudio urge a reforzar la regulación publicitaria indirecta y a promover campañas de prevención específicas en el deporte base.",
+          "fuentes": [
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/deportes/futbol/2026/12/30/6b2ed0a121efa0eb238b4579.html"
+            }
+          ]
+        },
+        {
+          "titular": "El Tribunal Supremo avala exonerar a un joven por abusos tras ponderar el nivel de madurez",
+          "que_ha_pasado": "La Sala de lo Penal del Tribunal Supremo ha desestimado el recurso de la Fiscalía y ha confirmado la absolución de un joven de 18 años acusado de abuso a una menor de 12. La resolución argumenta la ausencia de intimidación o engaño y sostiene que la madurez de la víctima situaba la relación en un plano de desarrollo equivalente.",
+          "por_que_importa": "La sentencia delimita la aplicación estricta de las normas penales en casos de relaciones consentidas entre adolescentes al priorizar la evaluación psicosocial y la proximidad madurativa sobre el criterio biológico estricto, generando jurisprudencia relevante en el ámbito del derecho penal de familia y juventud.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/2026-12-31/tribunal-supremo-confirma-absolucion-1tps_4496725/"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "El cine español despide 2026 con registros históricos en taquilla y reconocimiento internacional",
+          "que_ha_pasado": "La cinematografía española cierra el ejercicio con un balance altamente positivo caracterizado por una masiva afluencia de espectadores a las salas, presencia destacada en la sección oficial del Festival de Cannes y éxitos contundentes en producciones de animación.",
+          "por_que_importa": "El dinamismo del sector audiovisual consolida al cine español como un motor cultural e industrial capaz de competir globalmente. El retorno del público a los cines demuestra la efectividad de los incentivos al sector y el valor de la diversidad de propuestas narrativas.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/cine/2026-12-31/2026-el-ano-historico-para-el-cine-espanol.html"
+            }
+          ]
+        },
+        {
+          "titular": "Danny Boyle analiza los orígenes del periodismo amarillista en su nuevo largometraje 'Ink'",
+          "que_ha_pasado": "El cineasta británico Danny Boyle ha presentado su película 'Ink', una obra centrada en la compra de 'The Sun' por parte de Rupert Murdoch y la transformación del diario en un referente del sensacionalismo en el Reino Unido.",
+          "por_que_importa": "El filme disecciona los mecanismos históricos con los que la prensa sensacionalista convirtió la provocación y el titular llamativo en un modelo de negocio altamente lucrativo, ofreciendo un reflejo de las dinámicas actuales de polarización e hiperatención en el ecosistema digital.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/cine/2026-12-31/ink-danny-boyle-se-queda-en-el-clickbait-sobre-el-periodismo-sensacionalista.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Sandbox regulatorio",
+    "explicacion": "Un sandbox regulatorio es un entorno de pruebas controlado y supervisado por las autoridades competentes en el que las empresas pueden ensayar tecnologías, productos o modelos de negocio innovadores con exenciones normativas temporales o requisitos flexibilizados. Su objetivo es permitir a los supervisores comprender el impacto real de las innovaciones y adaptar el marco legal sin sofocar el desarrollo tecnológico ni exponer a los consumidores a riesgos sistémicos no evaluados.",
+    "ejemplo": "Las autoridades bancarias europeas utilizan sandboxes regulatorios para permitir que firmas de tecnofinanzas prueben la emisión de activos tokenizados y la liquidación mediante dinero digital antes de su autorización comercial definitiva."
+  },
+  "fecha": "2026-12-31"
+}
