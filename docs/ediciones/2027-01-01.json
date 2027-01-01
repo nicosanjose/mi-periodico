@@ -1,0 +1,242 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "EE. UU. eleva los aranceles a la automoción canadiense y recrudece el conflicto comercial",
+      "resumen": "Washington endurece su postura proteccionista amenazando con desarticular el segundo mercado automovilístico más grande del mundo tras el chino."
+    },
+    {
+      "titular": "La agencia de aviación estadounidense adquiere participación en una empresa de IA",
+      "resumen": "La FAA sienta un precedente de intervención pública directa al tomar hasta un 10% del capital de la firma que gestiona su tráfico aéreo."
+    },
+    {
+      "titular": "La falta de capacidad en la red eléctrica frena la expansión industrial en España",
+      "resumen": "Fábricas y centros de datos sufren retrasos de conexión a pesar de los volúmenes récord de generación de energía renovable en el país."
+    },
+    {
+      "titular": "Luz verde ambiental a la histórica mina de cobre de Touro tras 39 años sin actividad",
+      "resumen": "La autorización responde a la urgencia europea por asegurar minerales críticos, aunque afronta la fuerte oposición vecinal y ecologista."
+    },
+    {
+      "titular": "Revelaciones sobre Caracas: Maduro planeaba purgar su gabinete dos días antes de su caída",
+      "resumen": "Informes internos señalan que el exmandatario proyectaba la destitución inminente de Delcy Rodríguez justo antes de ser apartado del poder."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "Washington recrudece la tensión en Norteamérica con nuevos aranceles al automóvil canadiense",
+          "que_ha_pasado": "El Gobierno estadounidense ha anunciado un incremento arancelario a las importaciones de vehículos producidos en Canadá. La medida amenaza con alterar las cadenas de suministro fuertemente integradas del sector del automóvil en la región.",
+          "por_que_importa": "La industria automotriz en Norteamérica opera bajo una estructura transfronteriza altamente interconectada desde la entrada en vigor del T-MEC. Aplicar gravámenes unilaterales fragmenta el mercado regional, encarece la producción de componentes y pone a prueba la estabilidad de la alianza comercial de la zona.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "Tensiones entre Washington y La Habana tras denuncias sobre supuestas amenazas con drones",
+          "que_ha_pasado": "La Administración estadounidense afirma estar organizando la salida de sus ciudadanos de Cuba tras señalar potenciales riesgos de seguridad sobre propiedades en Florida. Paralelamente, los servicios de inteligencia norteamericanos han puesto en duda la capacidad real de La Habana para ejecutar ataques a larga distancia.",
+          "por_que_importa": "La discrepancia pública entre las declaraciones del Ejecutivo y las evaluaciones de la comunidad de inteligencia refleja las tensiones internas sobre la política hacia la isla. Este episodio complica los canales diplomáticos formales en un momento de marcada fragilidad económica y política en la región caribeña.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html"
+            }
+          ]
+        },
+        {
+          "titular": "Trasfondo del cambio de poder en Venezuela: Maduro planeaba remodelar su gabinete antes del desenlace",
+          "que_ha_pasado": "Tras la acción militar que apartó a Nicolás Maduro del Ejecutivo venezolano, han trascendido detalles sobre una inminente reestructuración ministerial. El exmandatario contemplaba la destitución de la vicepresidenta Delcy Rodríguez, quien ya sopesaba su dimisión antes del ataque.",
+          "por_que_importa": "La existencia de fracturas profundas en la cúpula de poder de Caracas previa a la intervención explica la rápida desarticulación de la cadena de mando chavista. Comprender estas dinámicas internas resulta clave para prever cómo se articularán las distintas facciones en el proceso de transición política.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html"
+            }
+          ]
+        },
+        {
+          "titular": "Macron apela a la estabilidad institucional francesa frente al empuje de la extrema derecha",
+          "que_ha_pasado": "En su discurso de fin de año, el presidente francés ha llamado a defender la cohesión institucional y el compromiso internacional frente al auge de la oposición ultraderechista. El jefe del Estado repasó su legado defensivo y recalcó que será la historia la que juzgue sus mandatos.",
+          "por_que_importa": "Francia atraviesa un periodo de volatilidad parlamentaria que debilita el liderazgo de París en la toma de decisiones estratégicas de la Unión Europea. Con un mapa político fragmentado y restricciones presupuestarias, la capacidad del Ejecutivo para acometer reformas y sostener el apoyo militar a Ucrania se ve condicionada.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-31/macron-invoca-la-resistencia-ante-el-auge-ultra-en-las-proximas-elecciones-de-francia.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "Los economistas prevén que las grandes potencias resistan la disrupción laboral de la IA en 2027",
+          "que_ha_pasado": "Un consenso de economistas apunta a que las principales economías mundiales mantendrán la estabilidad del empleo frente a la automatización por inteligencia artificial. Sin embargo, advierten de que los trabajadores más jóvenes y de nivel de entrada sufrirán una vulnerabilidad acusada.",
+          "por_que_importa": "A diferencia de revoluciones industriales previas, la IA afecta directamente a las tareas operativas del trabajo cualificado en consultoría y servicios. Si las empresas reducen la contratación júnior, existe el riesgo de fracturar la cadena de aprendizaje y desarrollo de talento directivo a medio plazo.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "El embotellamiento de la red eléctrica frena la implantación de nueva industria en España",
+          "que_ha_pasado": "Múltiples proyectos de infraestructura industrial, plantas manufactureras y centros de datos sufren retrasos prolongados en sus accesos a la red eléctrica. La falta de puntos de conexión impide poner en marcha estas inversiones pese al volumen de energía renovable que produce el país.",
+          "por_que_importa": "La brecha entre la capacidad de generación limpia disponible y la infraestructura de transporte es el principal cuello de botella de la economía española. Sin una red adaptada, España corre el riesgo de desaprovechar su competitividad energética como polo de atracción para la inversión extranjera directa.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://cincodias.elpais.com/opinion/2027-01-01/la-industria-espera-enchufe-el-cuello-de-botella-de-la-economia-espanola-es-la-red.html"
+            }
+          ]
+        },
+        {
+          "titular": "Declaraciones de la cúpula de Kering desencadenan un debate de gobernanza corporativa",
+          "que_ha_pasado": "Las palabras del máximo responsable de Kering vertidas sobre el personal y los clientes de Gucci han desatado duras críticas de expertos en estrategia y derecho corporativo. Los analistas señalan una posible vulneración de los códigos éticos de la multinacional del lujo.",
+          "por_que_importa": "En el sector del gran lujo, la reputación de marca y la motivación de la plantilla son activos intangibles esenciales para preservar los márgenes de beneficio. Una quiebra de la disciplina verbal directiva impacta directamente en la valoración bursátil y complica la retención de talento en periodos de menor consumo.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "El euro físico cumple 25 años en plena metamorfosis hacia el pago digital",
+          "que_ha_pasado": "Los billetes y monedas de euro cumplen un cuarto de siglo de circulación masiva en un mercado dominado por el pago sin contacto y las plataformas electrónicas. Pese al retroceso del uso de efectivo, las autoridades monetarias subrayan su función imprescindible de respaldo.",
+          "por_que_importa": "La pervivencia del dinero físico ya no es solo una preferencia de consumo, sino una salvaguarda de resiliencia financiera ante eventuales ciberataques o fallos de red. Mantener el efectivo en circulación garantiza la inclusión bancaria y actúa como el ancla final de soberanía monetaria de la eurozona.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "La agencia de aviación estadounidense adquiere participación en una firma de IA para el tráfico aéreo",
+          "que_ha_pasado": "La FAA ha alcanzado un acuerdo que le otorga la opción de ostentar hasta un 10% del capital de una empresa emergente de inteligencia artificial. La tecnología de la compañía ya se aplica operativamente para agilizar la gestión de los flujos de navegación aérea.",
+          "por_que_importa": "El movimiento marca un cambio de paradigma en la contratación pública tecnológica, pasando del modelo de proveedor de software al de socio accionarial. Esta estrategia permite al Estado capturar valor de las innovaciones que subvenciona y asegurar la soberanía operativa sobre infraestructuras críticas.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+            }
+          ]
+        },
+        {
+          "titular": "La alta demanda energética de la IA fuerza la reorganización del suministro eléctrico",
+          "que_ha_pasado": "Los planes para desplegar grandes centros de procesamiento informático de firmas como Meta están requiriendo reactivar la capacidad de generación térmica a gas. El consumo proyectado de estas instalaciones llega a triplicar las necesidades energéticas anuales de ciudades enteras.",
+          "por_que_importa": "La expansión masiva del procesamiento informático avanzado choca de manera directa con las metas corporativas e institucionales de descarbonización. La incapacidad de las renovables para garantizar el suministro de base continuado replantea la viabilidad técnica y ambiental del despliegue desmedido de la IA.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+            }
+          ]
+        },
+        {
+          "titular": "Los modelos de IA empiezan a formular razonamientos matemáticos inéditos para los expertos",
+          "que_ha_pasado": "Investigadores tecnológicos han constatado que varios modelos avanzados de inteligencia artificial están desarrollando estructuras matemáticas y planteamientos lógicos que resultan poco habituales para la comunidad científica.",
+          "por_que_importa": "Este avance sugiere que el aprendizaje profundo está evolucionando de ser una herramienta computacional a convertirse en un agente capaz de identificar hipótesis abstractas fuera de los esquemas tradicionales. El reto radica ahora en crear metodologías de auditoría capaces de validar rigurosamente estos descubrimientos.",
+          "fuentes": [
+            {
+              "nombre": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "Autorización ambiental para la reapertura de la mina de cobre de Touro tras 39 años",
+          "que_ha_pasado": "La Xunta de Galicia ha otorgado el visto bueno ambiental al proyecto extractivo de Touro, permitiendo reactivar la explotación de cobre cerrada desde la década de 1980. La decisión cuenta con el rechazo frontal de los grupos ecologistas y colectivos de la zona.",
+          "por_que_importa": "El cobre es un insumo indispensable para la electrificación y la producción de tecnologías limpias. La apertura de la mina responde a la estrategia de la Unión Europea para reducir su dependencia de materias primas críticas externas, aunque reaviva las tensiones locales por el impacto ecológico y territorial.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/galicia/2027-01-01/mina-cobre-touro-coge-impulso-oposicion-vecinal_4495219/"
+            }
+          ]
+        },
+        {
+          "titular": "Pekín anuncia medidas de respuesta tras el veto estadounidense a sus vehículos eléctricos",
+          "que_ha_pasado": "El Ministerio de Comercio de China ha tachado de proteccionista la norma aprobada por Washington que prohíbe los coches eléctricos chinos hasta 2042 y ha anunciado contramedidas comerciales proporcionales.",
+          "por_que_importa": "La intensificación del conflicto arancelario entre Washington y Pekín distorsiona el comercio global de la automoción e impacta en los planes de electrificación europeos. Las empresas en España quedan expuestas a las turbulencias de la oferta global y a la reorganización forzosa de las inversiones del sector.",
+          "fuentes": [
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/economia/2027-01-01/china-respondera-con-contramedidas-al-cierre-del-mercado-estadounidense-a-sus-coches.html"
+            }
+          ]
+        },
+        {
+          "titular": "La tregua de Año Nuevo en Ucrania se ve empañada por bajas civiles y discursos de firmeza",
+          "que_ha_pasado": "Las autoridades de Kiev han elevado a seis la cifra de civiles fallecidos tras ataques con misiles durante el cese del fuego pactado por las fiestas, mientras Moscú ha reafirmado públicamente el objetivo de continuar su ofensiva.",
+          "por_que_importa": "La inestabilidad de las pausas hostiles confirma la ausencia de espacio diplomático para articular negociaciones de paz duraderas a corto plazo. La persistencia del conflicto mantiene la tensión sobre el gasto en defensa de los socios comunitarios y la reordenación energética europea.",
+          "fuentes": [
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/internacional/2027/01/01/6b3760aefc6c8391418b45a0.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "El Gobierno despliega una extensa programación cultural por el centenario de la Generación del 27",
+          "que_ha_pasado": "La comisión gubernamental encargada de la conmemoración ha presentado más de 600 actividades para celebrar el primer siglo del grupo literario del 27, incluyendo proyectos de investigación, representaciones de danza y adaptaciones teatrales.",
+          "por_que_importa": "La iniciativa busca revisar la aportación intelectual del colectivo desde perspectivas contemporáneas y dar espacio al trabajo de las autoras eclipsadas por la historia. Supone además un ejercicio de proyección patrimonial y diplomacia cultural del español a escala internacional.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2027-01-01/el-centenario-de-la-generacion-del-27-mas-de-600-actividades-para-saldar-una-deuda-historica.html"
+            }
+          ]
+        },
+        {
+          "titular": "La película 'Prime' analiza el sensacionalismo de la justicia mediática en la televisión",
+          "que_ha_pasado": "El nuevo largometraje protagonizado por Robert Pattinson ha llegado a las pantallas explorando los métodos periodísticos y los dilemas morales de los programas televisivos de persecución de delitos emitidos a principios de siglo.",
+          "por_que_importa": "La cinta propone un análisis sobre la frontera entre la cobertura informativa y el espectáculo punitivo en los medios de comunicación masivos. Su planteamiento invita a examinar cómo la búsqueda de cuotas de pantalla moldeó la percepción pública de la justicia y la morbo en la opinión popular.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/cine/2027-01-01/prime-robert-pattinson-busca-el-oscar-y-se-lo-merece-con-este-oscuro-cazador-televisivo-de-pederastas.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Power Purchase Agreement (PPA)",
+    "explicacion": "Un Power Purchase Agreement (Acuerdo de Compra de Energía) es un contrato a largo plazo —generalmente firmado entre 10 y 20 años— entre un desarrollador de energía renovable y un comprador corporativo o comercializador. El acuerdo establece un precio fijo o indexado por la electricidad suministrada durante toda la vigencia del contrato. Para el comprador corporativo, este mecanismo permite mitigar la volatilidad del mercado eléctrico mayorista y certificar su suministro con fuentes limpias. Para el promotor del parque eólico o solar, garantiza un flujo de ingresos predecible imprescindible para bancarizar la inversión inicial del proyecto.",
+    "ejemplo": "Las multinacionales tecnológicas recurren masivamente a la firma de PPA en España para alimentar sus nuevos centros de datos de IA con energía fotovoltaica a precio cerrado, asegurando el suministro frente a las oscilaciones de la red."
+  },
+  "fecha": "2027-01-01"
+}
