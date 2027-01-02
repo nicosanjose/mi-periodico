@@ -1,0 +1,239 @@
+{
+  "titulares_portada": [
+    {
+      "titular": "EE. UU. e Israel desencadenan una ofensiva masiva contra Irán antes del cambio de Congreso",
+      "resumen": "Ataques de gran escala con munición antibúnker golpean Teherán, acabando con el negociador nuclear Saeed Jalili y provocando el bloqueo del tráfico petrolero regional."
+    },
+    {
+      "titular": "Teherán paraliza el atraque de petroleros en el Golfo Pérsico como represalia",
+      "resumen": "El régimen iraní prohíbe las operaciones en sus terminales marítimas y lanza misiles en la región, desatando la alarma de desabastecimiento crudo global."
+    },
+    {
+      "titular": "Taiwán y los aliados de EE. UU. analizan con inquietud la volatilidad geopolítica de Washington",
+      "resumen": "Declaraciones ambiguas de la Administración saliente sobre Taiwán y los ataques en Cuba e Irán elevan la preocupación diplomática en Asia y Europa."
+    },
+    {
+      "titular": "Apple desbanca a Nvidia y recupera el trono como la empresa más valiosa del mundo",
+      "resumen": "Una corrección bursátil en el sector de los semiconductores devuelve al fabricante del iPhone al primer puesto del ranking corporativo global."
+    },
+    {
+      "titular": "Múltiples brechas de datos en soluciones de IA reavivan las alarmas de privacidad corporativa",
+      "resumen": "Incidentes confirmados en Anthropic y Plaud coinciden en la misma jornada con un apagón preventivo de la banca electrónica en Italia por riesgo de ciberataques."
+    }
+  ],
+  "bloques": [
+    {
+      "id": "geopolitica",
+      "noticias": [
+        {
+          "titular": "EE. UU. e Israel lanzan una ofensiva a gran escala sobre Irán con armamento pesado antibúnker",
+          "que_ha_pasado": "Fuerzas aéreas de EE. UU. e Israel han perpetrado intensos bombardeos en suelo iraní empleando la munición de penetración GBU-43/B, conocida como la madre de todas las bombas. Las incursiones mataron a Saeed Jalili, negociador clave del programa atómico iraní, mientras se investiga el destino del líder supremo Mojtaba Jameneí. Washington ha justificado las acciones alegando sin aportar pruebas públicas que Teherán preparaba ataques con armas químicas.",
+          "por_que_importa": "El ataque se produce en vísperas de que el Partido Demócrata asuma la mayoría en el Congreso estadounidense, lo que dificultaría la aprobación de nuevas partidas militares. La operación reabre un conflicto abierto en Oriente Próximo de gravísimas consecuencias energéticas y diplomáticas. Asimismo, constata la estrategia del Ejecutivo saliente de imponer hechos consumados en política exterior antes del relevo institucional.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html"
+            }
+          ]
+        },
+        {
+          "titular": "Alarma en Taiwán tras los giros diplomáticos e intervenciones militares de EE. UU.",
+          "que_ha_pasado": "Las recientes declaraciones del presidente estadounidense, refiriéndose a Taiwán con términos equívocos respecto a China, han desatado la inquietud en Taipéi. En paralelo, diplomáticos occidentales advierten del peligro de una erosión acelerada del orden internacional tras las intervenciones de Washington en Cuba e Irán.",
+          "por_que_importa": "En un escenario geopolítico sin liderazgos globales claros, las ambigüedades de Washington debilitan la disuasión estratégica en Asia-Pacífico. Taiwán teme que la concentración del esfuerzo estadounidense en el conflicto de Oriente Próximo abra una ventana de oportunidad diplomática o militar para Pekín.",
+          "fuentes": [
+            {
+              "nombre": "El País Internacional",
+              "url": "https://elpais.com/us/2027-01-02/taiwan-teme-un-efecto-domino-tras-el-ataque-de-trump-a-cuba.html"
+            },
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "titular": "Canadá adopta una postura de resistencia diplomática frente a la presión comercial de Washington",
+          "que_ha_pasado": "El Gobierno canadiense encabezado por Mark Carney ha decidido responder con firmeza a la retórica proteccionista y las presiones unilaterales impuestas por la Administración estadounidense. Ottawa busca preservar la soberanía de sus sectores estratégicos y blindar la integridad del comercio transfronterizo.",
+          "por_que_importa": "Como principal socio comercial de EE. UU., la firmeza de Canadá refleja el límite de la paciencia estratégica de las potencias intermedias aliadas. El devenir de este choque marcará las pautas para que otras economías integradas defiendan sus mercados frente al nacionalismo económico de grandes potencias.",
+          "fuentes": [
+            {
+              "nombre": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "titulo": "Geopolítica e internacional"
+    },
+    {
+      "id": "economia",
+      "noticias": [
+        {
+          "titular": "Apple recupera el primer puesto de capitalización global tras el ajuste bursátil de Nvidia",
+          "que_ha_pasado": "La reciente corrección en la cotización de las acciones de Nvidia ha permitido a Apple reasumir el liderazgo en el listado de las cien mayores empresas del mundo por valor de mercado. A pesar de los reajustes estivales, el sector de la tecnología mantiene una posición de dominio absoluto en los índices bursátiles mundiales.",
+          "por_que_importa": "El movimiento demuestra que, aunque el entusiasmo desmedido por la infraestructura de hardware para inteligencia artificial atraviesa cierta fase de estabilización, el capital sigue concentrándose en gigantes tecnológicos consolidados. Para el análisis corporativo, señala una fase de búsqueda de rentabilidad en software e integración por encima de la pura especulación en chips.",
+          "fuentes": [
+            {
+              "nombre": "Cinco Días",
+              "url": "https://elpais.com/economia/2027-01-02/las-100-mayores-empresas-del-mundo-la-caida-de-nvidia-devuelve-a-apple-a-lo-mas-alto.html"
+            }
+          ]
+        },
+        {
+          "titular": "El plan estadounidense de 12.000 millones para minerales críticos tropieza en los mercados internacionales",
+          "que_ha_pasado": "El proyecto estratégico Project Vault, diseñado por Washington para asegurar el suministro de metales esenciales mediante reservas e importaciones masivas, no logra cerrar los contratos esperados. El programa ha mostrado un impacto muy limitado en la cotización global de los minerales estratégicos.",
+          "por_que_importa": "El aseguramiento de tierras raras es el pilar central de la competencia geoeconómica entre las potencias occidentales y China. Las dificultades de este plan ponen de relieve que los incentivos financieros públicos son insuficientes por sí solos para reorganizar cadenas de suministro altamente concentradas y complejas.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Las marcas occidentales enfrentan un entorno adverso en China por el auge de competidores locales",
+          "que_ha_pasado": "Multinacionales de Europa y EE. UU. sufren una pérdida paulatina de cuota en el mercado chino debido a la desaceleración del consumo interno y la pujanza de competidores locales más ágiles. La clientela del país muestra un comportamiento de compra cada vez más sofisticado y proclive a marcas nacionales.",
+          "por_que_importa": "Este cambio de patrón confirma el fin del crecimiento orgánico que las empresas occidentales disfrutaron en la región durante décadas. Las firmas de consultoría estratégica se ven obligadas a reformular los planes de negocio continentales de sus clientes, priorizando la diversificación geográfica y la resiliencia operativa.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "titular": "Bruselas alista una reforma de la propiedad intelectual para compensar a los creadores frente a la IA",
+          "que_ha_pasado": "La Comisión Europea prepara una actualización del marco comunitario de copyright con la finalidad de asegurar una retribución justa a editores, músicos y titulares de derechos. La iniciativa surge en un contexto donde grandes grupos de comunicación buscan apalancar la IA para reducir costes mientras demandan protección frente al entrenamiento no autorizado de modelos.",
+          "por_que_importa": "La UE pretende extender el denominado Efecto Bruselas al ámbito de los datos de entrenamiento para la IA, sentando las bases globales del reparto del valor económico entre los desarrolladores tecnológicos y los dueños de los contenidos. La medida encarecerá la estructura de costes de las plataformas tecnológicas que operan en suelo europeo.",
+          "fuentes": [
+            {
+              "nombre": "Financial Times",
+              "url": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1"
+            }
+          ]
+        }
+      ],
+      "titulo": "Economía y mercados"
+    },
+    {
+      "id": "tecnologia",
+      "noticias": [
+        {
+          "titular": "Cuentas expuestas e incidentes de privacidad sacuden a firmas destacadas del sector de la IA",
+          "que_ha_pasado": "El fabricante de dispositivos de grabación Plaud admitió una brecha de seguridad que permitió a un atacante acceder a audios, transcripciones y resúmenes de conversaciones privadas de sus usuarios. En paralelo, Anthropic reveló el envío involuntario de títulos de chat y datos de ubicación de usuarios de Claude a la plataforma externa Sift durante más de dos años.",
+          "por_que_importa": "La repetición de estos fallos debilita la confianza de las empresas en la implantación de asistentes de voz y modelos conversacionales en procesos corporativos confidenciales. El problema exige a las consultoras tecnológicas profundizar en el escrutinio del cumplimiento normativo y en la gestión de proveedores de infraestructura de IA.",
+          "fuentes": [
+            {
+              "nombre": "The Verge",
+              "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+            }
+          ]
+        },
+        {
+          "titular": "Italia suspende temporalmente su banca electrónica durante el periodo festivo para prevenir ciberataques",
+          "que_ha_pasado": "El Consorcio Servizi Bancari, proveedor de servicios de IT para numerosas entidades italianas, ordenó el apagado completo de portales web y aplicaciones financieras durante cuatro días festivos. La medida extrema busca inutilizar posibles vectores de ataque informático en días de escasa dotación operativa.",
+          "por_que_importa": "Recurrir al apagón total de servicios financieros revela que las entidades perciben el riesgo cibernético como una amenaza inmanejable por vías tradicionales de defensa. La decisión sienta un precedente problemático para la resiliencia operativa de la infraestructura crítica europea al primar la seguridad sobre la disponibilidad del servicio.",
+          "fuentes": [
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/seguridad/italia-apaga-web-app-varios-bancos-lunes-ciberataque"
+            }
+          ]
+        },
+        {
+          "titular": "Alemania requerirá 25 GW adicionales en centrales de gas para hacer viable el abandono del carbón",
+          "que_ha_pasado": "La transición energética de Alemania afronta un déficit de generación gestionable que requerirá la instalación de hasta 25,3 gigavatios en nuevas infraestructuras de gas natural. Esta potencia resulta imprescindible para estabilizar la red eléctrica tras la clausura previa de los parques nucleares y el paulatino cierre de las plantas térmicas de carbón.",
+          "por_que_importa": "El caso alemán evidencia las fricciones estructurales en el proceso de descarbonización de economías fuertemente industrializadas. A falta de tecnología de almacenamiento masivo, la dependencia del gas de respaldo encarece el coste de la electricidad y mantiene al país expuesto a tensiones geopolíticas en el mercado de hidrocarburos.",
+          "fuentes": [
+            {
+              "nombre": "Xataka",
+              "url": "https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas"
+            }
+          ]
+        }
+      ],
+      "titulo": "IA y tecnología"
+    },
+    {
+      "id": "espana",
+      "noticias": [
+        {
+          "titular": "Irán bloquea la carga de petroleros en el Golfo Pérsico e intensifica la amenaza al suministro de crudo",
+          "que_ha_pasado": "En réplica a la ofensiva aliada, las autoridades iranias han vetado las operaciones de carga y descarga de petrobarcos en sus puertos estratégicos del golfo Pérsico y del golfo de Omán. El régimen ha lanzado además baterías de misiles balísticos contra activos clave en la zona, varios de los cuales fueron interceptados por sistemas defensivos de países vecinos.",
+          "por_que_importa": "El cierre del tránsito de crudo por el Estrecho de Ormuz amenaza con trasladar una violenta prima de riesgo a los mercados energéticos europeos. Para la economía española, este escenario supone la inminente reactivación de presiones inflacionistas a través de los costes del transporte y los carburantes.",
+          "fuentes": [
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/internacional/2027-01-02/ultima-hora-del-ataque-de-ee-uu-e-israel-contra-iran-en-directo.html"
+            },
+            {
+              "nombre": "El Mundo",
+              "url": "https://www.elmundo.es/internacional/2027/01/02/6b38322ce85ecee05d8b4581.html"
+            }
+          ]
+        },
+        {
+          "titular": "Los Comunes reorganizan su estrategia municipal sin abordar los fallos del último ciclo electoral",
+          "que_ha_pasado": "La dirección de Catalunya en Comú ha iniciado los preparativos para los comicios municipales evitando abrir un periodo de auditoría o autocrítica interna sobre los desfavorables resultados obtenidos el pasado 29N. Esta posición difiere de los debates estratégicos emprendidos por otras organizaciones del espacio político afín.",
+          "por_que_importa": "El inmovilismo de la formación refleja las dificultades de la izquierda urbana para actualizar su ideario ante la pérdida de respaldo en las grandes ciudades. Su capacidad para mantener relevancia en el mapa municipal dependerá de articular discursos adaptados al desencanto del electorado progresista.",
+          "fuentes": [
+            {
+              "nombre": "El Confidencial",
+              "url": "https://www.elconfidencial.com/espana/cataluna/2027-01-02/comunes-municipales-cero-autocritica-colau_4496057/"
+            }
+          ]
+        },
+        {
+          "titular": "Antena 3 recupera el primer lugar de audiencias en la emisión de las campanadas de Nochevieja",
+          "que_ha_pasado": "La cadena privada Antena 3 logró un 32,9% de cuota de pantalla durante la retransmisión del fin de año, recuperando la primera posición frente al 32% alcanzado por la cadena pública La 1. El duelo de audiencias registró márgenes muy estrechos en el consumo de televisión lineal.",
+          "por_que_importa": "Aunque se trate de un acontecimiento del sector del entretenimiento, el minuto de las uvas constituye el espacio publicitario y comercial de mayor valor económico de la televisión en España. El dato confirma la solidez de los modelos de televisión comercial abierta frente a la oferta de la televisión pública en momentos de máxima atención.",
+          "fuentes": [
+            {
+              "nombre": "El País",
+              "url": "https://elpais.com/television/2027-01-02/antena-3-recupera-el-liderazgo-de-las-campanadas-de-nochevieja-en-un-ajustado-duelo-con-la-1.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "España"
+    },
+    {
+      "id": "cultura",
+      "noticias": [
+        {
+          "titular": "Javier Fesser retrata los dilemas de la convivencia en su nuevo largometraje 'Perfectos conocidos'",
+          "que_ha_pasado": "El realizador cinematográfico Javier Fesser ha presentado su último trabajo en la gran pantalla, una producción articulada como comedia dramática que profundiza en las tensiones, secretos e intimidades de las relaciones familiares.",
+          "por_que_importa": "Fesser reafirma su capacidad para transformar dinámicas de conflicto interpersonal en relatos accesibles para el gran público. La obra consolida la vitalidad de la industria del cine español en la explotación de formatos de comedia con calado reflexivo.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/cine/2027-01-02/javier-fesser-cineasta-cuanto-mas-sufren-los-personajes-mejor-lo-pasa-el-espectador.html"
+            }
+          ]
+        },
+        {
+          "titular": "El debate sobre la regulación de la música festiva en las calles llega al ámbito municipal",
+          "que_ha_pasado": "Disposiciones locales orientadas a acotar los repertorios musicales en el espacio público de la ciudad de Murcia han desatado discusiones sobre los límites, las raíces históricas y el papel de las expresiones festivas tradicionales.",
+          "por_que_importa": "El caso evidencia las contradicciones entre el fomento del ocio urbano como motor económico local y la preservación del derecho al descanso de la ciudadanía. Subraya la complejidad de gestionar el patrimonio cultural inmaterial cuando choca con la regulación del espacio público.",
+          "fuentes": [
+            {
+              "nombre": "El País Cultura",
+              "url": "https://elpais.com/cultura/2027-01-02/si-no-sabes-tocar-coges-una-botella-de-anis-por-que-nos-lanzamos-a-cantar-villancicos-en-navidad.html"
+            }
+          ]
+        }
+      ],
+      "titulo": "Cultura y ciencia"
+    }
+  ],
+  "concepto_del_dia": {
+    "termino": "Contango",
+    "explicacion": "El contango es la situación en los mercados financieros de futuros en la que el precio fijado para la entrega lejana de una materia prima o activo financiero es superior al precio al contado (spot) actual. Este escenario ocurre habitualmente en mercados bien abastecidos donde existen costes asociados de almacenamiento, seguros y financiación (conocidos como cost of carry) hasta la fecha de vencimiento del contrato. Es la estructura opuesta a la Inversión de la curva de futuros (Backwardation). Un contango pronunciado y sostenido señala abundante oferta física a corto plazo en relación con la demanda inmediata.",
+    "ejemplo": "Tras las restricciones al tráfico de petroleros en el Golfo Pérsico, la imposibilidad de descargar crudo generó una acumulación de buques parados, provocando un contango acentuado en ciertos contratos donde el petróleo para entrega futura cotizaba a precios más elevados por los elevados costes de flete marítimo acumulados."
+  },
+  "fecha": "2027-01-02"
+}
